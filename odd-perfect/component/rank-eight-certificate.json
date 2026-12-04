@@ -1,0 +1,33 @@
+{
+  "bound": "every primitive non-deficient integer with at most eight distinct primes has min(p^(v_p(N)+1)) < 2 rad(N)",
+  "method": "Lean generic reduction, direct unrestricted finite arithmetic enumeration for five through eight factors; rank eight is not a Lean theorem",
+  "candidate_counterexample_must_be_odd_and_have_at_least": 9,
+  "fourth_candidates": 106,
+  "fifth_candidates_after_257": 11538,
+  "last_branch": {
+    "prime_p": 1204861,
+    "factorizations": 843600,
+    "u_divisibility_hits": 6,
+    "integral": 0,
+    "solutions": 0
+  },
+  "other_sources": {
+    "k8-17/coverage.py": "780ad4216a282872bc8f970800e4438abd63889703ee34c90848fd37c0c49abe",
+    "k8-17/coverage.json": "dcb7dfea8ff2eeb7f0119ec4ffaf905bb5f922d781ca35e2c080fa82829029d5",
+    "k8-fermat2/branch-certificate.json": "714493edb817d8be64d0828590991dac4a4f8ed4f7159b5baa9c37a8ac498cf8",
+    "k8-65539/audit.json": "fb30f5e3d051e6c9cfb24d9be73fe0f0b3729c361be24aa4fa523462880b85c9",
+    "k8-257-middle/audit.json": "9ba1fdc94e85b9901392deaa7f19cf25dbe8ea826571487fec347df2789659be",
+    "k8-17-count/audit.json": "c7a69a55f1340e34ad71182fc95d880db1f422c65428f11ca4180df053d39cb1",
+    "k8-19/MANIFEST.json": "b2bb805a92ea30256f0bd7198119619054f3292df4f8057441db458685e550ac",
+    "k8-independent/MANIFEST.json": "94ab44fcd936a499b48520264a40c07deb74af02dc7b371d1a4aa19b9e11e3d0",
+    "k8-17/geo-kernel-check.json": "b2b97146e3a968fef8555b50743e5f16a33ce28e825cff4dbe0300e5e9d47347",
+    "k8-17/independent-factors.json": "fa4ccb92995af514265f04005aae85d954be644e299daff47265ac693a801787",
+    "k8-17/pratt-replay.log": "85c855b54b3b5492da10a5c36c4b1f44048e480d12be86bd6d1a0afd9bb609b2",
+    "k8-17/compare-factors.py": "ae8e455232666657eafa4cce8e3d838dc79b733fcb92d0e0be2a19aa8f8e40ec",
+    "LocalFinite.kernel.json": "85df481d57f817515dfd80f9a4e94320fc614cd81fe05e9c5802456be42aa323",
+    "LowRank.lean": "62b8d2a0fb961ceabee78b38099c1d5db470b63411b96fe880652a9edfabb155",
+    "SupportWeight.lean": "01cc1171910442a6335fa32194067e5ad94a02a40acfbddfde94cf9d0de20257",
+    "FrozenReduction.lean": "6d79b7b55e81e8923ff99e2c62f6a83156d5be26ae0ff3d0b2faee920370c974",
+    "SecondExample.lean": "cc296f1c774026fd9dfd74487b5b784368dc96fb108e67992bd6757cdddac11c"
+  }
+}

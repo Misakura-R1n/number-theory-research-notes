@@ -1,0 +1,5 @@
+SUPPORT [3, 5, 17, 257, 117163, 148727] D=3
+DONE [3, 5, 17, 257] nodes=1 pairs=1 direct=0 trace=0 factored=1 solutions=1
+SUPPORT [3, 5, 17, 353, 929, 104499937, 418600093] D=3
+DONE [3, 5, 17, 353, 929] nodes=1 pairs=1 direct=0 trace=0 factored=1 solutions=1
+DONE [3, 5, 17, 997] nodes=917 pairs=881 direct=0 trace=0 factored=0 solutions=0

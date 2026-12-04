@@ -1,0 +1,82 @@
+[
+  {
+    "support": [
+      3,
+      5,
+      17,
+      257,
+      70607,
+      919901,
+      113258009
+    ],
+    "result": {
+      "min_abs_deletion_or_single_insertion_after_removing_1": [
+        37583155,
+        [
+          113258009
+        ],
+        []
+      ],
+      "min_abs_deletion_or_single_insertion_after_removing_2": [
+        5071,
+        [
+          919901,
+          113258009
+        ],
+        []
+      ],
+      "min_abs_deletion_or_single_insertion_after_removing_3": [
+        1,
+        [
+          70607,
+          919901,
+          113258009
+        ],
+        []
+      ],
+      "two_to_two_band": 5071,
+      "tested_prime_middle": 76595,
+      "two_to_two_matches": []
+    }
+  },
+  {
+    "support": [
+      3,
+      5,
+      17,
+      257,
+      65951,
+      10414721,
+      4494603392933
+    ],
+    "result": {
+      "min_abs_deletion_or_single_insertion_after_removing_1": [
+        10015,
+        [
+          4494603392933
+        ],
+        []
+      ],
+      "min_abs_deletion_or_single_insertion_after_removing_2": [
+        415,
+        [
+          10414721,
+          4494603392933
+        ],
+        []
+      ],
+      "min_abs_deletion_or_single_insertion_after_removing_3": [
+        1,
+        [
+          65951,
+          10414721,
+          4494603392933
+        ],
+        []
+      ],
+      "two_to_two_band": 415,
+      "tested_prime_middle": 641148,
+      "two_to_two_matches": []
+    }
+  }
+]

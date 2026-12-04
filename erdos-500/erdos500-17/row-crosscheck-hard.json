@@ -1,0 +1,26 @@
+[
+  {
+    "order": 13,
+    "left": 192,
+    "right": 208,
+    "models": 1625,
+    "canonical_calls": 760,
+    "classes": 378,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "13e6b053f5d231ad9d97f68e2ab80baf4341ec7437561404b5104d9f9b0cf594",
+    "original_wall": 154.05,
+    "new_wall": 0.5270832001697272
+  },
+  {
+    "order": 13,
+    "left": 512,
+    "right": 528,
+    "models": 1701,
+    "canonical_calls": 1147,
+    "classes": 268,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "b8c23d038bf9ddbc7dc76572f39affc2fc4b5c1c13568b0471ee0eb0bd0cb287",
+    "original_wall": 422.05,
+    "new_wall": 1.1814824000466615
+  }
+]

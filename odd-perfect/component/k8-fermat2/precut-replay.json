@@ -1,0 +1,36 @@
+{
+  "original_retained": 3389,
+  "stages": [
+    {
+      "depth": 0,
+      "examined": 1135,
+      "retained": 964
+    },
+    {
+      "depth": 1,
+      "examined": 3856,
+      "retained": 1938
+    },
+    {
+      "depth": 2,
+      "examined": 7752,
+      "retained": 4541
+    },
+    {
+      "depth": 3,
+      "examined": 18164,
+      "retained": 12111
+    },
+    {
+      "depth": 4,
+      "examined": 48444,
+      "retained": 40226
+    },
+    {
+      "depth": 5,
+      "examined": 160904,
+      "retained": 147565
+    }
+  ],
+  "atomic_rectangles_match": true
+}

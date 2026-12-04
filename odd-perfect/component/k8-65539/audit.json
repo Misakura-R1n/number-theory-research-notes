@@ -1,0 +1,25 @@
+{
+  "ordered_corner_weight_samples": 16760,
+  "terminal_cells": 36740,
+  "merged_cells": 1821,
+  "axis_segments": 1818,
+  "wheel": "DONE segments=1504 prime_u=25210506 prime_rows=25212357 y_checked=8187311089 integral=0",
+  "trace": "DONE segments=99 prime_u=486275 prime_rows=486275 y_checked=3119919736 integral=0",
+  "factor": "COMPLETE 1008 697 0 0 0",
+  "files": {
+    "geo-65539-12.json": "079c6041b73d136c0a13c5d516991714d2df8eda4a30ea9c29e40b88f0d2c2b6",
+    "257-geometry.py": "982c83003fe641529bc33d498011dd421d889c60809a2e697348b3fd8b0d01f3",
+    "geometry.py": "5800b502618b8902b5d9291c62b8a385193d6d0cd2852edac87d24cfaf690f12",
+    "plan.py": "7dc746b1b80f338c1a50bb4ee678c83d7347e4fdbecef22a3318108bd4c95fba",
+    "wheel.cpp": "e36099cdff0a7436a6b4b4d2963b8e846bfe1964018761cbeff0499f9733c9d2",
+    "trace.cpp": "3d4894471fa8c70b817b586406fc3a40917383d29a7ffecc8fa10ffc3a08582d",
+    "wheel.txt": "b53dfbfe46aa5d62a8de7572cf06f4cb6f40619b8da2beb52071fe3353d1503d",
+    "trace.txt": "3297a4294a96f252ba8b425a88d0aabb6db6018d0d44bb4d2b6ec0b98755feb0",
+    "factor.gp": "93b3ffdaadf423c9cb62f30cc05821582475e4c7b1d258cb6ed0c4c022d46ccc",
+    "route.json": "96258e3591d20c9bb0dff5a4c594b20b3312fe80ad7fb6f690dc1457f7a83024",
+    "boxes-5.json": "d46d35918df931a958ad5b6dcaacbb281c1bf7aeb4e29dca669f7ca89735e2ad",
+    "wheel.log": "15396ed1cb266459549810599ce6d3a16883915b2f24f8420a0eebc98898e741",
+    "trace.log": "e9dc6d9fa713c1cd7cf89f01d8306068d984159f864c9d9ab5e4a7774eedf789",
+    "factor.log": "000612b3154ffec2579e576393565a8eaffeb45ec4edfb8c06b9f18d42b91143"
+  }
+}

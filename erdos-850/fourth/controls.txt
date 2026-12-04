@@ -1,0 +1,2 @@
+direct cross-power cases 465
+minus controls [(3, 1, 2), (7, 1, 2), (15, 1, 2), (31, 1, 2)] plus controls [(2, 1, 3)]

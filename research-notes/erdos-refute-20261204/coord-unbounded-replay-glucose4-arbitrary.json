@@ -1,0 +1,2648 @@
+[
+  {
+    "source": "coord-seed-34-1.txt",
+    "p": 2,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 16
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "p": 3,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 56,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 94,
+          "iterations": 2
+        }
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "p": 5,
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 16
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 25
+        }
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "p": 7,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 34
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 16
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 16
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 16
+        }
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "p": 2,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 44,
+          "iterations": 1
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "p": 3,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 49
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 61,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 55,
+          "iterations": 2
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 132,
+          "iterations": 2
+        }
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "p": 5,
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 30
+        }
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 36
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 129
+        }
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "p": 7,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 56
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 48
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 45
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 30
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 30
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 30
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 2,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 184,
+          "iterations": 2
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 117,
+          "iterations": 1
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 128,
+          "iterations": 2
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 175
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 129,
+          "iterations": 2
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 132
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 425,
+          "iterations": 2
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 408
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 322,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 364,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 123,
+          "iterations": 2
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 168,
+          "iterations": 4
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 3,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 210,
+          "iterations": 2
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 204,
+          "iterations": 4
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 82,
+          "iterations": 1
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 367
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 77,
+          "iterations": 1
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 401
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 667,
+          "iterations": 1
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 423
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 196,
+          "iterations": 6
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 196,
+          "iterations": 6
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 300,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 348,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 196,
+          "iterations": 6
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 161,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 165,
+          "iterations": 2
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 196,
+          "iterations": 6
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 177,
+          "iterations": 2
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 179,
+          "iterations": 2
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 185,
+          "iterations": 2
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 189,
+          "iterations": 2
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 191,
+          "iterations": 2
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 197,
+          "iterations": 2
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 5,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 91
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 70
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 191
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 48
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 154
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 54
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 436
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 285
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 333
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 80
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 84
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 96
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 98
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 104
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 108
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 110
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 116
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 134
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 138
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 140
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 144
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 146
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 164
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        137,
+        "unsat",
+        {
+          "clauses": 174
+        }
+      ],
+      [
+        139,
+        "unsat",
+        {
+          "clauses": 176
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 186
+        }
+      ],
+      [
+        151,
+        "unsat",
+        {
+          "clauses": 188
+        }
+      ],
+      [
+        157,
+        "unsat",
+        {
+          "clauses": 194
+        }
+      ],
+      [
+        163,
+        "unsat",
+        {
+          "clauses": 200
+        }
+      ],
+      [
+        167,
+        "unsat",
+        {
+          "clauses": 204
+        }
+      ],
+      [
+        173,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        179,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        181,
+        "unsat",
+        {
+          "clauses": 218
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 7,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 72
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 69
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 57
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 59
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        137,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        139,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        151,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        157,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        163,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        167,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        173,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        179,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        181,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        191,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        193,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        197,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        211,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 11,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 43
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 58
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 36
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 38
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 44
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 48
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 50
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 62
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 68
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 74
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 78
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 90
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 92
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 98
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 102
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 104
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 110
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 128
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 132
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 134
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 138
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 140
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 158
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        137,
+        "unsat",
+        {
+          "clauses": 168
+        }
+      ],
+      [
+        139,
+        "unsat",
+        {
+          "clauses": 170
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 180
+        }
+      ],
+      [
+        151,
+        "unsat",
+        {
+          "clauses": 182
+        }
+      ],
+      [
+        157,
+        "unsat",
+        {
+          "clauses": 188
+        }
+      ],
+      [
+        163,
+        "unsat",
+        {
+          "clauses": 194
+        }
+      ],
+      [
+        167,
+        "unsat",
+        {
+          "clauses": 198
+        }
+      ],
+      [
+        173,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        179,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        181,
+        "unsat",
+        {
+          "clauses": 212
+        }
+      ],
+      [
+        191,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        193,
+        "unsat",
+        {
+          "clauses": 224
+        }
+      ],
+      [
+        197,
+        "unsat",
+        {
+          "clauses": 228
+        }
+      ],
+      [
+        199,
+        "unsat",
+        {
+          "clauses": 230
+        }
+      ],
+      [
+        211,
+        "unsat",
+        {
+          "clauses": 242
+        }
+      ],
+      [
+        223,
+        "unsat",
+        {
+          "clauses": 254
+        }
+      ],
+      [
+        227,
+        "unsat",
+        {
+          "clauses": 258
+        }
+      ],
+      [
+        229,
+        "unsat",
+        {
+          "clauses": 260
+        }
+      ],
+      [
+        233,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        239,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        241,
+        "unsat",
+        {
+          "clauses": 272
+        }
+      ],
+      [
+        251,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        257,
+        "unsat",
+        {
+          "clauses": 288
+        }
+      ],
+      [
+        263,
+        "unsat",
+        {
+          "clauses": 294
+        }
+      ],
+      [
+        269,
+        "unsat",
+        {
+          "clauses": 300
+        }
+      ],
+      [
+        271,
+        "unsat",
+        {
+          "clauses": 302
+        }
+      ],
+      [
+        277,
+        "unsat",
+        {
+          "clauses": 308
+        }
+      ],
+      [
+        281,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        293,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        313,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 13,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 78
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 69
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 57
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        137,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        139,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        151,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        157,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        163,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        167,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        173,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        179,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        181,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        191,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        193,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        197,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        199,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        211,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        223,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        227,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        229,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        233,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        239,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        241,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        251,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        257,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        263,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        269,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        271,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        277,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        281,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        283,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        293,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        311,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "p": 17,
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 64
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 78
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 49
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 133
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 175
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 259
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 301
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        137,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        139,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        151,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        157,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        163,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        167,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        173,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        179,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        181,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        191,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        193,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        197,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        199,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        211,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        223,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        227,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        229,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        233,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        239,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        241,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        251,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        257,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        263,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        269,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        271,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        277,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        281,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        283,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        293,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        307,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ],
+      [
+        313,
+        "unsat",
+        {
+          "clauses": 42
+        }
+      ]
+    ]
+  }
+]

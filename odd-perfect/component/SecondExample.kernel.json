@@ -1,0 +1,42 @@
+{
+  "S": [
+    3,
+    5,
+    17,
+    257,
+    117163,
+    148727
+  ],
+  "R": 1141967133868035,
+  "X": 1608316251049747,
+  "ratio": "13727168569/9746823945",
+  "witness": {
+    "n": 15013273154426889617638044900640499966477107500587244707238717500209808349609375,
+    "exponents": [
+      31,
+      21,
+      12,
+      6,
+      2,
+      2
+    ],
+    "sigma": 30026546308853798084445836306592299813226865916150374903424992803583313459168640,
+    "deletion_gaps": [
+      4519684618206255377758009129586578415502405709379239930945498884,
+      6305403113851799623547337683173950531937351623194303344255675110,
+      1744479509766598863836141469787026652263842701354820593577536350,
+      330562979136268328078932039715201415503101318085051784035542590,
+      18669233282581842340348484662730797816305287871754482597186803130,
+      9126977459219078921242063279249816301753910728613193742253072690
+    ]
+  },
+  "kernel_exit": 0,
+  "kernel_output": "replaying SecondExample with --fresh",
+  "toolchain": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "axiom_report": [
+    "'PrimitiveComponent.SecondExample.second_example' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimitiveComponent.SecondExample.attained' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PrimitiveComponent.SecondExample.unique_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "source_sha256": "cc296f1c774026fd9dfd74487b5b784368dc96fb108e67992bd6757cdddac11c"
+}

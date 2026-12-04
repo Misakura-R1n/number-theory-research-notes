@@ -1,0 +1,3 @@
+BEGIN 10000000000000000000000 9 27144178
+RANK 9 prefixes 42020951 leaf 36604802 p_tests 390585361 product_prefixes 23538885 product_states 107669 lattice_excluded 23441918 D_tests 0 integral 0 supports 0 seconds 6.91391
+COMPLETE 10000000000000000000000

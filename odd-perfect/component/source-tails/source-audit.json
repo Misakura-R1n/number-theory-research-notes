@@ -1,0 +1,327 @@
+{
+  "defects": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+  ],
+  "sources": {
+    "A233466.seq": {
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/121d610dbf46e5f606ed23e9c690c56002720808/seq/A233/A233466.seq",
+      "sha256": "210bb6fb02e8366132721b5eafd28096e3b1bbbd9d4d50eba117f240b1387ea8"
+    },
+    "A350777.seq": {
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/121d610dbf46e5f606ed23e9c690c56002720808/seq/A350/A350777.seq",
+      "sha256": "b9358e10d660b3a076cb7872873cd60e64d048c267f48726890a1a7d15eeafdf"
+    },
+    "A050474.seq": {
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/121d610dbf46e5f606ed23e9c690c56002720808/seq/A050/A050474.seq",
+      "sha256": "fdbac3fa290b5ef6fdd1546af5996fb808512545e1d862261121776d584f716c"
+    },
+    "b083255.txt": {
+      "url": "https://oeis.org/A083255/b083255.txt",
+      "sha256": "3e1627d6523495dcca3a9c53fefa8aece54db526c949e76416fab916d404c45f"
+    },
+    "k15-frontier.json": {
+      "url": "https://raw.githubusercontent.com/creelie/eLhmr/0cccef6b11f5a504da8a5500af06894d9e343aed/data/k15/frontier.json",
+      "sha256": "64d44fee2346544e6274359d2a080687c0fd2af6b698c2404b0f002cddd8fa36"
+    }
+  },
+  "oeis": {
+    "A233466": {
+      "listed": 6,
+      "selected": [
+        {
+          "radical": 165,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            11
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            6916,
+            3375
+          ],
+          "witness": null
+        },
+        {
+          "radical": 64005,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            251
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 5,
+          "deletion_abundance": [
+            9710269450652053399,
+            4854848721227015625
+          ],
+          "witness": null
+        },
+        {
+          "radical": 6992962170388485,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            353,
+            929,
+            83623931
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 5,
+          "deletion_abundance": [
+            6069325254180998155671541683147578403516660969922972191206386372586051505069932968403722384,
+            3034662627090497371755852550714572994981405031574772026498178991751896014333248138427734375
+          ],
+          "witness": null
+        },
+        {
+          "radical": 18446744047939747845,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            257,
+            65537,
+            4294967291
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            24877188181414748715646337365060412346797929287347168020144495297817123964552525559577473849534276479054213623744,
+            12438594090707374355384782419087753418754003895828399216755944222925220620868572627723562586037814617156982421875
+          ],
+          "witness": null
+        },
+        {
+          "radical": 482093278843953165107205,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            257,
+            70607,
+            919901,
+            113258009
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            22034272182594609116422242955664248622300503761924607122895034081016131377805314141420577779215147777646899219102953532758734994416548150873501117664,
+            11017136091297304558211051683110632509441495541678916875572535258417785126737878062137621125683122770621184848220121786499125552363693714141845703125
+          ],
+          "witness": null
+        },
+        {
+          "radical": 202317618492499837497376768005,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            257,
+            65951,
+            10414721,
+            4494603392933
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            6374849345885442359829419004743392252963151577048053508133318574693936996589937853746321913545224966099258301421624072157040975529847710211357416351518890932573307730821933344152258224397414352869484,
+            3187424672942721179914709502304783909054034582410735833945677851137667129827180884439869994403768306129052478394033679496673339526344997089205546685848016523566783786039513870491646230220794677734375
+          ],
+          "witness": null
+        }
+      ]
+    },
+    "A350777": {
+      "listed": 8,
+      "selected": [
+        {
+          "radical": 195,
+          "delta": 3,
+          "support": [
+            3,
+            5,
+            13
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            29524,
+            14625
+          ],
+          "witness": null
+        },
+        {
+          "radical": 5187,
+          "delta": 3,
+          "support": [
+            3,
+            7,
+            13,
+            19
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            22615408448000,
+            11304042010443
+          ],
+          "witness": null
+        },
+        {
+          "radical": 1141967133868035,
+          "delta": 3,
+          "support": [
+            3,
+            5,
+            17,
+            257,
+            117163,
+            148727
+          ],
+          "passes_necessary": true,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            162306816386816135286281696704598526254509255064051022028692701166065949375351808,
+            81153408193407966240891638048154228261700454260267744020032750102748870849609375
+          ],
+          "witness": null
+        },
+        {
+          "radical": 3658018932844533311864835,
+          "delta": 3,
+          "support": [
+            3,
+            5,
+            17,
+            353,
+            929,
+            104499937,
+            418600093
+          ],
+          "passes_necessary": true,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            79184662626944017318801066430120496760567544916737215896688313628097202249511527123885872719099454889345083406280983455268959582839920992174534805068452276992,
+            39592331313472008659400512100813577880354881673193599889833283345818226519854635348676557430780432608199782560622107295247949002698339638300240039825439453125
+          ],
+          "witness": null
+        }
+      ]
+    },
+    "A050474": {
+      "listed": 8,
+      "selected": []
+    },
+    "A083255": {
+      "listed": 10000,
+      "selected": [
+        {
+          "radical": 165,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            11
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            6916,
+            3375
+          ],
+          "witness": null
+        },
+        {
+          "radical": 195,
+          "delta": 3,
+          "support": [
+            3,
+            5,
+            13
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            29524,
+            14625
+          ],
+          "witness": null
+        },
+        {
+          "radical": 5187,
+          "delta": 3,
+          "support": [
+            3,
+            7,
+            13,
+            19
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 3,
+          "deletion_abundance": [
+            22615408448000,
+            11304042010443
+          ],
+          "witness": null
+        },
+        {
+          "radical": 64005,
+          "delta": 5,
+          "support": [
+            3,
+            5,
+            17,
+            251
+          ],
+          "passes_necessary": false,
+          "possible": false,
+          "pivot": 5,
+          "deletion_abundance": [
+            9710269450652053399,
+            4854848721227015625
+          ],
+          "witness": null
+        }
+      ]
+    }
+  },
+  "elhmr": {
+    "counts": {
+      "prefixes": 58375,
+      "public_rows": 54985,
+      "tested_middle_primes": 35484436,
+      "one_tail_congruences": 0,
+      "two_tail_congruences": 0
+    },
+    "max_middle_bound": 109924751,
+    "completions": []
+  }
+}

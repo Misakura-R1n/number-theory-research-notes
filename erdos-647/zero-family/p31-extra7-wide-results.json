@@ -1,0 +1,20 @@
+{
+  "label": "p31-extra7-wide",
+  "B": 1010824870255200,
+  "first_t": 2009892911,
+  "count": 10000000000,
+  "mandatory_prime_shifts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "sieve": "B=1010824870255200 first=2009892911 count=10000000000 jmax=12 prime_limit=100000 dense_survivors=32086934 survivors=79448 sec=21.3629",
+  "hits": []
+}

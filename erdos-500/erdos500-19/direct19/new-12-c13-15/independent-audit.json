@@ -1,0 +1,101 @@
+{
+  "c13_per_core": [
+    {
+      "orbits": 1238,
+      "labelled": 2380,
+      "replay_nodes": 30263,
+      "replay_T": 99584
+    },
+    {
+      "orbits": 732,
+      "labelled": 2380,
+      "replay_nodes": 20644,
+      "replay_T": 99840
+    },
+    {
+      "orbits": 985,
+      "labelled": 2380,
+      "replay_nodes": 21114,
+      "replay_T": 82050
+    },
+    {
+      "orbits": 985,
+      "labelled": 2380,
+      "replay_nodes": 20665,
+      "replay_T": 107008
+    },
+    {
+      "orbits": 985,
+      "labelled": 2380,
+      "replay_nodes": 32764,
+      "replay_T": 33216
+    },
+    {
+      "orbits": 575,
+      "labelled": 2380,
+      "replay_nodes": 66318,
+      "replay_T": 24736
+    },
+    {
+      "orbits": 985,
+      "labelled": 2380,
+      "replay_nodes": 35933,
+      "replay_T": 94208
+    },
+    {
+      "orbits": 1548,
+      "labelled": 2380,
+      "replay_nodes": 40635,
+      "replay_T": 99584
+    },
+    {
+      "orbits": 780,
+      "labelled": 2380,
+      "replay_nodes": 16240,
+      "replay_T": 82945
+    },
+    {
+      "orbits": 418,
+      "labelled": 2380,
+      "replay_nodes": 52197,
+      "replay_T": 49409
+    },
+    {
+      "orbits": 1238,
+      "labelled": 2380,
+      "replay_nodes": 26205,
+      "replay_T": 70016
+    },
+    {
+      "orbits": 1238,
+      "labelled": 2380,
+      "replay_nodes": 43254,
+      "replay_T": 90624
+    }
+  ],
+  "c13_orbits": 11707,
+  "c13_labelled": 28560,
+  "c14_labelled": 8160,
+  "c15_labelled": 1632,
+  "stage_c13": [
+    {
+      "stage": "initial",
+      "rows": 11707,
+      "unsat": 11707,
+      "unresolved": 0,
+      "expanded": 28560,
+      "nodes": 54862259
+    }
+  ],
+  "c14_c15_full_replay": true,
+  "sha256": {
+    "new-12-c13-15\\cores.txt": "12cf0fe6692a331e638b50c749265546bf7de7cce8bda3092e8fd6fa8206f042",
+    "new12_batch13.py": "41e1651d200e3c059f4d6239a6a0c374359f14ce1a086df5887045d851673afc",
+    "enumerate13.cpp": "bb6fd1e4a83c9708371b0ddaef5ab6489687ec244c7b719351553cafd481f550",
+    "project_csp.cpp": "4c7ab8eb5bfa3d5b736b78843045c117c333e4f5adfa6ebf0f9a42d63ff6af08",
+    "csp_seed.hpp": "1b423253437931b719698958a1fcbe27d282f008dd0b4c1b81ef1deaf2f0e727",
+    "enumerate13.exe": "f5ac9f3998aa7c0565f01043fe809968fe5028c9c75c7616e186cb7a22a4c105",
+    "project_csp.exe": "386e4c743a6fdef1add3ad247146c51f28f43b66f7648632d079935963773941",
+    "audit_new12.py": "e2815b356b961d2eacbf8f4b5dab4854e2ce8679b995fab44c6af040fc71ea21"
+  }
+}

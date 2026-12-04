@@ -1,0 +1,1108 @@
+[
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 700,
+    "divisors": 18,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 26
+        }
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 1575,
+    "divisors": 18,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 52,
+          "iterations": 3
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 1400,
+    "divisors": 24,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 31
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 52,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 37
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 88,
+          "iterations": 3
+        }
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 4725,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 26
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 140,
+    "divisors": 12,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 67,
+          "iterations": 6
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 49,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 315,
+    "divisors": 12,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 93,
+          "iterations": 16
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 1120,
+    "divisors": 24,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 67,
+          "iterations": 6
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 93,
+          "iterations": 16
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 86,
+          "iterations": 13
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 188,
+          "iterations": 16
+        }
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 8505,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 49,
+          "iterations": 3
+        }
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 47647600,
+    "divisors": 360,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 189,
+          "iterations": 2
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 136,
+          "iterations": 2
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 117,
+          "iterations": 2
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 179
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 136
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 386,
+          "iterations": 2
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 412
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 292,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 334,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 97,
+          "iterations": 2
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 241215975,
+    "divisors": 360,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 401,
+          "iterations": 14
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 163,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 67,
+          "iterations": 2
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 175
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 59,
+          "iterations": 2
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 132
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 403,
+          "iterations": 3
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 408
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 164,
+          "iterations": 5
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 118,
+          "iterations": 4
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 255,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 297,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 118,
+          "iterations": 4
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 89,
+          "iterations": 3
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 118,
+          "iterations": 4
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 88,
+          "iterations": 3
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 50,
+          "iterations": 2
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 118,
+          "iterations": 4
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 118,
+          "iterations": 4
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 381180800,
+    "divisors": 576,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 189,
+          "iterations": 2
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 401,
+          "iterations": 14
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 81,
+          "iterations": 1
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 367
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 76,
+          "iterations": 1
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 401
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 666,
+          "iterations": 1
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 423
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 147,
+          "iterations": 6
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 147,
+          "iterations": 6
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 299,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 347,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 147,
+          "iterations": 6
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 120,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 124,
+          "iterations": 2
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 147,
+          "iterations": 6
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 136,
+          "iterations": 2
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 138,
+          "iterations": 2
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 144,
+          "iterations": 2
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 148,
+          "iterations": 2
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 150,
+          "iterations": 2
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 156,
+          "iterations": 2
+        }
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 6512831325,
+    "divisors": 576,
+    "constant": "unsat",
+    "results": [
+      [
+        2,
+        "unsat",
+        {
+          "clauses": 136,
+          "iterations": 2
+        }
+      ],
+      [
+        3,
+        "unsat",
+        {
+          "clauses": 163,
+          "iterations": 3
+        }
+      ],
+      [
+        5,
+        "unsat",
+        {
+          "clauses": 63,
+          "iterations": 1
+        }
+      ],
+      [
+        7,
+        "unsat",
+        {
+          "clauses": 359
+        }
+      ],
+      [
+        11,
+        "unsat",
+        {
+          "clauses": 80,
+          "iterations": 2
+        }
+      ],
+      [
+        13,
+        "unsat",
+        {
+          "clauses": 393
+        }
+      ],
+      [
+        17,
+        "unsat",
+        {
+          "clauses": 645,
+          "iterations": 1
+        }
+      ],
+      [
+        19,
+        "unsat",
+        {
+          "clauses": 415
+        }
+      ],
+      [
+        23,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        29,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        31,
+        "unsat",
+        {
+          "clauses": 307,
+          "iterations": 1
+        }
+      ],
+      [
+        37,
+        "unsat",
+        {
+          "clauses": 355,
+          "iterations": 1
+        }
+      ],
+      [
+        41,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        43,
+        "unsat",
+        {
+          "clauses": 98,
+          "iterations": 2
+        }
+      ],
+      [
+        47,
+        "unsat",
+        {
+          "clauses": 102,
+          "iterations": 2
+        }
+      ],
+      [
+        53,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        59,
+        "unsat",
+        {
+          "clauses": 114,
+          "iterations": 2
+        }
+      ],
+      [
+        61,
+        "unsat",
+        {
+          "clauses": 116,
+          "iterations": 2
+        }
+      ],
+      [
+        67,
+        "unsat",
+        {
+          "clauses": 122,
+          "iterations": 2
+        }
+      ],
+      [
+        71,
+        "unsat",
+        {
+          "clauses": 126,
+          "iterations": 2
+        }
+      ],
+      [
+        73,
+        "unsat",
+        {
+          "clauses": 128,
+          "iterations": 2
+        }
+      ],
+      [
+        79,
+        "unsat",
+        {
+          "clauses": 134,
+          "iterations": 2
+        }
+      ],
+      [
+        83,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        89,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        97,
+        "unsat",
+        {
+          "clauses": 152,
+          "iterations": 2
+        }
+      ],
+      [
+        101,
+        "unsat",
+        {
+          "clauses": 156,
+          "iterations": 2
+        }
+      ],
+      [
+        103,
+        "unsat",
+        {
+          "clauses": 158,
+          "iterations": 2
+        }
+      ],
+      [
+        107,
+        "unsat",
+        {
+          "clauses": 162,
+          "iterations": 2
+        }
+      ],
+      [
+        109,
+        "unsat",
+        {
+          "clauses": 164,
+          "iterations": 2
+        }
+      ],
+      [
+        113,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        127,
+        "unsat",
+        {
+          "clauses": 182,
+          "iterations": 2
+        }
+      ],
+      [
+        131,
+        "unsat",
+        {
+          "clauses": 101,
+          "iterations": 5
+        }
+      ],
+      [
+        149,
+        "unsat",
+        {
+          "clauses": 204,
+          "iterations": 2
+        }
+      ]
+    ]
+  }
+]

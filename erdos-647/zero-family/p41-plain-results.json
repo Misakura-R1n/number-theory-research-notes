@@ -1,0 +1,20 @@
+{
+  "label": "p41-plain",
+  "B": 219060189739591200,
+  "first_t": 13045650,
+  "count": 1000000000,
+  "mandatory_prime_shifts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "sieve": "B=219060189739591200 first=13045650 count=1000000000 jmax=12 prime_limit=100000 dense_survivors=5814562 survivors=14367 sec=3.44277",
+  "hits": []
+}

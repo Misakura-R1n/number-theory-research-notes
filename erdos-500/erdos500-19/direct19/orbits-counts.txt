@@ -1,0 +1,1 @@
+orbits 1475131, min 15, max 1548 for 1909 seeds

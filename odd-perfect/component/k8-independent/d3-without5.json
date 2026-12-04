@@ -1,0 +1,12 @@
+{
+  "D": 3,
+  "first": 3,
+  "counts": {
+    "prefix": 16677,
+    "two": 15955
+  },
+  "capped": 0,
+  "support": [],
+  "large": [],
+  "maxF": 22539168000
+}

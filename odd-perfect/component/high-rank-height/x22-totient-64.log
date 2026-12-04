@@ -1,0 +1,10 @@
+BEGIN 10000000000000000000000 9 27144178
+RANK 9 prefixes 7631394 leaf 6451648 p_tests 49064279 product_prefixes 4845468 suffix_calls 498756 suffix_residues 1581120 suffix_factortests 336402261 suffix_completed 91 product_states 107606 lattice_excluded 5049762 D_tests 0 integral 0 supports 0 seconds 1.73712
+RANK 10 prefixes 2173205 leaf 343050 p_tests 4318327 product_prefixes 197720 suffix_calls 1569952 suffix_residues 1115924 suffix_factortests 175776753 suffix_completed 275 product_states 1069 lattice_excluded 1551360 D_tests 0 integral 0 supports 0 seconds 0.572534
+RANK 11 prefixes 382586 leaf 1254 p_tests 21749 product_prefixes 410 suffix_calls 316312 suffix_residues 454914 suffix_factortests 19494105 suffix_completed 13 product_states 1 lattice_excluded 239198 D_tests 0 integral 0 supports 0 seconds 0.0980304
+RANK 12 prefixes 51244 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 40569 suffix_residues 127360 suffix_factortests 1484442 suffix_completed 0 product_states 0 lattice_excluded 26314 D_tests 0 integral 0 supports 0 seconds 0.0166969
+RANK 13 prefixes 5527 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 3439 suffix_residues 40895 suffix_factortests 178024 suffix_completed 0 product_states 0 lattice_excluded 1451 D_tests 0 integral 0 supports 0 seconds 0.0037765
+RANK 14 prefixes 325 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 86 suffix_residues 192 suffix_factortests 856 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 5.45e-05
+RANK 15 prefixes 19 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 2.4e-06
+RANK 16 prefixes 3 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 8e-07
+COMPLETE 10000000000000000000000

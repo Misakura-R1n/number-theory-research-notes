@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "A339818.seq": {
+      "url": "https://raw.githubusercontent.com/oeis/oeisdata/121d610dbf46e5f606ed23e9c690c56002720808/seq/A339/A339818.seq",
+      "sha256": "36c85172b126b9f2b1c5c80d9e02b56adb2c0af3a2f1bcd15edd688bb4730174"
+    },
+    "b339818.txt": {
+      "url": "https://oeis.org/A339818/b339818.txt",
+      "sha256": "e2738c978f88313a71040d6e0d33f6bf8bb93c254e3083c5d249343f8eb1c708"
+    }
+  },
+  "domain": "Carmichael cofactors m < 2^64 listed in A339818",
+  "counts": {
+    "tested_cofactors": 22784
+  },
+  "matches": [
+    {
+      "radical": 5187,
+      "delta": 3,
+      "support": [
+        3,
+        7,
+        13,
+        19
+      ],
+      "passes_necessary": false,
+      "possible": false,
+      "pivot": 3,
+      "deletion_abundance": [
+        22615408448000,
+        11304042010443
+      ],
+      "witness": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "m": 14,
+  "layers": 2,
+  "minimum": 7,
+  "host_size": 113,
+  "distances": 95,
+  "globally_can_be_rich": 42,
+  "stats": {
+    "diameter_orbits": 273,
+    "states": 6143
+  },
+  "hits": []
+}

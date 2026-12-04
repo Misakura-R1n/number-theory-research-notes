@@ -1,0 +1,15 @@
+{
+  "n": 8,
+  "threshold": 34,
+  "parents": 90,
+  "models": 69470,
+  "counts": {
+    "34": 14301,
+    "35": 343,
+    "36": 6
+  },
+  "classes": 14650,
+  "input": "6983bc519cbc85f18a8d7b055e141000a3fc82771893298c58397ee82e7ee62f",
+  "sha256": "ded0bb788c1031d310575119f8abd9524c4db4840266ebb56be98805f077c5eb",
+  "seconds": 1.25
+}

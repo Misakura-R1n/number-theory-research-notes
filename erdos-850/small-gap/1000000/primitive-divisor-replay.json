@@ -1,0 +1,27 @@
+{
+  "bound": 1000000,
+  "sympy_fundamental_replay": true,
+  "checked_fundamentals": 21731,
+  "gaps": 8599,
+  "counts": {
+    "U_full_tests": 257313,
+    "divisibility_prunings": 664822
+  },
+  "unique_twins": 275,
+  "unique_triples": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    107,
+    126,
+    149,
+    179,
+    191,
+    225,
+    382
+  ]
+}

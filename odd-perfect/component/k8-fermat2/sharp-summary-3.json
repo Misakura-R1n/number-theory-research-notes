@@ -1,0 +1,50 @@
+{
+  "elapsed": 0.7929742999840528,
+  "rounds": [
+    {
+      "level": 0,
+      "subcells": {
+        "sharp": 171,
+        "open": 964
+      },
+      "remaining": 964,
+      "initial_boxes_with_cells": 964,
+      "projected_u": 2721421181
+    },
+    {
+      "level": 1,
+      "subcells": {
+        "sharp": 1915,
+        "open": 1938,
+        "original": 3
+      },
+      "remaining": 1938,
+      "initial_boxes_with_cells": 862,
+      "projected_u": 2227381260
+    },
+    {
+      "level": 2,
+      "subcells": {
+        "sharp": 3202,
+        "open": 4541,
+        "original": 3,
+        "empty": 6
+      },
+      "remaining": 4541,
+      "initial_boxes_with_cells": 825,
+      "projected_u": 1970340882
+    },
+    {
+      "level": 3,
+      "subcells": {
+        "sharp": 6045,
+        "open": 12111,
+        "empty": 6,
+        "original": 2
+      },
+      "remaining": 12111,
+      "initial_boxes_with_cells": 696,
+      "projected_u": 1071203505
+    }
+  ]
+}

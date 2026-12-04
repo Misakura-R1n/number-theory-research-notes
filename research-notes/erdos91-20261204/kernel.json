@@ -1,0 +1,23 @@
+{
+  "frozen_statement_sha256": "7467bb9b6dbb674c50a942115c18db6124ac7e2bf830b8838edbcb90be7dbe80",
+  "source_sha256": "2f3a613bdadf013a3be54ace7e9d9836e4a496a897aa4300f2ebe1b9ee5ab403",
+  "theorem": "erdos91_frequently",
+  "original_quantifier": "∀ᶠ",
+  "proved_quantifier": "∃ᶠ",
+  "compiled": [
+    "'DistanceConfigurations.deletion_labels' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DistanceConfigurations.explicit_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DistanceConfigurations.nonsimilar_in_block' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DistanceConfigurations.matching_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DistanceConfigurations.jump_vertex_cover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'DistanceConfigurations.nonsimilar_optima_of_distinct_removals' depends on axioms: [propext,",
+    " Classical.choice,",
+    " Quot.sound]",
+    "'erdos91_frozen_iff_jumps' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'erdos91_frequently' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "kernel": [
+    "replaying Erdos91Verified"
+  ],
+  "verified_object_sha256": "349a41c9c39f0c584fe8d51900cf22661e9559e1fce4d8b8a33b732ce27b7085"
+}

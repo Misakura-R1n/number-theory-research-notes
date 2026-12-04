@@ -1,0 +1,20 @@
+{
+  "task": "L-goldbach-blue-cubic-eighth-sparse-saving",
+  "scope": "frozen proposition with an explicit bound on the size of A+A",
+  "frozen_sha256": "b09aaaf8a23b3ebd6b06a12cef77bcf18032328f29f2e7f63b002bf4692e8905",
+  "declaration": "CubicSumset.restricted_frozen",
+  "official_submission": false,
+  "reference_commit": "bfa5e3a8490c2f7fd898ad1648fb1a15751b33ea",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_sha256": "2fea230d46d7a7673920bacd1bf5040392855cd8186891611c1a2e1b661586ac",
+  "community_dependencies": {
+    "Conjectures.Cuts.Taskf7c18a375028fb1ff2783f5b": "c5286ed3d02daa3ea7e7799e0a250c029d2be4fc9cf36ce8d3c883be1fcae7bf",
+    "Conjectures.Goldbach.FareyHyperbolaRectangles": "556801fae1aa9aae44b1bad1933d207803067073b345870508bb9485a834ca47",
+    "Conjectures.Goldbach.CubicFixedLinearDefect": "1a3eabaaff81924a5489d0cb2d1a71df39135c2dadc14edf73d493918d7db70a"
+  },
+  "axioms": "'CubicSumset.restricted_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "compiler": "",
+  "kernel": "replaying CubicSumsetVerified",
+  "check_seconds": 47.43,
+  "exit_code": 0
+}

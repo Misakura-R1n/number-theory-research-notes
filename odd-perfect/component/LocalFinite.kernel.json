@@ -1,0 +1,13 @@
+{
+  "source_sha256": "eb1d4856c9b63a4d29bbb5d94186fb99bc028b8fca4560e27748f137643e2f9d",
+  "frozen_statement_sha256": "99a7538f679e6288cf5c887d3d05183750b83f525765bed9da820e6f225c3e54",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "theorem": "PrimitiveComponent.LocalFinite.frozen_iff_bounded_squarefree_test",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "kernel": "replaying LocalFinite with --fresh",
+  "kernel_exit": 0
+}

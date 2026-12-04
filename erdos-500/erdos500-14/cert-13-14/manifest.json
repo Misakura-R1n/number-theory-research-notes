@@ -1,0 +1,1389 @@
+{
+  "input_sha256": "3e06eeb73591f0595f9b88e16bae91a1d45fa985a521e542bc89dd6a8dbab7af",
+  "parents": 138,
+  "results": {
+    "UNSAT verified": 138
+  },
+  "records": [
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "264ecc7a0f4398b83a9d07a62825b81f9cedfc53799fb2fa3b8926b8e53d878a",
+      "proof_bytes": 9483,
+      "conflicts": 203,
+      "mask": "f801ff800ffdf3ffffdf3e3ffffdf3e01fffffef9f00f07bffffdf3e01e0f03c",
+      "file_prefix": "306baf7f6fce099cf652",
+      "cnf_sha256": "8d9a391d56f27ad3f0c738ccf2a93742b929de5d33296e09905590160e3e89d6",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "81d672cd2816a610adb118b67ba73cbf3151947ae3b33fec183344bdc6edcae3",
+      "proof_bytes": 12436,
+      "conflicts": 132,
+      "mask": "f801ff9ff39c73ffffdf31fffffdf31c1dffffef98e0e073ecffdf31ce2719c7",
+      "file_prefix": "8e418dbae8f0b72fefa1",
+      "cnf_sha256": "f71972ea93dc3776fa95ac161daf013af66374b25482c219fc4417061a09fcf7",
+      "elapsed": 0.097
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "8e4f801ef2bd8affda8b85718c98ceded141346b3b5d0a5d335defcdf1cb8083",
+      "proof_bytes": 12022,
+      "conflicts": 223,
+      "mask": "f801ffb48ffdf3ff7bcf1e3ffffdf1e21fffffef8f10f07bffffdf1e21e0f03c",
+      "file_prefix": "8c0607d150dc376161f2",
+      "cnf_sha256": "4650366e4f83cca3468517455294ddd5699bbd6e4e428ace7e62e0b6ffedf688",
+      "elapsed": 0.089
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "ad9d756bd0e8c625eea022cc8a67049e02b4729420fbdbce26ba316d494bd09e",
+      "proof_bytes": 18076,
+      "conflicts": 168,
+      "mask": "f801ffb48ffdf3ffffdf1e3ffffdf1e01fffffef8f00f07bffffdf1e01e0f03c",
+      "file_prefix": "40eb9088b34fcc4e8362",
+      "cnf_sha256": "271fe1ade05a925642bae85eb2067061137f7a095af6d0f6263bd57e3db851ef",
+      "elapsed": 0.085
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "2b228a6653edb0ba34b8257225ead3eb46139602e057f21697cff2d8118f4e1c",
+      "proof_bytes": 7216,
+      "conflicts": 143,
+      "mask": "f801ffb4fffdf3ffffdf1c3ffffdf1c01fffffef8e00f07bfff79e03c3e1f07c",
+      "file_prefix": "1f6114bcf7d084030fb9",
+      "cnf_sha256": "e299ed20e2c150830935f79163cf77b96be2a3c51166c179186f448602b53109",
+      "elapsed": 0.077
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "3f482190a65e800ffa93bf4f36c066522e812c7bb9ebd31bb88dc9b0d2b3522f",
+      "proof_bytes": 13131,
+      "conflicts": 201,
+      "mask": "f8fe31992ffc4fffdedcf67ffffdcf649bffffee7b24d06bfeffdcf649a328cb",
+      "file_prefix": "7874635bba10eb6082df",
+      "cnf_sha256": "e30c940c2e36bcfda5508c8a7ada47505429d4987d4def15730a1c777e2a9508",
+      "elapsed": 0.077
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "de34c731198f1bd4c7489c3eb63c969fa9cb995cacf2ca31f5909a66bc8b133b",
+      "proof_bytes": 9191,
+      "conflicts": 210,
+      "mask": "fe91ff9ff39c73ecffcf31fffffcf31ce3ffffe798e71077ffffcf31ce20e83a",
+      "file_prefix": "c3e1b143beb4c3a8a89c",
+      "cnf_sha256": "b5e9cead119928e0ea900c6dfaed13f575f060ba2b93d34fa295fb8d02ff0b9d",
+      "elapsed": 0.076
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "38ecf4c570f3ddbf0d2d62ff62bb696455c48e72e0d40da9cbf1d123c3ec3f39",
+      "proof_bytes": 13645,
+      "conflicts": 277,
+      "mask": "fe91ffb48ffcf3ff7bcf1e3ffffcf1e21fffffe78f10f07bffffcf1e21e0f03c",
+      "file_prefix": "22ec22fe02d397c077ea",
+      "cnf_sha256": "88417d940b8fa5f47fa2a4c859876377960a8c82278c8f918d29d51a1dbcc73b",
+      "elapsed": 0.079
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "825798657ff2ecfcc14b72fa0e6e5ac0ab469ccb39347fbcf4ed4b3c8931664f",
+      "proof_bytes": 64065,
+      "conflicts": 1261,
+      "mask": "ffd9ffbecffc73ffbdc70e3ffffc70e11fffffe38708f079ff39d8f1f1f8f63c",
+      "file_prefix": "7572d0e951cc80a12d32",
+      "cnf_sha256": "4d07df4fe7e28e528c4e2ab86318834a33d584c68dfda9c5b2c61d7cbb164387",
+      "elapsed": 0.106
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "bc92f331704d3524fd19c2b0fe6dda03d0a960ea68f93955a64462e7d98086fa",
+      "proof_bytes": 33802,
+      "conflicts": 728,
+      "mask": "ffff760ffff789fefff89cc7fff789c383bffffc4e1c630e40fff967c7c5e3f8d",
+      "file_prefix": "cb5736e115d5cfb23d7b",
+      "cnf_sha256": "599f48619726edce1a49fd9d0538d7a05dd75d88e904c2045ba7d5b57fd516ba",
+      "elapsed": 0.091
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "51a091b1aa533e3c66092de5454e584ddd7a84d769323fcb0b66e6aaf2e1fbc8",
+      "proof_bytes": 38334,
+      "conflicts": 882,
+      "mask": "ffff76b379906deafff9613fffff89dbac7ffffc4edd6311bfff789dbac61c873",
+      "file_prefix": "5e31c863f0cb7c6517a5",
+      "cnf_sha256": "a70982769c67228853e3614319eed2a8390b9674b1f051d77f052d539354ec65",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "6f336ffd5ce8814147484b199046351fc2e17e0088546a4de6524b155dfac86f",
+      "proof_bytes": 37059,
+      "conflicts": 813,
+      "mask": "7fffd981fecc0e7bfee707cf9ffff07cf878ffff83e7d83c1fffff07cf87983e0e",
+      "file_prefix": "ddefaa628015fa581e6b",
+      "cnf_sha256": "20a7b5bca87c7ce611fab5671382fc3ef59ec588c5994320b739da0bd900a48e",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c89ab5b3ec7bb9a9af48f298c70a0c6f024eaa6369a1ebbdef254db75d6abc18",
+      "proof_bytes": 56975,
+      "conflicts": 1236,
+      "mask": "348fe91f79ff39c73ecfbcf31ffffbcf31ce3fffde798e71077ff7bcf31e1d0ec3a",
+      "file_prefix": "9de945d7baae880d105f",
+      "cnf_sha256": "c7ce697880e618962251c5110fef1d44840bf9f664dde2c89f0f5a1a922b8221",
+      "elapsed": 0.111
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "1de1b3a9d93db5cfde24457506b23c9e909fda10bd27c6c3d8b3ae789e0301df",
+      "proof_bytes": 66719,
+      "conflicts": 1363,
+      "mask": "348fe9ff7b4ffbce3f7738e23ffffbce1c23ffffde70e11f07bf77391e3e3d1f47c",
+      "file_prefix": "b37836f5c78f7954b390",
+      "cnf_sha256": "f45005e50268c081a3147922d954294b534a06bec452ed9679c216dac5b4e3f0",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "56ddb7b094a23b753a165b405a90b378d77e257d55a20bdc59aee2ad308b2a82",
+      "proof_bytes": 64896,
+      "conflicts": 1138,
+      "mask": "1f488ef327d9ff165bfdd3edb4ffff3edb4cb3fff9f6da6590cbbff36db4e4d26c9b",
+      "file_prefix": "78df0ba9330609c79981",
+      "cnf_sha256": "356124307dd0a7574677f32ba6cd659c64551d743076a000df3968e273427ec5",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "31a6efe080e1c476ad18626594553f1db1c11176e672ee1e00fe5ad8f1677919",
+      "proof_bytes": 36365,
+      "conflicts": 735,
+      "mask": "3c00f801ff80ff7df3ff0fbebd3fff7df3c03ffffbef9e01f07bfff7df3c03e0f03c",
+      "file_prefix": "c4a16f2b646da81b5148",
+      "cnf_sha256": "86889da5d6fa45c9716d09ae7318f02927bbfe5db2bb577c8a53f554c17fbe7f",
+      "elapsed": 0.096
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "971c58b3808bde80d6f25c487d693f82cee59c142251b2d6442152c87ce98a7f",
+      "proof_bytes": 66474,
+      "conflicts": 1169,
+      "mask": "3c00f801ff87ff7df3fe0f3c87ffff7df3807ffffbef9c03f07bfff7df3807e0f03c",
+      "file_prefix": "44f7d2a4d243d9d49e65",
+      "cnf_sha256": "1de58f12f003125969863ae317da3baa722622db370d5438d20f6f42aef70935",
+      "elapsed": 0.107
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9abb22e32d8fb91512c1db47664dc3d303e9962692223ee363281c84816a64df",
+      "proof_bytes": 33174,
+      "conflicts": 698,
+      "mask": "3c0f77f76b3408c6fffff789dfbfff789df839fffbc4efc1c0e2aff79613ec763d8f",
+      "file_prefix": "366f46fed16f4373532f",
+      "cnf_sha256": "93cff103c2aa7049ca896736f3149ee88ffebc8b0b9330015aebe4e39521e876",
+      "elapsed": 0.094
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "8cbf2a3935bf7cda801dc96899beec5a6f6bcba2dbad009c104c44aa3ed09239",
+      "proof_bytes": 80609,
+      "conflicts": 1500,
+      "mask": "3c0ff3e610ffff799ffff799c1800ffc6fe7e7f7fbcce6263f93fff799c3839e3877",
+      "file_prefix": "4166394c80ddf6fc6c60",
+      "cnf_sha256": "ca1b00695a5db28cf56b8a85ce3e81664ee5313d01cd472f3bbcf07785407f6f",
+      "elapsed": 0.115
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "46a04ec4ebbad131c7430ef12ef1e5b3903f5e285dd40f46c5a1734621d55c97",
+      "proof_bytes": 76856,
+      "conflicts": 1425,
+      "mask": "3c7ff7fc11c00ffdcc0ff79cfe3fff063bcfcdfffb81ff3e20effff703fe7c41d836",
+      "file_prefix": "c51743d6a6723c47b497",
+      "cnf_sha256": "b28341bcebdbb0de4f23f8ae2cecfc25cc0115e1abbff33569fbf8a4e0e5a89d",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "320837de8314d61c40125f7f9bc9faddb56fd33d98fdeaeeb8e564300f9de054",
+      "proof_bytes": 11879,
+      "conflicts": 215,
+      "mask": "1fc0018003fbb667ffb7fe4f398fffe7ffa718ffff3ffd38c703bfee7ffa718e388e3",
+      "file_prefix": "47f48041c4557d22edc6",
+      "cnf_sha256": "0d1646afc2a9f0ba6060311a2aac4aa83414ddabe3b1843297ff8f649aa651b4",
+      "elapsed": 0.081
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "ca79745ea6a42b12667c1bda2618aa651bd5f246e7ae0e464a82c5e4daeca0cb",
+      "proof_bytes": 60641,
+      "conflicts": 1277,
+      "mask": "7fc0038007f9ffc1e7becc7ffb0fec3fdf31cf3ffe3ffd86793cbffc7ffb0cf27901b",
+      "file_prefix": "01db511e2f0dc39d434e",
+      "cnf_sha256": "f3b37962258da35d1671bbc607c0acb3118f16f51e180daf9d2af3cfa8ccf6b9",
+      "elapsed": 0.111
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "0debb4cdc163fc473c2e1a6aacd4e2efb5d1360e96f37be10c6621e8ad1bb4f3",
+      "proof_bytes": 81716,
+      "conflicts": 1727,
+      "mask": "7fc0038007fbffc5f7becc7ff90ea43fdf2f2f3ffe3ffc8679bcbffc7ff90cf37901b",
+      "file_prefix": "d6e379ae82933a2bf0f8",
+      "cnf_sha256": "831ef2acc6be209e1f4c10e2d9385d3cfccb4aa04d4e10f3b622a855d90b45d1",
+      "elapsed": 0.122
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "24ef22ff4ad00a4c322dc888ae225f0b4b83b12ab01355f20e7163b4a771d8fb",
+      "proof_bytes": 40909,
+      "conflicts": 903,
+      "mask": "7fc003fd87c3ec3fc77ecc7e7cf1ffc7e7cf0f0ffe0f3d8f87c3fffc7e7cf0f183e1e",
+      "file_prefix": "f81aad9b7c8c580bdc4d",
+      "cnf_sha256": "8419f68bbc9f324980972a6fd77cf659d0d11b9d81423081f8e042d086dc8367",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "bed58dabbe5ff58fb15d387dbd8307c9e4f6c095b36ab1f0ddada8077e4b6cb7",
+      "proof_bytes": 346492,
+      "conflicts": 2404,
+      "mask": "d2000f801ffb487fdf3ff7bcf1e3ff83ef9f21fffbfef8f10f87bff7fdf1e21f0f03c",
+      "file_prefix": "3b324ac1f468cc371e15",
+      "cnf_sha256": "99c83ca74398cbe90b2899f0271dfd4641e42bf4eaf76433f2dda1561bb0acfa",
+      "elapsed": 0.182
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e58489c309103e6a1e6269f58a22373515f3a8dc2e5a4ede85b0e289f5dc28b4",
+      "proof_bytes": 328905,
+      "conflicts": 2183,
+      "mask": "d2000f801ffbec7fdf3ff7bcf0e1ff81e7b1f1fffbfef8710fc7bff7fdf0e21f8f03c",
+      "file_prefix": "5a2204e7cb56c1c5db9f",
+      "cnf_sha256": "5a4394ca005b11c1fd6e406281da05bc5bb5aa75020b873060a39153ba110874",
+      "elapsed": 0.176
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "1542a724ad86c57770b4c930b56fa236bd4036632cc898c63dd65c91caffcb76",
+      "proof_bytes": 35594,
+      "conflicts": 754,
+      "mask": "d234878fe318379cdcffe7bdcf9bfe7bdcf9867ffbdee7cc3319bff7bdcf9a1833c33",
+      "file_prefix": "206ec33736fda649356c",
+      "cnf_sha256": "347a746868821ad031e8dd0a97b29efa400aeec34f46ad3acbc1fd0bec09e8d7",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "3d93e06425eced20b351201b29296fb0e8385e7e28fe52dd186504929c35fd48",
+      "proof_bytes": 32872,
+      "conflicts": 757,
+      "mask": "d234878fe318379cdcffe7bdcf9bff7bdcf9867ffbdee7cc33863fe7bdcf9a18338cf",
+      "file_prefix": "7d12ba1f7016c947faff",
+      "cnf_sha256": "210a43770ac938552a369ae14f4b7e064b01035c9a7735748ddd845091223c20",
+      "elapsed": 0.092
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "932aca1913c8f01ed3e14419d331ca410548a5ff6fbb40a0c2f33308e38b4e5c",
+      "proof_bytes": 74047,
+      "conflicts": 905,
+      "mask": "ed8b69e90ce748672f37f9ccfdfb7f9ccfdfa07ffce67efccc663ff9ccfdf998ccc0f",
+      "file_prefix": "c903f3f3dc6144e45b0c",
+      "cnf_sha256": "6afb1180b51099db7dfd74fa696a0d9609af3c6ce984a545f71c31c2c7a35a1c",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c063614e77251690f9045083f613367440a3726db27e505504fd8a10d3acc8ed",
+      "proof_bytes": 6937,
+      "conflicts": 155,
+      "mask": "fefef481e1f400b7ff800b7ffbe3ff485efdbd9ffa4df5f9f80bfff49bebf3f01781e",
+      "file_prefix": "7ec353d72ce36345fd5d",
+      "cnf_sha256": "8679d709e13549a2dbb448560084fb2bc733387c306a9dc77549e800c6661afb",
+      "elapsed": 0.076
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "dff3bb67bae1dac473443aa0ddad8863073aa45e543d8343183ed6e6ed1f66a6",
+      "proof_bytes": 10285,
+      "conflicts": 215,
+      "mask": "ffbfe1801ce400e73f07f18dfffb7f18dfffb99ff8c6fffdcc663ff18dfffb98cc00f",
+      "file_prefix": "6870f5f0c0d0e488a657",
+      "cnf_sha256": "9b09f318fca239826c33e3a67fcc31ab19cd597a22f78df2984eb1c88efc6438",
+      "elapsed": 0.082
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9c7bc68fbabda05927899f2b8a0e242c91855a92b9873b6b4d9bc3ac04c52fb3",
+      "proof_bytes": 10685,
+      "conflicts": 197,
+      "mask": "ffc0f0801efc00f7ff000f7ff3e3ff0fbfbf3f1ff87dfdf9f803fff0fbfbf3f00781e",
+      "file_prefix": "3d2166f60e1fcb5e6662",
+      "cnf_sha256": "7126170660d4689f9dde07e6d026f800a88d3910c04a028471e0722923b163dc",
+      "elapsed": 0.079
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "56bbb8980008315aaed99df37f7e182b072b4eee8b998eddb778da4b326130a4",
+      "proof_bytes": 29715,
+      "conflicts": 675,
+      "mask": "fffff07fe003ec39e7c00fffffe000fffffe3e1ffc20810eff7fb487befde3e1f03fc",
+      "file_prefix": "6645740dbe0656505b6d",
+      "cnf_sha256": "28775828c8aa20b31322016c548c91984f69188b469f92c6640a9ed8847d2d19",
+      "elapsed": 0.09
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "15497b1d876221f02cdcdd9062924000c0162f07bdaac6c6d729cd646991387b",
+      "proof_bytes": 29150,
+      "conflicts": 441,
+      "mask": "fffff07fe003ec39e7fec39e7ce000fffffe3e0007fffff1f0f81ffc61831f1e7f9fe",
+      "file_prefix": "bad8d4f2b0c7690bb764",
+      "cnf_sha256": "cf31792f1b838c329fd67c709916f9fbbfed0e7c18de6f3d8fbb2d7ac6231b05",
+      "elapsed": 0.11
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "0729d36860d355e47cc87d64a7b5d07460d0ed5198b271eaf2ab3cbee15b5d63",
+      "proof_bytes": 39377,
+      "conflicts": 812,
+      "mask": "fffff0ffe10bff08403ef0846cdc00f7bfffff8007bdfffffcf800ff7befdfd9f07c0",
+      "file_prefix": "d6c85a30a0ea53273679",
+      "cnf_sha256": "b161fe17e42b38159746256314e23460ff04d9d98161cc456250818a1fe8f863",
+      "elapsed": 0.1
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "43ec3618d55fe44e5c068ad846520f460c2bc92d7b34b34fe8c6584b7acecdc5",
+      "proof_bytes": 36796,
+      "conflicts": 586,
+      "mask": "fffff27fe403fe20e3c00dfffff000dfffff3e17fd28a146bf5fbda5aebd73e1f053f",
+      "file_prefix": "397f293e690b88db3ba6",
+      "cnf_sha256": "b538ffefe58156e199c20e3d46bab84ed2ca3c01c4718be7fc283d2f99255945",
+      "elapsed": 0.102
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "89cb6d185ac4a38efa2f7b41c6763281f115288d52cab618ef36aba24472f4c2",
+      "proof_bytes": 14524,
+      "conflicts": 255,
+      "mask": "3d27490001ffc00ffff3fe7bcf1e3fe7bdf3e21fff3dff9f10f07bfe7bff3e21e0f0c3",
+      "file_prefix": "10769d2d2c27f302ec56",
+      "cnf_sha256": "de0488f6e4bb0560fae1a7fcf824f1b44a7668322a3c6279779385db5e46077e",
+      "elapsed": 0.082
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "df7691dc084fbf151d4b037c67c1a0db71050468938ab2e21ceeeb083074f297",
+      "proof_bytes": 92265,
+      "conflicts": 1689,
+      "mask": "3d27490001ffdfe39c73ec7bff31ffe7bff31ce3ff3dff98e7118bfe7bcf31e1d0ec3b",
+      "file_prefix": "bf0f768d6526c846ff27",
+      "cnf_sha256": "8fe63914548251030561d12e0bc4e1fd34fd82079127e46053b68dd53d703141",
+      "elapsed": 0.12
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "410f89cbb1e8d3b0e5b95ffb2725cc65e16836603c1d4b482e251c65073f0f25",
+      "proof_bytes": 59398,
+      "conflicts": 1360,
+      "mask": "700000f801ff801ffdf3feffdf3e3feffdf3e061ff7fef9f00f07ffeffdf3e01e0f83c",
+      "file_prefix": "d1177e82489549756256",
+      "cnf_sha256": "4a74867df441c2dc27a2641da4555539670abb42ac297f4685885f2a57a0b4ff",
+      "elapsed": 0.106
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "047a38d00f3616b5411a49aa85417218062050a9e5babf275af6e5cb32d332ca",
+      "proof_bytes": 67607,
+      "conflicts": 1536,
+      "mask": "700000fe91ffbfeffcf3feffcf063feffcf01c1fff7fe780e0f07001ffdf3e3e1f1fc7",
+      "file_prefix": "70b9e1d8c64f792849a3",
+      "cnf_sha256": "319a5b7d93f5b219282781cc53b9edb762d5e6d047ac636803cf1593bc5bfbb5",
+      "elapsed": 0.109
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "ea49bb2e335a829c27cdcc943c0c9d34fd1baf311113d1d9da37cf429673abda",
+      "proof_bytes": 12337,
+      "conflicts": 194,
+      "mask": "7004010001ffc00ffff3feffdf3e3feffdf3e01fff7fff9f00f07bfeffff3e01e0f0c3",
+      "file_prefix": "2e0a79cbe8e55d478559",
+      "cnf_sha256": "05465b6ea80a1c58ace2f448253070e4bd4fc2905224f1cc4371697f3224e6ae",
+      "elapsed": 0.082
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "37b9bf9cf0349a605ed3467d7427465a899f5d0a8a47be5b699d69f138b5c5f1",
+      "proof_bytes": 7971,
+      "conflicts": 171,
+      "mask": "7004010001fff48ffff3feffff1e3feffff1e061ff7fef8f00f07ffeffdf1e01e0f83c",
+      "file_prefix": "eb336692d8038596873d",
+      "cnf_sha256": "0fbbd1cc6ac38e262bcf680214ccda4eeb993e0a6c480a5e8841975a4869a365",
+      "elapsed": 0.084
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "6cfa82fc4688a2ee7847af1dc98ee7338db60985ecbc3c62aa0784ec1789ae8d",
+      "proof_bytes": 28985,
+      "conflicts": 376,
+      "mask": "7004010001ffffebdd73feffff11ffeffff11c63ff7fef88e0e077ecffff11ce2711c7",
+      "file_prefix": "1417b76c212d9772fe09",
+      "cnf_sha256": "8135fc2d273f3cd38815dff17ce47a1d2d24d80b2bdb675cd5cf06c0bee1e754",
+      "elapsed": 0.087
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c66c6144644bc9070108f8bf277e0519511f0e0296fa0801b39399c55886cd23",
+      "proof_bytes": 73964,
+      "conflicts": 1259,
+      "mask": "71c47e1f03ad87e18db1feef27f9f8ff785fc47bff7793fcf821effeef27f9f043d8c6",
+      "file_prefix": "7f1e3e28a286757944c4",
+      "cnf_sha256": "a5a0ca2afcdc091dcd70361dac6ef8e2797b8e069722c1203345bafc9c7addb5",
+      "elapsed": 0.132
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9133dd3974c517d2f3cba1512d44db826e3b9df01ef1e6e03240203f3e23aa96",
+      "proof_bytes": 81297,
+      "conflicts": 1768,
+      "mask": "71f87ee703ffb81ffc0c7e18df3e7fee703c7b9fff7381e3dcf1847e18ff3e799cf73d",
+      "file_prefix": "2b2edb03f8785830fea4",
+      "cnf_sha256": "3dac50dd462bde94e471bc7a5bb9f12471e6965be07a424316b43a2b42194498",
+      "elapsed": 0.147
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "767d85545adcc4f72c9efb119d8f40e07e714a76413dff79c6c38acd7e733c62",
+      "proof_bytes": 76077,
+      "conflicts": 1307,
+      "mask": "71fb81ff03f047e1fdf47e1fdf4607ee7df47393ff7071dcfcfe3bfee0e3b9f9fc70c3",
+      "file_prefix": "13fa21829305402eb8d2",
+      "cnf_sha256": "0659d7f8cb6d47e8bce03479259463ed24d2ee24eee6565611f2271f3403f852",
+      "elapsed": 0.133
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "5e8a5be4f5417f795398ad8d17fb27243af8b3df3caa564732aa46dc5c8116b9",
+      "proof_bytes": 89562,
+      "conflicts": 1680,
+      "mask": "71fb81ff03f047ee7df47e1fdf4707e1fdf47383ff7071dc7cfe7bfee0e3b8f9fcf0c3",
+      "file_prefix": "c6a55ac3bb5431a023d7",
+      "cnf_sha256": "efa65b188ddb265fd51eba8615ff3b6d798e4736b85e1640acfd24eb31d41112",
+      "elapsed": 0.156
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "8a2ed8df462b8d8c1db69a075e99861b0a5b47be7b8618978e9d09b4e2cd2ec1",
+      "proof_bytes": 62816,
+      "conflicts": 1060,
+      "mask": "77f9fe1bfc4266ee71c26ee73c07f91dedbcfcfdc8ef6de7e7e261fe18c3f9f9db1ec7",
+      "file_prefix": "c115acf407cd2616e60b",
+      "cnf_sha256": "dd0f3a10c5fbff01f36f82f21e1c715cc86709e099b0b3e11ba293267c99f5ee",
+      "elapsed": 0.132
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "33f660b04de312e4ed839115515e2014710e7ae257b161300f45ea32759514e0",
+      "proof_bytes": 75555,
+      "conflicts": 988,
+      "mask": "77f9fe23fc41f81defbb81defb88e7ee71c0fcfcff0c71db1b1e7e7ee71c4fcfc3e73e",
+      "file_prefix": "71f4d4b40225664ba036",
+      "cnf_sha256": "dd10d73c330e93f09a5e5c3ba203e501c5e812951f9ca880ce05f950978cca9f",
+      "elapsed": 0.128
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f306b1cfbbdf0ad93d1a5108442287e97d66ac6a00dad3466688335e04dde1e5",
+      "proof_bytes": 33253,
+      "conflicts": 514,
+      "mask": "7fc00ff81ff080ff85e47eef9e7cbf1177dbb07fff07df7edc81bffe0fbefdb903784e",
+      "file_prefix": "69c0cab14348ffa33845",
+      "cnf_sha256": "6b476c768b11d66ce4ffba8affbb13da25306a702247b7ab415cd9c5375a91ec",
+      "elapsed": 0.088
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "bf570838d6f1a32cff8a4bd48c7a5536f60f74d9f55c76b009092163c2ee0aa4",
+      "proof_bytes": 69798,
+      "conflicts": 1436,
+      "mask": "7fc3f0001fffffe085effe085ec200fffe13dfde07fff09efeff100ffffe3dbdbe2788",
+      "file_prefix": "9ff6bba0ea0a101b9116",
+      "cnf_sha256": "9ce1ce26eaaa28948b0705b69ca1527cc280616f12cc469441aabee6049947ef",
+      "elapsed": 0.115
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "2a061b87111fc6b947775abaab70187d7c03ae4962520bf987f9ee43c0f634c1",
+      "proof_bytes": 41618,
+      "conflicts": 816,
+      "mask": "15fd3f44017ffbe439ff2afbdc8ee7f4421f11aff57def477362bfaafbde8ee51b7f58a",
+      "file_prefix": "365352819dd0e56b3d34",
+      "cnf_sha256": "5426cc8c483f685dc2b63d44f47718d13db89c4c0681d0c326152c49d7f9f514",
+      "elapsed": 0.1
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "b1d3537c00f2b091c0d34aec61e5a46be4e63d87509281f2a1059f00b587761b",
+      "proof_bytes": 64398,
+      "conflicts": 1242,
+      "mask": "187c5f12be22167fef5d38cd6ba0fe7fef5dc5cfd3ff7aee2e7e1607fef5df807fc1f07",
+      "file_prefix": "00b790d02942102ff38b",
+      "cnf_sha256": "f9f691718a6fe298f7f418108c72a6340d525dd39b51b48b604a020b3e25da1e",
+      "elapsed": 0.109
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "656d558d559e43c37716064dc3bf57fe71a4bb6db998fe9736ff8051be4343ac",
+      "proof_bytes": 62744,
+      "conflicts": 1441,
+      "mask": "187c67fecffd127fe8821f1177dfbdf1177dfbcb03ff78e3c7d8ec38cd1e78f34fa78ff",
+      "file_prefix": "4f963ccff361e657e809",
+      "cnf_sha256": "9fa1b2e8e508cfd5ee36a8bcd633405e949572246aec8589139cb60b1a53c716",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "03f11d1050bd07106a7975c0100a562b293c29b548ba11b28be652cf46cfe158",
+      "proof_bytes": 56759,
+      "conflicts": 1166,
+      "mask": "1f00c030001ffc00ffff3fcffdf3e3ecffff3e0e1fe7fef9f00f07ffcffff3e01e7083d",
+      "file_prefix": "1122b7d4f5511b42a0f8",
+      "cnf_sha256": "1ecc2145d95c584670f97f6c35a6d6e3feafce4dc9ad8d522ac57fa9e8f626c7",
+      "elapsed": 0.106
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c6a0c432e2fc52ca73f9e6332775c1017900ecc2bc36bc2810ce005f21f953c7",
+      "proof_bytes": 63162,
+      "conflicts": 993,
+      "mask": "1f00c030007ef400ffff3ecffff3e3fcffdf3e01ffe7fef9f00f07bfcffff3e0e00f83e",
+      "file_prefix": "12ef73097225e4bb3f7b",
+      "cnf_sha256": "4a0230b9f38738f36f855f0547ef64acbeeeb1ca79f1ebf361170a03841ba75d",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "1392f744a7fd4bf55550200c229b4240b1673c0fb9ad3bb9667a862170b7fbcc",
+      "proof_bytes": 10552,
+      "conflicts": 129,
+      "mask": "209c67113fbdedffef651ffef65081ffef4505c5ecf94ad7afafd7382319af7f7fbe6f0",
+      "file_prefix": "5db98f70548e2371ed54",
+      "cnf_sha256": "9cc5c1a3b7f2e4bc442002a4966a6cfbcfcb0dc3d07ea9e7c37c96cb699db54f",
+      "elapsed": 0.081
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e4a19e2edd656e58188aaaddbc01d1600d042abaa106ed50bbc28315097ecda5",
+      "proof_bytes": 11150,
+      "conflicts": 272,
+      "mask": "34020087801ff800ffdf3f7ffdf3e3f7ffdf3e01ffbffef9f00f07bf7ffdf3e01e0f03c",
+      "file_prefix": "13cebd912be61eb80b3c",
+      "cnf_sha256": "389f04f7366142b8c7c1e55a3e260cddc258d1baaff2623713740eeb341a9a18",
+      "elapsed": 0.083
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "888ee89a161eaa1977e69f6c698c961cc1b18a80f823f4943f2d726104c7588e",
+      "proof_bytes": 66074,
+      "conflicts": 1158,
+      "mask": "34020087801ff800ffdf3f7ffdf3e3f7ffdf3e221fbffef9f00f07ff7ffdf3e01e0f83c",
+      "file_prefix": "fe77a37017af1f039fbe",
+      "cnf_sha256": "954cb1c2d3b1577f2884a5e5c3b1922371628bd42b33552ba46cedfe0888c788",
+      "elapsed": 0.106
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "39616ad0c1d91c20403cafe7d96576f30e119a7bae2e8d536d2606083c532a8c",
+      "proof_bytes": 65409,
+      "conflicts": 966,
+      "mask": "34020087d49ffbf7bdd73f7bdc8d1ff7ffd711d1dfbffeb88e8e072a4ffd72e2e771dc7",
+      "file_prefix": "208b9d77b27e969c0358",
+      "cnf_sha256": "49cfcf55770afa985a94be9f7b25a348fe58f0dcd9e6658734649aa39a67dcd1",
+      "elapsed": 0.099
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "544a953ed4a523878d64d8333e7625e61ed62a26b2d9fdd08c3ecba33a560129",
+      "proof_bytes": 59679,
+      "conflicts": 1270,
+      "mask": "34020087e8fffb47ffce3f77391dc7f7ffce1c23ffbffe70e11f07bf77391e3e3b1f47c",
+      "file_prefix": "06389c83eb848ea8c995",
+      "cnf_sha256": "bbd9a8a4584fb0c4eafeacd0499b9c08635f957315b4b97495bf87ebc2087b59",
+      "elapsed": 0.104
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "0fdc6168cc1a1eb76f6436748ca9d5dac12f6023847381559255da5ed1b869ea",
+      "proof_bytes": 44462,
+      "conflicts": 875,
+      "mask": "34d2348816fff8b7ffc0ff77bd0e1bf77bf0e1a19a43dff9f2f379f487bff3e5e6f3bc0",
+      "file_prefix": "b5098ba7a045a1922be1",
+      "cnf_sha256": "7c5c0e57b854a622d95a96066d2709937020e869621705b15de64e856b38cc44",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "3b028461521d271c9a0ce9f7cb8346a914ac68d4803f14f22e479466f6b2c3f0",
+      "proof_bytes": 13035,
+      "conflicts": 150,
+      "mask": "37024090001ffc00ffff3f6ffff3e3f6ffff3e061fb7fef9f00f07ff6ffdf3e01e0f83c",
+      "file_prefix": "4f829f6474733802f1a7",
+      "cnf_sha256": "ca1b1f90563ed4062ae4a457d1d9e54ac4bef83abc3476e7d0370ee5064fbf90",
+      "elapsed": 0.083
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "ef953169a0388fe6b0be937549893e635b955e27e8f531669a0ccb45dc929f6f",
+      "proof_bytes": 7840,
+      "conflicts": 135,
+      "mask": "3e7cc0cf819f0400ffdf400ffdf7e3f307ffbf3f1f983ffdf9f803ff3cfdf7e3e00f83e",
+      "file_prefix": "6d1f58089b2bc1ebebd8",
+      "cnf_sha256": "5751f77c4f1c09ff84deb32b58e1aec605283dfea152c53dd6a558ed3556fcfa",
+      "elapsed": 0.076
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9eb843a0b38bf9a7ee91417f322c72eb744d01ce886f61abbf8fee2e836bd762",
+      "proof_bytes": 57643,
+      "conflicts": 994,
+      "mask": "3ef8c0cc81990000cfdf5f337ffff3f337ffbf00ef99bffff998cc7f337ffff33007e61",
+      "file_prefix": "0665185e3fb62ea1e46d",
+      "cnf_sha256": "a7c0e9c9b13fef49eaa8b7093fc98e96f0a9cf00701cad16733dd17069515af4",
+      "elapsed": 0.102
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f7f8661c45fd571f64a8bec2be19e66b65038efa3059df9e0d3ef1b28f0f3ff4",
+      "proof_bytes": 7947,
+      "conflicts": 161,
+      "mask": "3f03bf1f8e3f0400ffdf40e07dfff00e07dfff3d1f8fc1ebf5fcfe3f1f83d7ebf9fc00f",
+      "file_prefix": "f00724aa89b06864c401",
+      "cnf_sha256": "ff14c0560ba3683eeccf008ce081c2f974865a5f21cb5beada94a658591ecff8",
+      "elapsed": 0.076
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "faf821179695fea9d76541396e03e089d5d9430862b60e53846a21337c4d0536",
+      "proof_bytes": 41439,
+      "conflicts": 771,
+      "mask": "3ffc3f007e000347738e00fffffe3c0fffffe3dc207ffffe1fe1f0aabbdf7d3fc3e1784",
+      "file_prefix": "454db35ff1134500bbd1",
+      "cnf_sha256": "21d37ddfbe85534577eefc896572c9a1d1e8c70659ab859dd8b6d446c94eea43",
+      "elapsed": 0.094
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "737c7dba166745157fa6744dcc5528b17b76e8e559570550d1d3f3a8f43dd651",
+      "proof_bytes": 46449,
+      "conflicts": 860,
+      "mask": "3ffc3f007e001f76630c40fffffa7c0fffffa7c0c07ffffc1fe1f0eabbdf793fc3e1f84",
+      "file_prefix": "29a90b85f12c731bd0d3",
+      "cnf_sha256": "6e814e91f6fadb2d518ad7dac567f577de85ccc3bb028a5153e0f55519540556",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "a42b0717c9d30a2e40daafca1fcadbb0e236ef88a9095cb84f4083ef7edb525f",
+      "proof_bytes": 38440,
+      "conflicts": 833,
+      "mask": "3ffc3f007e221347738e00ffffde3c0ffffde3dc207fffee1fe1f0afaad63d7bc7e378c",
+      "file_prefix": "00c58aa1b0ec0615dc98",
+      "cnf_sha256": "d40d338c8687f589302018b5e0b666cd05fee2e1789d6717b1fff5959373fe2c",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "fc5e370384bea50d81b1be99d5351335b3ca1de09d16cc1790148c9f19e07bee",
+      "proof_bytes": 62937,
+      "conflicts": 972,
+      "mask": "3ffcbf207e401f76630c40dffffa7c0dffffa7c0c06ffffc1fe1f0fb29cf399fe3f1fc4",
+      "file_prefix": "96e5454c73f43b61e0ae",
+      "cnf_sha256": "e2476252c27566c6d63fc9ea0c34322445ebf2e5c744c3b0641f21be8f9a778f",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "804de8d08951aad082999250ae61b5bc1c032b241c467a8696446491b19c5aa5",
+      "proof_bytes": 42613,
+      "conflicts": 893,
+      "mask": "410400fffd76b358806feafff9613fefff89dfac7f7ffc4efd63313eff789dfac61c873",
+      "file_prefix": "2a663ef970527845dede",
+      "cnf_sha256": "8fa765616b7a1b96fcd546abf33cacca358d846ff84506a2d36272a922a816cd",
+      "elapsed": 0.099
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "0726a8030b7d33d5e3d0bd210f3e8b1a35211a0457c3c4ef67c19b5fa698da2c",
+      "proof_bytes": 37923,
+      "conflicts": 470,
+      "mask": "7ef83e007c003f57738e01fffffa3c1fffffa3c0c07ffffc1fe1f0eabbdf793fc3e1f84",
+      "file_prefix": "62928af4013dc134648e",
+      "cnf_sha256": "707a245c1423a689b20e34cc30623aa2c49b16263681d9f81f39dc447aed93a0",
+      "elapsed": 0.092
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "6a8dea829eba8dd6e23962fdae912c261f4761b81d20618d7b4b3b7c65a5364e",
+      "proof_bytes": 34528,
+      "conflicts": 647,
+      "mask": "bef8fe3328894eabb59fc1ff797d3abbb59fd39395ddacff609d4ebe44a682ffc77edfa",
+      "file_prefix": "583e032035e2721ce4ef",
+      "cnf_sha256": "a96774e31f89fd1d558a410bd516d3408f03159aa438bf1bf66e58ab6c7f1166",
+      "elapsed": 0.092
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "0d50ae661d9c40b9c39b8a4d51617061b30c19350bc0ec89a2b0221b751e1a37",
+      "proof_bytes": 68634,
+      "conflicts": 1166,
+      "mask": "c003c0ff03e10c1ff781feff79efc7eff79efc4c1f07fef9f01f0ffeff79efc43a1d87c",
+      "file_prefix": "476d7cd246dbab234a1e",
+      "cnf_sha256": "1e9c2ba62acb27c166e552abf107702a5cc37524febd754999b9269404d908d6",
+      "elapsed": 0.105
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "fc7a7224153834695d9ad4511bf036350f476d0e692721f086b1226eb2ffd273",
+      "proof_bytes": 11866,
+      "conflicts": 147,
+      "mask": "c1040100001ffc0fffff3eff79e03fefffdf3c03ff7ffff9e01f07befffff3c03e0f183",
+      "file_prefix": "9f4a35fc80d384b73675",
+      "cnf_sha256": "8354548aa9e8ac546046558eeac24692d4d45fa9089cb7d7a72a863660b6a4af",
+      "elapsed": 0.084
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "550448cf7cc697caceebc93e479e3db286dce9796850f0c895377135ce9e70a4",
+      "proof_bytes": 67230,
+      "conflicts": 1095,
+      "mask": "c10401007dfef34fffe1f4fffee1c7efffe1dc5c5f7fff0ee2e2313e77391e3a3f1dc77",
+      "file_prefix": "b87f6ad4e762d3881c8e",
+      "cnf_sha256": "9c6b9c5b95ed59b2beda2b8f1dd6074c8ef54b5fd23aa32865b02a0e178fb4ff",
+      "elapsed": 0.108
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e5f0d497c4a648801b7ec693f8d7bd650281ddcfdc510f3ce42938c745682661",
+      "proof_bytes": 33744,
+      "conflicts": 682,
+      "mask": "c1071e33820133eff67e7eff67fc37eff67fc343007f83ffe5e5f2feff67fc34ca65f94",
+      "file_prefix": "54783970e1897f10b4bc",
+      "cnf_sha256": "3b39ea8121f0bba5cbdcd19a113eddd4e0244dc4f76ae618476905419857b18b",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f3bdab5e6fa7562f53feeacfd90832aa884c647f54765ad0df55a8f81f1db198",
+      "proof_bytes": 78557,
+      "conflicts": 1249,
+      "mask": "c10787118e2311e3377dfeff77df33eff77df3031cf737ddb86733feff77db304e2799c",
+      "file_prefix": "d80cbe0e8ae048e5029a",
+      "cnf_sha256": "e2cb0144a4bef70bcbeabbadf6bb2636382771f15cd96f8d34b2e9607ce5ccc8",
+      "elapsed": 0.11
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f6ba96eee37bb8b6fdd69ab8b51c5a7803ec9ee547b9f90729b7d6dfeab9c59f",
+      "proof_bytes": 39440,
+      "conflicts": 798,
+      "mask": "c17bdef0c39ef61cf7a15ef31be3c7e3ce47cfb3ff1e723e7d9f341ef09bebd4d197e5f",
+      "file_prefix": "5daa78195fa74da5eb0f",
+      "cnf_sha256": "275b4471fe78eb6f668d7b903072d596f7d47100b982949ebb2e6ce7e40059b7",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e193d8073d35e712b378655fb302e8ae47957eb271f41875600caa4115aa8d14",
+      "proof_bytes": 40124,
+      "conflicts": 890,
+      "mask": "c7044110001ffc11ef7f3eeffff3e3eeffff3e061f77fef9f00f07feeffdf3e01e0f83c",
+      "file_prefix": "de0015d137ccf4875d40",
+      "cnf_sha256": "e54edf597bc96104de8d74dd75fab4d1bbc60f46a1de0b4609389affabba289b",
+      "elapsed": 0.096
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "6ab9b9586f66844a3fb481e442dd30af41b1fa5426567164f85dacb0a35d4dc0",
+      "proof_bytes": 73677,
+      "conflicts": 1307,
+      "mask": "c71f99ee4f9ce27ce701d8ff19e3c58ff0fe7c83ff18f73e7d9fcdbe31ee7cfb3f9b183",
+      "file_prefix": "92a6ee6f4776b2648c69",
+      "cnf_sha256": "3506d97905d51b58cf5bacf317b8b7c38a74d041d8c4a983b3663f140add444e",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e960bdb57abb96c3d71bfa13ab50d0464b936fe008a5491b04022d2a6f556f16",
+      "proof_bytes": 70390,
+      "conflicts": 977,
+      "mask": "c778e1df439f0f9ec9649e3379f77de3379f77cc0f1e4dfbb79cce7eec9e68c33f9fe5c",
+      "file_prefix": "7f8a1e3fe2d0230a5e4e",
+      "cnf_sha256": "28638008ac926f488c21f788823f8bd8044208aada33e6feec1c168004292cf0",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "35c69453532a8262e121abc1d1c7bceef41e8fba6610dbef185f668fc2fed95e",
+      "proof_bytes": 39704,
+      "conflicts": 870,
+      "mask": "c7e3b9d2f1e12871febec71febec4071f8befabaaf768f1dd7d7eb3ee11c33bfbfde638",
+      "file_prefix": "0dd60b7539aa16787231",
+      "cnf_sha256": "9ab3617bbb79374392f577d9a03c18b0c686ea0fafd9e5f3973bf909552ff7e3",
+      "elapsed": 0.096
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9865f7623011ffdb01f6dc57dd474a26f139850600b4d417860dc29ca94336a7",
+      "proof_bytes": 38178,
+      "conflicts": 513,
+      "mask": "c7e778e2f1c50071d7ffc71d7ffc407117fffb3b2f19b7dfd9d9ec3ee38823bfbfde678",
+      "file_prefix": "b14782b2c27be26d542c",
+      "cnf_sha256": "32761f2143bc1839dab2de0ae005d217c58e61f79119b194cd94ac52bdd105d5",
+      "elapsed": 0.088
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c3fc292598912f0e5f347ddf7af1630b6cb71de783b1a805f8e113d551ae61de",
+      "proof_bytes": 74957,
+      "conflicts": 1367,
+      "mask": "d978de38c3def21673b1de331be1c7edce47efb3ff6e723f7d9f41a7def43e7ba66c9b3",
+      "file_prefix": "3349c7721287d35d3ea5",
+      "cnf_sha256": "3f4ac6b1d9e25c70c98bc3869883b4aee68d2d8f28797bd339f205f5cc6de8da",
+      "elapsed": 0.11
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "35806db3663747a2cd8929ad55b4a5103a01dbd31a905a08c6f3dddb7a016425",
+      "proof_bytes": 40127,
+      "conflicts": 849,
+      "mask": "d978e1ef43de0e7dc8e39e3379e7bde3379e7bcc0f6e4f3dc79ecf7edc9e78c33f9fe1c",
+      "file_prefix": "eee247e795eb532c209e",
+      "cnf_sha256": "0bb03d05258279fca267ee220644d71d1730b03acb919d5475b90b051ac3040a",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "a39da38f76d0a48ebf0d2efa7edffc97e6bccb76fe82de470be4a291d7fb1055",
+      "proof_bytes": 40645,
+      "conflicts": 848,
+      "mask": "de00c03f03e10fecffdefecffdec1becffdec181809fbc0ff3f3f9fecffd8ce4e673fc8",
+      "file_prefix": "0eb18805f849f0d86d23",
+      "cnf_sha256": "084f9c4e3209f22d1d21b1e6068c7ecdbfdaf942f2bd27ac1d958bed4e020722",
+      "elapsed": 0.099
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "35f3cebf4c536d425f0a7fc57f07e07bce266d3a5bf43b1281936cff3876dece",
+      "proof_bytes": 39691,
+      "conflicts": 793,
+      "mask": "de0481307d9ff800ffff013d83f3ebecffe0fe7edf67ff07f3f604fecffe0fe7ec721c9",
+      "file_prefix": "5e621dc3db77e5c697f1",
+      "cnf_sha256": "57e6e6ef8718a447bb0f0a09bab37cf35e3c1fffa6cf82750e05c4f7395e8bd3",
+      "elapsed": 0.141
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "63ecc4f2bb759e89d1a78901794b5cba18b8f2fd9a7e07034a8a83a6ed8388c9",
+      "proof_bytes": 35886,
+      "conflicts": 737,
+      "mask": "de7a2177c3fe8e1ff4619e33b9e7cde33b9e7ccc1f662f3c799fcffecc5e78f33f9fa1c",
+      "file_prefix": "cbf01098d2c3bdf5b4e2",
+      "cnf_sha256": "4e45d95ef67c3824ff138a392fe38f84693163774845e30b880c60beb21111d5",
+      "elapsed": 0.118
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "a83f8c2bdba2251659153380d5a62afdfa41e4323f4560c0ede03061d8e5ed92",
+      "proof_bytes": 16381,
+      "conflicts": 130,
+      "mask": "e18421003dfffdefffe61efffe60c1eff781c3c3e07ffff1e1e0f1fe33199f3f3f9c07f",
+      "file_prefix": "d00e218fde46467d1b35",
+      "cnf_sha256": "a19afe5622b629a98a179c76b86a3dcae8b654c507249be5944c5c06ce17d4ad",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "5a49059e51563ed7abbab2188a6676696bcb50de829e3c722d91f99582d4f932",
+      "proof_bytes": 10704,
+      "conflicts": 94,
+      "mask": "fe9cd8cfb19f398cf800400ffdf3ec7107ffbfff13983ffdfff8ec27307ffbfff1d801b",
+      "file_prefix": "928ccf2763120df99571",
+      "cnf_sha256": "0f8d275f5b7ce34df27a7200803c909c9fe0d200f8ccfca1153b1e0bc57577d1",
+      "elapsed": 0.102
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "32775c90f0a8e192e5e061714203e8659c87c5279fe9a1aa5e43ef94d503ed92",
+      "proof_bytes": 9821,
+      "conflicts": 145,
+      "mask": "1397f5fd2bfa005fd0020000ffdfffc00ffdffffe1017fefffff0f8202ffdffffe1f0033",
+      "file_prefix": "eb27715d15d369f66b45",
+      "cnf_sha256": "2abec6f07e25cacd0c46a06672c01fcd571af80ba44fcd704bb60e954d77b77c",
+      "elapsed": 0.107
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "97af3de8f0a4e7f0a08a155179001f84cd22c156808a5011de9a5c39bd668468",
+      "proof_bytes": 84536,
+      "conflicts": 1640,
+      "mask": "1420b87118e2311aee1e7bddd77df4fdff77df4cb3effbbefa6590cbdff77db4cb22689b",
+      "file_prefix": "fb0c9ea9676822648641",
+      "cnf_sha256": "39e618747f6cb4382b3fa921a046d7f85d05bbc2ded23fc9f8ca094e7399e87c",
+      "elapsed": 0.153
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "deed7ba3a0d74fee2c425e3193fbd7b66ca8ce42736388d3bc1a2402fca617ae",
+      "proof_bytes": 72757,
+      "conflicts": 1485,
+      "mask": "18013c4f089e1740f0fbebb0ffdf3e3bff7bebd03fdffbdf5e81f907bff7bebd03e1705d",
+      "file_prefix": "2cb243facc54be2655a3",
+      "cnf_sha256": "b6011251c5ba2bf8956d76e863830b43b877a68887ff07ac5d915949fd1bef7e",
+      "elapsed": 0.14
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c642f808b526f0340a57703af986412e9c9c15ff632d1b5e1fee1771bda7959f",
+      "proof_bytes": 84824,
+      "conflicts": 940,
+      "mask": "18411b488e7327fbff3edbbff3ed833399c8ddb9b9dff9f6d23236ecf7777da4e4fd9c99",
+      "file_prefix": "08956ad63d4d6a10b998",
+      "cnf_sha256": "fb24b13a454ad398fdf29bc433a00af5dbc70a7e8fb5ea644d185db1665af027",
+      "elapsed": 0.131
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "476867609aa4260f5dfb83563b352e1842968e7c6c58212c84538498aee2ad36",
+      "proof_bytes": 79167,
+      "conflicts": 1733,
+      "mask": "1b0c03b6676cc8c7ff8e387ffcf3b8cfffcf3b8d8c7ffe79dc6c610f41138e7bfbdde779",
+      "file_prefix": "2a80710c6b874b836cfc",
+      "cnf_sha256": "3c50c298f64b9ef1bbd77303ed24a324542f5d1e72a18ca1e2d706eba652d2a6",
+      "elapsed": 0.143
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "682c60fbca438e786a0fedcebbbc23db6be40af1ab60ab4340e2ad7778375005",
+      "proof_bytes": 68150,
+      "conflicts": 1271,
+      "mask": "1b31e449109226c41177dbb6efffbf3b6efffbf00fdb77ffdf80703bb667ffbf27138ce3",
+      "file_prefix": "35e2ef48397c62ee56ff",
+      "cnf_sha256": "956498a091a89d130ea90a65bed542168d49789f4f7d34b31027d7d3075b8f58",
+      "elapsed": 0.12
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "eb26f9684b99f68242edeed58dda45b5fc2ea71706cc267731c98ba606399959",
+      "proof_bytes": 40898,
+      "conflicts": 839,
+      "mask": "1b31f849189230041177dfb6e7ffff3b6e7ffff071db73ffdf80703fb667ffff271384e3",
+      "file_prefix": "b2845d9ba147b642afac",
+      "cnf_sha256": "e2b2fcc7028a9f0be0e4806a97746f4dce27e938a589a0855f22152f992be987",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "44d737f2abafd6400db5df727730aea8b22f212f8e99d8b42ea6e4db85c2fdf8",
+      "proof_bytes": 4960,
+      "conflicts": 114,
+      "mask": "1bb13c4f009e0740f07be800ffffbf3b0ffffbf3e1d87fffdf9f003fb0ffffbf3e00781e",
+      "file_prefix": "fd12125ae3e255b0d8cf",
+      "cnf_sha256": "b11b2d751a41967a10840606fe15b929973c12bf844e8a582d7465d06580cb94",
+      "elapsed": 0.08
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "cf5f66565cc3da10c0011fb3944d3961e5f935d88b23bf259620d532238009e5",
+      "proof_bytes": 76227,
+      "conflicts": 1517,
+      "mask": "1c01bc6f08de1080f0fbef90ffdf3e39ff7bebd03ecffbdf7e81fd079ff7befd03e17683",
+      "file_prefix": "2c588892fcc1cdc87c79",
+      "cnf_sha256": "0c40d866ec9e7ad1d056dd0228b2eb30984467e8189f374a06ac47ae5818058e",
+      "elapsed": 0.124
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "867a8366b96657269bff440f2d41a3e310da5a7a975b26ecee4b336e2cc27269",
+      "proof_bytes": 66956,
+      "conflicts": 1150,
+      "mask": "1c01fc7f08fe1080f0fbef80f7ffbf38ff7bebd02e3f879e7e9f8f478ff7befd02e177a3",
+      "file_prefix": "4aa65dc1db27c780bf83",
+      "cnf_sha256": "3ec045f8d420ec60b406db03652ade11a947f8dc670f16c80c4993d59eeab620",
+      "elapsed": 0.115
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "a56843d8f7358ca2811573171bb06e6da2c27a18b67c3153ba1c03ae06795a82",
+      "proof_bytes": 11235,
+      "conflicts": 177,
+      "mask": "1c6e7d9f081e1f460f7ff860f7ff80c00f7ffbe3e3cf840f7fdfcfe39f0ebebf3f3f801f",
+      "file_prefix": "9f6721998f136c44b969",
+      "cnf_sha256": "4addd971d862f2619350b3e2570022b6550cccbb53a66c1ee2e79c46cebbc57e",
+      "elapsed": 0.08
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f1399eb43fd558cc2044d2d0108281d0206a103157f38856ec17478378944895",
+      "proof_bytes": 29504,
+      "conflicts": 477,
+      "mask": "1c763f8f071e00070ffffc70ffffc1000fffffe3e3c7e8105f7f7fb070fffffa3a3f07d8",
+      "file_prefix": "bb945574f8ab6b94748d",
+      "cnf_sha256": "151efea33829463c76836e9e6ac38f02d1681e545fb6fcbc8f18e783a81b9e1b",
+      "elapsed": 0.098
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "1d48318690b20f6e7b59888c61a3328b5e6e11ac59a7458e2780fe552868b731",
+      "proof_bytes": 33894,
+      "conflicts": 543,
+      "mask": "1f3cc330066008fc7738e40fffff83c0fffff83fc267ffffd1fe1f08cfffffa3fc3e101b",
+      "file_prefix": "1e105f836b311429b2e9",
+      "cnf_sha256": "743c24fafb2f502f805e9dd5389ce553e95d36c8a53e68527e6f138048a0d664",
+      "elapsed": 0.091
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c01ef31149a2e9ec93a7b4db9d413acc44e45a63b004e014aed126dfd8f8dba3",
+      "proof_bytes": 30119,
+      "conflicts": 573,
+      "mask": "1f3ce3300e601000ff7ffc4ff7fffc0cff7fffc1c067fbfffe0e00cfc77b8e03e3f1fc7e",
+      "file_prefix": "82e926172af602129d93",
+      "cnf_sha256": "8afd0a154e3860906199e48559eff9da7fd96795d52b1e31adff8c3c3baad386",
+      "elapsed": 0.09
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "69ad13d3b5ce236909ec8977272336196e6902fb3ce3aef17aca091c141bbc12",
+      "proof_bytes": 67531,
+      "conflicts": 1101,
+      "mask": "1f800000f8ffff87fffc0c7fffc0c1b80ffdf3e3e63fffee1c20ff8780ffdf3e7e60f7c3",
+      "file_prefix": "be04780e9a77d947eb52",
+      "cnf_sha256": "3d5cb4985614dbf46b9ee24087b70c9e824a017568c192477e646072682998c9",
+      "elapsed": 0.107
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "11733d8e7f41edc8775f5860210c6349e9618436032b0fcca30e308a95d2d386",
+      "proof_bytes": 58718,
+      "conflicts": 1260,
+      "mask": "1f800380fe01f787fffdf07fffdf0147fffdf01c1c3fffef9c1c107f80f82f7ebebf1fd1",
+      "file_prefix": "58d1aeee1562df8a6dbc",
+      "cnf_sha256": "c09c4385bfd14743b37b0550b6a7c756a99292b7db8dc09a2cc75e767ddab4e6",
+      "elapsed": 0.116
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "b7384ec27e94a67ff6855a237a9f83e727a12c7856caa9fcfebbc651fccae625",
+      "proof_bytes": 8472,
+      "conflicts": 191,
+      "mask": "1f81fc7f0001ffc00ffff07f001fff87f001fffb99c07fff9f1fcfe380ffff3e3f9fc00f",
+      "file_prefix": "e43c66aab11f8cec578a",
+      "cnf_sha256": "b38411280482fb077206283667a08fab5c743aea8d5476b767ccc8950b1e2c5c",
+      "elapsed": 0.086
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9aa5b585df52d232018d696d562c664b67918782e3e7572d010ba671d5ba14da",
+      "proof_bytes": 39987,
+      "conflicts": 805,
+      "mask": "1f8f230080fcfe47f7fe347f7fe340b8083fcbf7f79bcdf9bcbcb7d07f7fe378787fa728",
+      "file_prefix": "aed5b8f83f9d95c2c523",
+      "cnf_sha256": "9f2ad11c0ea1ab92642a29dd14a661c19a3905e6f0821d78b7c5dc1cfd5b76b8",
+      "elapsed": 0.109
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "85175b00b3592566636fa8e5d86f5300ed3847c6da72eaf72e7090aef0abcc1b",
+      "proof_bytes": 34348,
+      "conflicts": 802,
+      "mask": "1f91bc6f00de00390ffff800fffffe06f073cff3f0c87fffe07f1fcb90ffffc0fe3f96c4",
+      "file_prefix": "58e55a76eb9de569f938",
+      "cnf_sha256": "c2bab74268f8277188baf9f57c2e8164d89547c2229476cfb5f8b30c76238eeb",
+      "elapsed": 0.102
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "674059f170d1bb2de49e25c7953055e9630dfff95929c523f70edcf083bdc7ad",
+      "proof_bytes": 58179,
+      "conflicts": 1350,
+      "mask": "1f91f46d10da20061177dde3377dfb192efffff371c977ffdf9b803f92efffff371b001f",
+      "file_prefix": "07ebfaa95140f485d638",
+      "cnf_sha256": "2c98af259d9115d006b9e9e8007a7d02c8b7883b8019aa87ea6b63aeac182f5a",
+      "elapsed": 0.114
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "6485caf644e776dba668aae257e05a05b3f6633fac26cd3245dd7c02df40888a",
+      "proof_bytes": 26043,
+      "conflicts": 455,
+      "mask": "1fc0fc3f007e003c0ffffb40ffffc0f40ffffde1e3e07fffe06f17883f073cff3f3f87e4",
+      "file_prefix": "368c26ea86cfc324ba71",
+      "cnf_sha256": "85a24e630f995de6b87cfe708247a203d711ca75ba54f7c544eda845930ea4ab",
+      "elapsed": 0.093
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "73744ddca79393b8c6cbcb41ce3471bc55c1c0bf333282f462807668c064bf35",
+      "proof_bytes": 78515,
+      "conflicts": 953,
+      "mask": "20023c8f0eeee734ff7ae37ff7b1dc77ff7b1dc445bffbc8ee21d0ecf018dde3fbbddf74",
+      "file_prefix": "78282c843181fda8d1b8",
+      "cnf_sha256": "271622f534699bb1dd4cece1a804ededafb4392cae10ad1e416b760f8ef3ca4d",
+      "elapsed": 0.117
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "7222428c057b96cc1bcfd83ba2c595fd4de7c1dff132b1f45f7b3fd3f035f387",
+      "proof_bytes": 35380,
+      "conflicts": 541,
+      "mask": "2071f981fb03f05fee0e39fee0e3b0e7e1fdf79f9d3f0fefbcfce18e7ee7df78f8c398e6",
+      "file_prefix": "3d9348d23523abbdad04",
+      "cnf_sha256": "bb9a9acbcd0a6dd6c347b9dcfc50c6a99e911e475b43640d2e40a699eacd908f",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "37ae68a83cce9e1760e896600b2b02c24890b8b00ebe4681ef5cb986e1a35aa2",
+      "proof_bytes": 72890,
+      "conflicts": 1404,
+      "mask": "2071fa711b1e3f18ff761dfee763c71fee763c730738f45f5e7d7eba7ee0febcf8fc70e3",
+      "file_prefix": "10ffd84f1253939605d5",
+      "cnf_sha256": "485d8aeaa04ca9c99b45bf429be842c5ad07732341b41972b340834cca09bf8c",
+      "elapsed": 0.138
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "4bc7c1b1b56fa9fbe4cd60067c3c5e29f38cc191ad82bad3348806021ae38704",
+      "proof_bytes": 35661,
+      "conflicts": 677,
+      "mask": "20720481066dfff7e9cccf7efff319f7efff319c63bf7ff98ce31188fe18ccf9b9dcef3b",
+      "file_prefix": "7b72ac3957b4b2cffb2d",
+      "cnf_sha256": "e499f1bcec2f8be5946e2867264057cda2fe32068b1f437ea6651fcef612486f",
+      "elapsed": 0.125
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "a2868be722a07ce3931e07a12c687a2c1d70f2366b131e6d96833569264f7beb",
+      "proof_bytes": 45639,
+      "conflicts": 870,
+      "mask": "21f7c1f003e001c0fffff99ddefbbc27ee71c43cbf07ffffde1e01fe0fffffbc3c03f81e",
+      "file_prefix": "6fc779cc2fe8fea00f66",
+      "cnf_sha256": "135e4e4cac44de21ae0014b3a726b5cf8142a3bed4b90644ce6336d38d27df37",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "f0993950ca1b1e1abe9844b3b78b63aaa3552a860c550fa54f647fff6847207b",
+      "proof_bytes": 33593,
+      "conflicts": 688,
+      "mask": "248200809effdeb7fffc2f7fffc2c1b7fffc2d8587bcffe68d2d3693366333e7a793dcbf",
+      "file_prefix": "2dec3044a8b241635f39",
+      "cnf_sha256": "5439ba99c2318c96472cd5947fbcece9764b444c51dcf28c7e201379439f8cab",
+      "elapsed": 0.112
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c80ac124a5a41249253601f03953d4a5b9ddcaf908f7858571bb314f58366622",
+      "proof_bytes": 39633,
+      "conflicts": 757,
+      "mask": "2482037ee3244dced1f0747ff8e3b9f7ff8fbb9f8dbffc7ddcfc62337ef8fbb9f8c318c7",
+      "file_prefix": "34828f83a48d0b7c532f",
+      "cnf_sha256": "b80a3b548b6bd2825b1897567159803f6778d8c8ab036966f7019a99bbeb2c4a",
+      "elapsed": 0.108
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "9be422b2d23c024a888164f1e58487a7dd8519b5d16edc52660ab4a68eb6217e",
+      "proof_bytes": 38308,
+      "conflicts": 861,
+      "mask": "24c2048106fdce3376313f7effe3e7b7effe3e78603f7ff1e3dc3e1f7effe3e7986c3f0c",
+      "file_prefix": "51ca4217557696df0198",
+      "cnf_sha256": "e57a0cb232499b34f8b2466c42661185b8a5f1535a7e511ffff003c78d25aaec",
+      "elapsed": 0.103
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "739985c1c91829e461e99cf5eba7d16ac10e8fcaf722486a0824187e8f5fa4a0",
+      "proof_bytes": 11421,
+      "conflicts": 166,
+      "mask": "2772388e011c00371ffdf071ffffc1c00fffffe3e3b8ffffe0fd1f8b71ffffc1fa3f1344",
+      "file_prefix": "f543b6c169b2c2f5baad",
+      "cnf_sha256": "79103f943cc7923fba17cf7cffc3afd9b2898e44ac7343d920195f00f858f195",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "abb0e1c03eabcadea6fc28c067920da7cc236d38458d51e4927c9be1203f5e12",
+      "proof_bytes": 4883,
+      "conflicts": 98,
+      "mask": "29300000fa03ff901ffc0efeffdf3e2feffdf3e01f7f7fef9f20f07afeffdf3e41e0f0c3",
+      "file_prefix": "52dfa17e7abcd60728d6",
+      "cnf_sha256": "5e6e556190af33b7cd9cf8e584da0135734f14ceb2ededf44394654bc6cfa0dc",
+      "elapsed": 0.095
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "480bf7d6d40d0ad4ab13e85eb82d622d452eaed303a293a442785946365ac491",
+      "proof_bytes": 35858,
+      "conflicts": 304,
+      "mask": "31f7f1fc03d8001fc0007c00ffffff800ffffffbe101ffffffdf0f8203ffffffbe1f000f",
+      "file_prefix": "5a62f43a85dfc7081f87",
+      "cnf_sha256": "055518232a36546b95e8a1566b69ed20127345810eb6bb52f35ae318382ecc87",
+      "elapsed": 0.09
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "169a391043fdafa022b0f6c4a25dc9c0fc1262d36128788a05357491cb4172e3",
+      "proof_bytes": 13252,
+      "conflicts": 154,
+      "mask": "3207fdff03fe001ff0000000ffffffc00fffffffe0007fffffff0f8200fffffffe1f07c0",
+      "file_prefix": "3619ce74844f0a5013a7",
+      "cnf_sha256": "9f69e514eb57dcc1fe0d9b116929938b034e931b2768fd6795f056ab65501339",
+      "elapsed": 0.093
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "024d511b6a6f085cbd925801f539f02d61799a0424abd918add40bfadfb9af49",
+      "proof_bytes": 34951,
+      "conflicts": 714,
+      "mask": "3207fdff03fe001ff0000000ffffffc00fffffffe0c96f7dfbff0f8200fffffffe1f07c0",
+      "file_prefix": "d402fbbbbb6e38a44a63",
+      "cnf_sha256": "cc45a834f18a6319d0d72a3833c5deb016a9e776c54981f09560c9ee5fd10324",
+      "elapsed": 0.11
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e21083c46fb63c6f8d3f6e820b404567e23f7ae83045e6375ab72fa17ba35a8f",
+      "proof_bytes": 332755,
+      "conflicts": 2140,
+      "mask": "3207fdff03fe001ff1082000fffffbc00fffffbfe0f9e73ce2ff1f8a00fffffbfe1f07c4",
+      "file_prefix": "c77feebdf5d0d678d42a",
+      "cnf_sha256": "8ce68d244edb73f5e9f93a76dbddbc2e2940313ad81371e8c607b5e316b1b35c",
+      "elapsed": 0.238
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "80aaf6e0bc58a06a460d90c60df16ef4bbfb1fc7ddfafde138390008bbda2fcc",
+      "proof_bytes": 8863,
+      "conflicts": 123,
+      "mask": "3207fdff0bfe101ff0800000f7ffffc00f7fffffe00787df7eff8fc200f7fffffe1f07e0",
+      "file_prefix": "3fe09f4c5554b12e3b09",
+      "cnf_sha256": "7696bc2cd002a93330a2ba32e594b6b74ab0efe817e138746f633c474c81cc45",
+      "elapsed": 0.092
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "b1497925a4246b9f385e7e629cdcd83b68876916ce1f8b8bd4df05a4d55ac4fb",
+      "proof_bytes": 6759,
+      "conflicts": 177,
+      "mask": "320802007801ff9ff39c71ecffdf31dffffdf31ce2ffffef98e71075ffffdf31ce20e83a",
+      "file_prefix": "c4dee78fba03e39727be",
+      "cnf_sha256": "e13fa45692d612f2168a0d6cdc0d8a677ac03fd86ba19d8bad41a1eb0af3bd75",
+      "elapsed": 0.094
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "714710fd68cc40f477a550ed6d82a30f28794469c00387ca4c291080330d3570",
+      "proof_bytes": 10502,
+      "conflicts": 143,
+      "mask": "323806010001ffdfe39c71feffdf31decffff31ce2ff7fff98e0e38dfeffff31c1c718c6",
+      "file_prefix": "504f7014d9185357da55",
+      "cnf_sha256": "929c09c37c161f6f7c01ee5a40d02d39239c92cfbefb78a35fc4f2dedcf42045",
+      "elapsed": 0.085
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "d7539eb341858a589ed0aebe37053a5d7e0b3c0f2ebd56e16a14148c37ad2a4e",
+      "proof_bytes": 75609,
+      "conflicts": 1535,
+      "mask": "334822083befde9f7ffc2df7ffc2c19ecc627cf8f8fbffe1783833ee397bdd3a7a72ff49",
+      "file_prefix": "5496f75ffa3dd8a6785d",
+      "cnf_sha256": "c0b36724bca7ad2038d53484ad7b186f07c8ff27d2f3dcc7bf7cba8e320c4b78",
+      "elapsed": 0.136
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "95852e1a0c530569ece177486efbf102d3ddc6d940c9410055bb6b3639677e62",
+      "proof_bytes": 10367,
+      "conflicts": 125,
+      "mask": "3617bdef0bde101ef0806c00f7ffff80f0fbefdbf1087bffffdf0fc210f7ffffbe1f800f",
+      "file_prefix": "197909942922e207fa3e",
+      "cnf_sha256": "08c3007c460da99e40b273d92917bd9dcfddce2995864ab4a997b40a9feb918f",
+      "elapsed": 0.085
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "c11061e6f5a1858d32b11f8d57d426aeae220e1b349117d5aad138caa2481e71",
+      "proof_bytes": 11589,
+      "conflicts": 172,
+      "mask": "36277e20f441e0000f7df40f0fffff1df0fffbf3d0ef87ffff9e803ddf0fffff3d007aa1",
+      "file_prefix": "ca190c050426122172a4",
+      "cnf_sha256": "7c92c7d9bdf2b242b20efab4f9a45e325ec31b1d335ac0b6c3084eb2e42364c4",
+      "elapsed": 0.088
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "95c18fb418e60b043a1127309935ba6fc1562a8118ae6bef04bbaa681ebd3bb2",
+      "proof_bytes": 12589,
+      "conflicts": 136,
+      "mask": "3b03fcff01fe000ff0000000ffffffc00fffffffe1807fffffff0f8300fffffffe1f03c0",
+      "file_prefix": "e6511abf59e6bc97bcb1",
+      "cnf_sha256": "54fdc97f1d73aed417b62c38f6f08bcaf760a738d172018e8c9c60cf3a798a80",
+      "elapsed": 0.084
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "8f46ecb7f373f1c44c144e0d5f019c07a91ae2bb6c4890b84ca2f1358fb87c8f",
+      "proof_bytes": 32252,
+      "conflicts": 560,
+      "mask": "3b0c03007e00f7800ffdf07fffdf3e0ffffdf3e01e7fffef9f00f078ffffdf3e3800f83e",
+      "file_prefix": "2ae4647a86ff71885db5",
+      "cnf_sha256": "0cd70200c59e175707d73ded03786e0c09c66ad6d86b9a67d2795eea0f3f2caf",
+      "elapsed": 0.108
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "bf258ca3da44b5fc74becbf7c8f5f821acdb2a9fabbf088aae5ab971508b952c",
+      "proof_bytes": 39694,
+      "conflicts": 856,
+      "mask": "3b0c034881fdc7f377bf387ffbe3b84fffbe3b87847f7381f3c3d1ef377cfc58f8dc64ef",
+      "file_prefix": "542e2627cc7a7c655ffc",
+      "cnf_sha256": "6805bed273e05a3b3589900d25943f3587a372500e9993096cbc068a0545987c",
+      "elapsed": 0.101
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "87c3650a39877ccae82c503fd9e38d9ff135621d2ee8283faa260a63080a7878",
+      "proof_bytes": 8310,
+      "conflicts": 154,
+      "mask": "3b33f8fe01fc000fe0003c00ffffff800ffffffbe180ffffffdf0f8301ffffffbe1f000f",
+      "file_prefix": "564129e82293a7423c8b",
+      "cnf_sha256": "f2079b835427e08e3cdffdf8ff5c369a9554059b142e8ba6905b4741e4a6788e",
+      "elapsed": 0.079
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "201e8a9eca720fab1f501f2568c2b18f5410d8975363b53aba8e9fcedd5ad429",
+      "proof_bytes": 58671,
+      "conflicts": 1074,
+      "mask": "3b4c230801efde877ffe2cf7ffc2c1b087bfd3e7e79cbdf97d3d3790f7ffe2f841bf2f4a",
+      "file_prefix": "87ce12264840aa4d3912",
+      "cnf_sha256": "44761fdde933ba2785995c7d10d0c8e8feb9bee4106faff33069323264b06438",
+      "elapsed": 0.102
+    },
+    {
+      "result": "UNSAT verified",
+      "proof_sha256": "e7338eb5530b54fb062de395d957807c9dc5dfec0512e1285451d82cae155f4d",
+      "proof_bytes": 71003,
+      "conflicts": 1653,
+      "mask": "3b4d0340017fff8bfffc0c3fffe0c1b407bff3e7e7a03dff9f3f3780bfffe0c1b87f37cc",
+      "file_prefix": "be5adcc0d9ced040860c",
+      "cnf_sha256": "46712c55de6cfba222892d0cfa07e0caac2a1a9b15238f6e62916b33331264b3",
+      "elapsed": 0.114
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "binary": "75340ea35238b998aa34ba9144631b152292df108eb61d8a58c1aee0be8d832d",
+  "source": "38b6d219597fe4f7bd155966a0fa232cb5d16c3b69f012abb16f2646cbef5608",
+  "prefixes": 607,
+  "stats": {
+    "bins": 48314,
+    "primes": 9533381,
+    "leaves": 3465488,
+    "deferred": 20307,
+    "direct": 59549848,
+    "trace": 12967502,
+    "hits": 0
+  }
+}

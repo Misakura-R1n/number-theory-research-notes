@@ -1,0 +1,1351 @@
+{
+  "solver": "cadical195",
+  "soft": [
+    2,
+    3,
+    6,
+    8,
+    9,
+    18,
+    36,
+    48,
+    96,
+    288
+  ],
+  "allowed_shared": 2,
+  "controls": [
+    [
+      "coord-seed-34-1.txt",
+      24,
+      3
+    ],
+    [
+      "private-no2-nine.txt",
+      144,
+      10
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      16,
+      10
+    ]
+  ],
+  "results": [
+    [
+      "coord-seed-34-1.txt",
+      2,
+      3,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      5,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      7,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      11,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      13,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      17,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      19,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      23,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      29,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      2,
+      31,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      2,
+      "unsat",
+      {
+        "clauses": 31
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      5,
+      "unsat",
+      {
+        "clauses": 37
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      7,
+      "unsat",
+      {
+        "clauses": 70
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      11,
+      "unsat",
+      {
+        "clauses": 39,
+        "iterations": 1
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      13,
+      "unsat",
+      {
+        "clauses": 111
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      17,
+      "unsat",
+      {
+        "clauses": 24
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      19,
+      "unsat",
+      {
+        "clauses": 159
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      23,
+      "unsat",
+      {
+        "clauses": 29,
+        "iterations": 1
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      29,
+      "unsat",
+      {
+        "clauses": 29,
+        "iterations": 1
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      3,
+      31,
+      "unsat",
+      {
+        "clauses": 255
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      2,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      3,
+      "capacity",
+      {}
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      7,
+      "unsat",
+      {
+        "clauses": 25
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      11,
+      "unsat",
+      {
+        "clauses": 22
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      13,
+      "unsat",
+      {
+        "clauses": 115
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      17,
+      "unsat",
+      {
+        "clauses": 28
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      19,
+      "unsat",
+      {
+        "clauses": 163
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      23,
+      "unsat",
+      {
+        "clauses": 11
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      29,
+      "unsat",
+      {
+        "clauses": 11
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      5,
+      31,
+      "unsat",
+      {
+        "clauses": 259
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      2,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      3,
+      "unsat",
+      {
+        "clauses": 34
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      5,
+      "unsat",
+      {
+        "clauses": 31
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      11,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      13,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      17,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      19,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      23,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      29,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "coord-seed-34-1.txt",
+      7,
+      31,
+      "unsat",
+      {
+        "clauses": 16
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      3,
+      "unsat",
+      {
+        "clauses": 172,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      5,
+      "unsat",
+      {
+        "clauses": 278,
+        "iterations": 2
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      7,
+      "unsat",
+      {
+        "clauses": 175
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      11,
+      "unsat",
+      {
+        "clauses": 318,
+        "iterations": 2
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      13,
+      "unsat",
+      {
+        "clauses": 132
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      17,
+      "unsat",
+      {
+        "clauses": 481,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      19,
+      "unsat",
+      {
+        "clauses": 408
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      23,
+      "unsat",
+      {
+        "clauses": 205,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      29,
+      "unsat",
+      {
+        "clauses": 205,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      2,
+      31,
+      "unsat",
+      {
+        "clauses": 245
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      2,
+      "unsat",
+      {
+        "clauses": 168,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      5,
+      "unsat",
+      {
+        "clauses": 257,
+        "iterations": 2
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      7,
+      "unsat",
+      {
+        "clauses": 367
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      11,
+      "unsat",
+      {
+        "clauses": 108,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      13,
+      "unsat",
+      {
+        "clauses": 401
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      17,
+      "unsat",
+      {
+        "clauses": 636
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      19,
+      "unsat",
+      {
+        "clauses": 423
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      23,
+      "unsat",
+      {
+        "clauses": 123,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      29,
+      "unsat",
+      {
+        "clauses": 123,
+        "iterations": 1
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      3,
+      31,
+      "unsat",
+      {
+        "clauses": 272
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      2,
+      "unsat",
+      {
+        "clauses": 91
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      3,
+      "unsat",
+      {
+        "clauses": 70
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      7,
+      "unsat",
+      {
+        "clauses": 191
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      11,
+      "unsat",
+      {
+        "clauses": 48
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      13,
+      "unsat",
+      {
+        "clauses": 154
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      17,
+      "unsat",
+      {
+        "clauses": 54
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      19,
+      "unsat",
+      {
+        "clauses": 436
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      23,
+      "unsat",
+      {
+        "clauses": 37
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      29,
+      "unsat",
+      {
+        "clauses": 37
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      5,
+      31,
+      "unsat",
+      {
+        "clauses": 285
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      2,
+      "unsat",
+      {
+        "clauses": 72
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      3,
+      "unsat",
+      {
+        "clauses": 69
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      5,
+      "unsat",
+      {
+        "clauses": 57
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      11,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      13,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      17,
+      "unsat",
+      {
+        "clauses": 59
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      19,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      23,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      29,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      7,
+      31,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      2,
+      "unsat",
+      {
+        "clauses": 43
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      3,
+      "unsat",
+      {
+        "clauses": 58
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      5,
+      "unsat",
+      {
+        "clauses": 36
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      7,
+      "unsat",
+      {
+        "clauses": 38
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      13,
+      "unsat",
+      {
+        "clauses": 44
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      17,
+      "unsat",
+      {
+        "clauses": 48
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      19,
+      "unsat",
+      {
+        "clauses": 50
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      23,
+      "unsat",
+      {
+        "clauses": 31
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      29,
+      "unsat",
+      {
+        "clauses": 31
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      11,
+      31,
+      "unsat",
+      {
+        "clauses": 62
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      2,
+      "unsat",
+      {
+        "clauses": 78
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      3,
+      "unsat",
+      {
+        "clauses": 69
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      5,
+      "unsat",
+      {
+        "clauses": 57
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      7,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      11,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      17,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      19,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      23,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      29,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      13,
+      31,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      2,
+      "unsat",
+      {
+        "clauses": 64
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      3,
+      "unsat",
+      {
+        "clauses": 78
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      5,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      7,
+      "unsat",
+      {
+        "clauses": 49
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      11,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      13,
+      "unsat",
+      {
+        "clauses": 133
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      19,
+      "unsat",
+      {
+        "clauses": 175
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      23,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      29,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "private-no2-nine.txt",
+      17,
+      31,
+      "unsat",
+      {
+        "clauses": 259
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      3,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      5,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      7,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      11,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      13,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      17,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      19,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      23,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      29,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      2,
+      31,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      2,
+      "unsat",
+      {
+        "clauses": 49
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      5,
+      "unsat",
+      {
+        "clauses": 58,
+        "iterations": 1
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      7,
+      "unsat",
+      {
+        "clauses": 120
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      11,
+      "unsat",
+      {
+        "clauses": 36,
+        "iterations": 1
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      13,
+      "unsat",
+      {
+        "clauses": 275
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      17,
+      "unsat",
+      {
+        "clauses": 304
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      19,
+      "unsat",
+      {
+        "clauses": 148
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      23,
+      "unsat",
+      {
+        "clauses": 36,
+        "iterations": 1
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      29,
+      "unsat",
+      {
+        "clauses": 36,
+        "iterations": 1
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      3,
+      31,
+      "unsat",
+      {
+        "clauses": 232
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      2,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      3,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      7,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      11,
+      "unsat",
+      {
+        "clauses": 36
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      13,
+      "unsat",
+      {
+        "clauses": 129
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      17,
+      "unsat",
+      {
+        "clauses": 42
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      19,
+      "unsat",
+      {
+        "clauses": 177
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      23,
+      "unsat",
+      {
+        "clauses": 25
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      29,
+      "unsat",
+      {
+        "clauses": 25
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      5,
+      31,
+      "capacity",
+      {}
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      2,
+      "unsat",
+      {
+        "clauses": 56
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      3,
+      "unsat",
+      {
+        "clauses": 48
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      5,
+      "unsat",
+      {
+        "clauses": 45
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      11,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      13,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      17,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      19,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      23,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      29,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ],
+    [
+      "checked-half-no3-10080.txt",
+      7,
+      31,
+      "unsat",
+      {
+        "clauses": 30
+      }
+    ]
+  ]
+}

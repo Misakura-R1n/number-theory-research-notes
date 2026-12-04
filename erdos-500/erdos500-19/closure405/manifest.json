@@ -1,0 +1,85 @@
+{
+  "seeds": 1909,
+  "parents": {
+    "484": 10182,
+    "485": 823,
+    "486": 16
+  },
+  "new_seeds": 173,
+  "new_parents": {
+    "484": {
+      "count": 26,
+      "sha256": "2ed3ec104f2f5aec71098fc0be6c87bb44dc560bdc8de5c46318c521e796f265"
+    },
+    "485": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "486": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "root_count": 118,
+  "components_meeting_173": 1,
+  "reachable_from_173": {
+    "405": 1779,
+    "484": 10152,
+    "485": 823,
+    "486": 16
+  },
+  "components_meeting_173_breakdown": [
+    {
+      "405": 1779,
+      "484": 10152,
+      "485": 823,
+      "486": 16
+    }
+  ],
+  "incidence_classes": 18242,
+  "vertex_deletions": 24803,
+  "incidence_sha256": "6a804db2b8bae206081f8fa346b0d5936daec1aa862a59cc4f5948bb5a4bdadf",
+  "forward_models": {
+    "484": 40566,
+    "485": 6159,
+    "486": 48
+  },
+  "component_size_profiles": [
+    {
+      "count": 114,
+      "orders": {
+        "405": 1
+      }
+    },
+    {
+      "count": 1,
+      "orders": {
+        "405": 5,
+        "484": 12
+      }
+    },
+    {
+      "count": 1,
+      "orders": {
+        "405": 5,
+        "484": 14
+      }
+    },
+    {
+      "count": 1,
+      "orders": {
+        "405": 6,
+        "484": 4
+      }
+    },
+    {
+      "count": 1,
+      "orders": {
+        "405": 1779,
+        "484": 10152,
+        "485": 823,
+        "486": 16
+      }
+    }
+  ]
+}

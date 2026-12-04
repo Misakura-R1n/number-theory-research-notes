@@ -1,0 +1,10 @@
+{
+  "k": 3,
+  "counts": {
+    "prefixes": 2,
+    "two_tail_prefixes": 1
+  },
+  "largest_prefix": 3,
+  "largest_factor_input": 0,
+  "supports": []
+}

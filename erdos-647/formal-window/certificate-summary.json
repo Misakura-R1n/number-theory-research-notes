@@ -1,0 +1,214 @@
+{
+  "low_inclusive": 10000000000000000000000,
+  "high_inclusive": 10000000001000000000000,
+  "t0": 85913398606897,
+  "lane_length": 8592,
+  "number_of_records": 352272,
+  "lanes": [
+    {
+      "root": 0,
+      "entries": 8592,
+      "max_factor": 769
+    },
+    {
+      "root": 6,
+      "entries": 8592,
+      "max_factor": 401
+    },
+    {
+      "root": 9,
+      "entries": 8592,
+      "max_factor": 307
+    },
+    {
+      "root": 12,
+      "entries": 8592,
+      "max_factor": 937
+    },
+    {
+      "root": 17,
+      "entries": 8592,
+      "max_factor": 383
+    },
+    {
+      "root": 18,
+      "entries": 8592,
+      "max_factor": 229
+    },
+    {
+      "root": 34,
+      "entries": 8592,
+      "max_factor": 547
+    },
+    {
+      "root": 37,
+      "entries": 8592,
+      "max_factor": 271
+    },
+    {
+      "root": 43,
+      "entries": 8592,
+      "max_factor": 313
+    },
+    {
+      "root": 57,
+      "entries": 8592,
+      "max_factor": 1321
+    },
+    {
+      "root": 63,
+      "entries": 8592,
+      "max_factor": 571
+    },
+    {
+      "root": 69,
+      "entries": 8592,
+      "max_factor": 311
+    },
+    {
+      "root": 74,
+      "entries": 8592,
+      "max_factor": 3061
+    },
+    {
+      "root": 85,
+      "entries": 8592,
+      "max_factor": 727
+    },
+    {
+      "root": 88,
+      "entries": 8592,
+      "max_factor": 223
+    },
+    {
+      "root": 91,
+      "entries": 8592,
+      "max_factor": 409
+    },
+    {
+      "root": 94,
+      "entries": 8592,
+      "max_factor": 347
+    },
+    {
+      "root": 114,
+      "entries": 8592,
+      "max_factor": 491
+    },
+    {
+      "root": 119,
+      "entries": 8592,
+      "max_factor": 571
+    },
+    {
+      "root": 120,
+      "entries": 8592,
+      "max_factor": 613
+    },
+    {
+      "root": 131,
+      "entries": 8592,
+      "max_factor": 457
+    },
+    {
+      "root": 139,
+      "entries": 8592,
+      "max_factor": 211
+    },
+    {
+      "root": 142,
+      "entries": 8592,
+      "max_factor": 283
+    },
+    {
+      "root": 145,
+      "entries": 8592,
+      "max_factor": 541
+    },
+    {
+      "root": 148,
+      "entries": 8592,
+      "max_factor": 743
+    },
+    {
+      "root": 170,
+      "entries": 8592,
+      "max_factor": 281
+    },
+    {
+      "root": 171,
+      "entries": 8592,
+      "max_factor": 397
+    },
+    {
+      "root": 176,
+      "entries": 8592,
+      "max_factor": 739
+    },
+    {
+      "root": 190,
+      "entries": 8592,
+      "max_factor": 349
+    },
+    {
+      "root": 196,
+      "entries": 8592,
+      "max_factor": 1277
+    },
+    {
+      "root": 199,
+      "entries": 8592,
+      "max_factor": 577
+    },
+    {
+      "root": 205,
+      "entries": 8592,
+      "max_factor": 541
+    },
+    {
+      "root": 207,
+      "entries": 8592,
+      "max_factor": 401
+    },
+    {
+      "root": 221,
+      "entries": 8592,
+      "max_factor": 257
+    },
+    {
+      "root": 224,
+      "entries": 8592,
+      "max_factor": 271
+    },
+    {
+      "root": 227,
+      "entries": 8592,
+      "max_factor": 653
+    },
+    {
+      "root": 247,
+      "entries": 8592,
+      "max_factor": 1091
+    },
+    {
+      "root": 256,
+      "entries": 8592,
+      "max_factor": 307
+    },
+    {
+      "root": 264,
+      "entries": 8592,
+      "max_factor": 541
+    },
+    {
+      "root": 272,
+      "entries": 8592,
+      "max_factor": 1187
+    },
+    {
+      "root": 309,
+      "entries": 8592,
+      "max_factor": 487
+    }
+  ]
+}

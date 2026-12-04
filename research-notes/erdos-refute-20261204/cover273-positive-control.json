@@ -1,0 +1,61 @@
+{
+  "L": 360,
+  "divisors": 24,
+  "allowed": 12,
+  "mass": 1.2777777777777775,
+  "root_templates": 5,
+  "reachable": 14,
+  "variables": 19,
+  "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "seconds": 0.002,
+  "witness": [
+    [
+      2,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      12,
+      11
+    ],
+    [
+      18,
+      9
+    ],
+    [
+      30,
+      21
+    ],
+    [
+      36,
+      15
+    ],
+    [
+      40,
+      3
+    ],
+    [
+      60,
+      15
+    ],
+    [
+      72,
+      39
+    ],
+    [
+      180,
+      39
+    ]
+  ]
+}

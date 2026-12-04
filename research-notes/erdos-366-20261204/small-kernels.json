@@ -1,0 +1,658 @@
+[
+  {
+    "i": 0,
+    "R": 5,
+    "primes": [
+      5
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 7,
+    "B": 24,
+    "local_obstruction": null
+  },
+  {
+    "i": 1,
+    "R": 5,
+    "primes": [
+      5
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 41,
+    "B": 38,
+    "local_obstruction": 9
+  },
+  {
+    "i": 2,
+    "R": 13,
+    "primes": [
+      13
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 119,
+    "B": 120,
+    "local_obstruction": 13
+  },
+  {
+    "i": 3,
+    "R": 13,
+    "primes": [
+      13
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 122,
+    "B": 597,
+    "local_obstruction": 9
+  },
+  {
+    "i": 4,
+    "R": 17,
+    "primes": [
+      17
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 161,
+    "B": 240,
+    "local_obstruction": null
+  },
+  {
+    "i": 5,
+    "R": 17,
+    "primes": [
+      17
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 1121,
+    "B": 404,
+    "local_obstruction": null
+  },
+  {
+    "i": 6,
+    "R": 29,
+    "primes": [
+      29
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 41,
+    "B": 840,
+    "local_obstruction": 9
+  },
+  {
+    "i": 7,
+    "R": 29,
+    "primes": [
+      29
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 4282,
+    "B": 1475,
+    "local_obstruction": null
+  },
+  {
+    "i": 8,
+    "R": 37,
+    "primes": [
+      37
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 1081,
+    "B": 840,
+    "local_obstruction": null
+  },
+  {
+    "i": 9,
+    "R": 37,
+    "primes": [
+      37
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 6121,
+    "B": 5646,
+    "local_obstruction": 37
+  },
+  {
+    "i": 10,
+    "R": 41,
+    "primes": [
+      41
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 1519,
+    "B": 720,
+    "local_obstruction": 9
+  },
+  {
+    "i": 11,
+    "R": 41,
+    "primes": [
+      41
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 2476,
+    "B": 10475,
+    "local_obstruction": null
+  },
+  {
+    "i": 12,
+    "R": 53,
+    "primes": [
+      53
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 1241,
+    "B": 2520,
+    "local_obstruction": null
+  },
+  {
+    "i": 13,
+    "R": 53,
+    "primes": [
+      53
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 20122,
+    "B": 3647,
+    "local_obstruction": null
+  },
+  {
+    "i": 14,
+    "R": 61,
+    "primes": [
+      61
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 3479,
+    "B": 1320,
+    "local_obstruction": 9
+  },
+  {
+    "i": 15,
+    "R": 61,
+    "primes": [
+      61
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 9475,
+    "B": 27474,
+    "local_obstruction": null
+  },
+  {
+    "i": 16,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      4,
+      4
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 3713,
+    "B": 2016,
+    "local_obstruction": null
+  },
+  {
+    "i": 17,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      4,
+      4
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 2047,
+    "B": 3696,
+    "local_obstruction": 9
+  },
+  {
+    "i": 18,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      4,
+      5
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 13474,
+    "B": 7107,
+    "local_obstruction": 13
+  },
+  {
+    "i": 19,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      4,
+      5
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 15182,
+    "B": 1251,
+    "local_obstruction": 13
+  },
+  {
+    "i": 20,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      5,
+      4
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 319,
+    "B": 9442,
+    "local_obstruction": 13
+  },
+  {
+    "i": 21,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      5,
+      4
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 9439,
+    "B": 398,
+    "local_obstruction": null
+  },
+  {
+    "i": 22,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      5,
+      5
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 27688,
+    "B": 19841,
+    "local_obstruction": 9
+  },
+  {
+    "i": 23,
+    "R": 65,
+    "primes": [
+      5,
+      13
+    ],
+    "exponents": [
+      5,
+      5
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 17684,
+    "B": 29113,
+    "local_obstruction": 13
+  },
+  {
+    "i": 24,
+    "R": 73,
+    "primes": [
+      73
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 721,
+    "B": 5280,
+    "local_obstruction": null
+  },
+  {
+    "i": 25,
+    "R": 73,
+    "primes": [
+      73
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 44403,
+    "B": 10072,
+    "local_obstruction": null
+  },
+  {
+    "i": 26,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      4,
+      4
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 4633,
+    "B": 5544,
+    "local_obstruction": 9
+  },
+  {
+    "i": 27,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      4,
+      4
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 6887,
+    "B": 2184,
+    "local_obstruction": null
+  },
+  {
+    "i": 28,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      4,
+      5
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 17543,
+    "B": 24076,
+    "local_obstruction": null
+  },
+  {
+    "i": 29,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      4,
+      5
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 1849,
+    "B": 29732,
+    "local_obstruction": 9
+  },
+  {
+    "i": 30,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      5,
+      4
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 15721,
+    "B": 3722,
+    "local_obstruction": 9
+  },
+  {
+    "i": 31,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      5,
+      4
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 2519,
+    "B": 15958,
+    "local_obstruction": null
+  },
+  {
+    "i": 32,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      5,
+      5
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "A": 30609,
+    "B": 59162,
+    "local_obstruction": null
+  },
+  {
+    "i": 33,
+    "R": 85,
+    "primes": [
+      5,
+      17
+    ],
+    "exponents": [
+      5,
+      5
+    ],
+    "signs": [
+      1,
+      1
+    ],
+    "A": 61313,
+    "B": 26034,
+    "local_obstruction": 9
+  },
+  {
+    "i": 34,
+    "R": 89,
+    "primes": [
+      89
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 4879,
+    "B": 6240,
+    "local_obstruction": null
+  },
+  {
+    "i": 35,
+    "R": 89,
+    "primes": [
+      89
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 25525,
+    "B": 70232,
+    "local_obstruction": null
+  },
+  {
+    "i": 36,
+    "R": 97,
+    "primes": [
+      97
+    ],
+    "exponents": [
+      4
+    ],
+    "signs": [
+      1
+    ],
+    "A": 959,
+    "B": 9360,
+    "local_obstruction": null
+  },
+  {
+    "i": 37,
+    "R": 97,
+    "primes": [
+      97
+    ],
+    "exponents": [
+      5
+    ],
+    "signs": [
+      1
+    ],
+    "A": 80404,
+    "B": 46071,
+    "local_obstruction": 9
+  }
+]

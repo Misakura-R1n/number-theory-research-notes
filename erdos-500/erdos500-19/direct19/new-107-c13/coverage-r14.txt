@@ -1,0 +1,1 @@
+searched 72760 UNSAT 72760 relaxed feasible 0 unknown 0 nodes 47492995 TT patterns 1555243

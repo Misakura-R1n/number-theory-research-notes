@@ -1,0 +1,8 @@
+BEGIN 1000000000000000000 9 454083
+RANK 9 prefixes 1033619 leaf 975869 p_tests 31385484 D_tests 13366506 integral 0 supports 0 seconds 0.720824
+RANK 10 prefixes 530361 leaf 453184 p_tests 6274226 D_tests 2501571 integral 0 supports 0 seconds 0.164356
+RANK 11 prefixes 83100 leaf 61074 p_tests 374785 D_tests 126981 integral 0 supports 0 seconds 0.0128072
+RANK 12 prefixes 2131 leaf 925 p_tests 2579 D_tests 373 integral 0 supports 0 seconds 0.0002027
+RANK 13 prefixes 29 leaf 0 p_tests 0 D_tests 0 integral 0 supports 0 seconds 2.6e-06
+RANK 14 prefixes 3 leaf 0 p_tests 0 D_tests 0 integral 0 supports 0 seconds 5e-07
+COMPLETE 1000000000000000000

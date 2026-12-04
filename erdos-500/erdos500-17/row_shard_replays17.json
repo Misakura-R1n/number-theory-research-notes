@@ -1,0 +1,74 @@
+[
+  {
+    "order": 13,
+    "left": 0,
+    "right": 16,
+    "models": 622,
+    "canonical_calls": 364,
+    "classes": 234,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "b76a9fa6c04cc6a77fbba725f3b33bfc1800b4b66da69bc9e8f57f8b528175bd",
+    "original_wall": 2.35,
+    "new_wall": 0.19197929999791086
+  },
+  {
+    "order": 13,
+    "left": 16,
+    "right": 32,
+    "models": 277,
+    "canonical_calls": 168,
+    "classes": 138,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "3dab089d3493d442588dbb26ac07b968d0510d129978e4ff61fc952f2fb3279e",
+    "original_wall": 1.5,
+    "new_wall": 0.0529793999157846
+  },
+  {
+    "order": 13,
+    "left": 128,
+    "right": 144,
+    "models": 1359,
+    "canonical_calls": 673,
+    "classes": 551,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "8a61ce0e1c8a26d2337eff1190f48b386c0bc6fbc64ca8d196ceb9f71f094e44",
+    "original_wall": 281.12,
+    "new_wall": 0.42296890006400645
+  },
+  {
+    "order": 13,
+    "left": 192,
+    "right": 208,
+    "models": 1625,
+    "canonical_calls": 760,
+    "classes": 378,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "13e6b053f5d231ad9d97f68e2ab80baf4341ec7437561404b5104d9f9b0cf594",
+    "original_wall": 154.05,
+    "new_wall": 0.305784999858588
+  },
+  {
+    "order": 13,
+    "left": 240,
+    "right": 256,
+    "models": 2134,
+    "canonical_calls": 768,
+    "classes": 381,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "27fde529233f44aef6eb979690d0d332fed4331a77dccd42fd2bc1df70c1530e",
+    "original_wall": 303.32,
+    "new_wall": 0.37211349979043007
+  },
+  {
+    "order": 13,
+    "left": 288,
+    "right": 304,
+    "models": 1855,
+    "canonical_calls": 1100,
+    "classes": 743,
+    "input_sha256": "cbd6a66922edea2f8c60b6f3ec428f08f92833d5603b860b88265d32ff0333d8",
+    "output_sha256": "fa9b5e52889fb3df3def1c0fb51cc093079700c7ea486b351d1568088ace1393",
+    "original_wall": 329.4,
+    "new_wall": 0.8036931999959052
+  }
+]

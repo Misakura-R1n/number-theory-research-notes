@@ -1,0 +1,5 @@
+{"lines":1000000,"cores":984684,"eligible_cores":1989,"potential_additions":2,"exact_packing_tests":0,"min_cliques":46}
+{"lines":2000000,"cores":1970644,"eligible_cores":2568,"potential_additions":2,"exact_packing_tests":0,"min_cliques":46}
+{"lines":3000000,"cores":2955530,"eligible_cores":3480,"potential_additions":2,"exact_packing_tests":0,"min_cliques":46}
+{"lines":4000000,"cores":3941335,"eligible_cores":3775,"potential_additions":2,"exact_packing_tests":0,"min_cliques":46}
+{"lines":4955996,"cores":4883336,"eligible_cores":3882,"potential_additions":2,"exact_packing_tests":0,"min_cliques":46}

@@ -1,0 +1,8 @@
+{
+  "rows": 1885119,
+  "bytes_per_graph": 57,
+  "format": "big endian",
+  "text_sha256": "d06bc26ea3a17e08c09918a5cdfa2aad10e15b64028d1d3a25239ffc8c38441a",
+  "binary_sha256": "e9f330cc9cd56302be9643108a87bb256a98519ffb4f59f8c3a355dff6232a1f",
+  "integer_certificate_sha256": "2900fdc38c6ad679dbb62bcf9705cc8f638a6c2100a1e01b66460655761b67a2"
+}

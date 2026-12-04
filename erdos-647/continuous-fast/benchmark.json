@@ -1,0 +1,32 @@
+{
+  "device": "AMD Radeon RX 9070 XT / gfx1201",
+  "against_old_gpu": [
+    {
+      "file": "first-300m.txt",
+      "width": 34918884000000000,
+      "count": 647,
+      "seconds": 0.946,
+      "sha256_lf": "3a89e54dbcff8752fd899d24856a3cd7062fc16b85ef77feb252e179985a8652"
+    },
+    {
+      "file": "width-6e17.txt",
+      "width": 600000000000000000,
+      "count": 10634,
+      "seconds": 1.537,
+      "sha256_lf": "753e0a2bb45b801fe40299ecd3de3ecf1462eba90b1b7d1967978fe17b70dcfe"
+    },
+    {
+      "file": "width-1e19.txt",
+      "width": 10000000000000000000,
+      "count": 175720,
+      "seconds": 9.939,
+      "sha256_lf": "9ca73af10b7fc1fcf7ccdce020070a5070ea6a800e6cd195afa52dd9d4b95097"
+    }
+  ],
+  "first_test_cpu_count": 647,
+  "old_full": {
+    "runs": 41,
+    "total_seconds": 50.43
+  },
+  "speedup": 5.074
+}

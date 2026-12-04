@@ -1,0 +1,8 @@
+BEGIN 100000000000000000000000000 13 5191483
+RANK 13 prefixes 1237406 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 1044365 suffix_residues 1916103 suffix_factortests 54926964 suffix_completed 0 product_states 0 lattice_excluded 646480 D_tests 0 integral 0 supports 0 seconds 0.399231
+RANK 14 prefixes 180233 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 141228 suffix_residues 721729 suffix_factortests 6780418 suffix_completed 0 product_states 0 lattice_excluded 90052 D_tests 0 integral 0 supports 0 seconds 0.0989179
+RANK 15 prefixes 10304 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 5703 suffix_residues 63384 suffix_factortests 273224 suffix_completed 0 product_states 0 lattice_excluded 838 D_tests 0 integral 0 supports 0 seconds 0.0082899
+RANK 16 prefixes 468 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 111 suffix_residues 680 suffix_factortests 3923 suffix_completed 0 product_states 0 lattice_excluded 3 D_tests 0 integral 0 supports 0 seconds 0.0001593
+RANK 17 prefixes 38 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 2 suffix_residues 43 suffix_factortests 141 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 1.31e-05
+RANK 18 prefixes 6 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 2.1e-06
+COMPLETE 100000000000000000000000000

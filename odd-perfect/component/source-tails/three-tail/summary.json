@@ -1,0 +1,37 @@
+{
+  "chunks": [
+    "first250",
+    "mid",
+    "large",
+    "long"
+  ],
+  "total_prefixes": 58375,
+  "rank_coverage": {
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 2,
+    "8": 3,
+    "9": 5,
+    "10": 12,
+    "11": 33,
+    "12": 100,
+    "13": 406,
+    "14": 2826,
+    "15": 54985
+  },
+  "new_work": {
+    "first_rows": 75532007,
+    "previous_two_tail_rows": 30434,
+    "gcd_excluded_pairs": 65290864,
+    "solved_equations": 85712018,
+    "direct_trials": 5542155,
+    "trace_trials": 9315589,
+    "deferred_equations": 257
+  },
+  "required_factor_rows": 257,
+  "factor_primes_proved_by_pari": 793,
+  "residual_odd_pairs": [],
+  "prime_hits": [],
+  "frontier_sha256": "64d44fee2346544e6274359d2a080687c0fd2af6b698c2404b0f002cddd8fa36"
+}

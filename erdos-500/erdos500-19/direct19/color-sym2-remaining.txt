@@ -1,0 +1,6 @@
+117 58368 4 limit
+240 3075 10 feasible
+240 7169 25 feasible
+240 15360 10 feasible
+1592 52224 12 limit
+1592 115712 4 limit

@@ -1,0 +1,4 @@
+BEGIN 1200000000000000 6 133888
+SUPPORT 6 3 1141967133868035 3 5 17 257 117163 148727
+RANK 6 prefixes 160 leaf 140 p_tests 11128 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 6 integral 6 supports 1 seconds 5.4e-05
+COMPLETE 1200000000000000

@@ -1,0 +1,8 @@
+{
+  "id": "L-quadratic-primes-cut-cf22b7506289949eaa677faf",
+  "statement": "∀ (x1 : ℕ), ∃ (x2 : ℕ), Max.max x1 (1 : ℕ) ≤ x2 ∧ ∑ x3 ∈ Finset.Ioc x2 ((2 : ℕ) * x2), ∑ x4 ∈ (x3 ^ (2 : ℕ) + (1 : ℕ)).divisors with x4 ^ (100000 : ℕ) ≤ ((2 : ℕ) * x2) ^ (132301 : ℕ) ∨ ¬Nat.Prime x4, ArithmeticFunction.vonMangoldt x4 < (2 : ℝ) * ↑x2 * Real.log ↑x2",
+  "plain_statement": {
+    "en": "For every bound B there exists X ≥ max B 1 such that the restricted von Mangoldt divisor sum over (X, 2X] is strictly less than 2 X log X.",
+    "zh": "对任意上界 B，存在 X ≥ max B 1，使得二进区间 (X, 2X] 上受限冯·曼戈尔特除数和严格小于 2 X log X。"
+  }
+}

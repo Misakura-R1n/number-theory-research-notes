@@ -1,0 +1,8 @@
+AUDIT k=2 nodes=1 supports=0 unresolved=0
+AUDIT k=3 nodes=2 supports=0 unresolved=0
+AUDIT k=4 nodes=4 supports=0 unresolved=0
+AUDIT k=5 nodes=17 supports=0 unresolved=0
+SUPPORT [3, 5, 17, 257, 117163, 148727] gap=3 obstruction=3
+AUDIT k=6 nodes=241 supports=1 unresolved=0
+SUPPORT [3, 5, 17, 353, 929, 104499937, 418600093] gap=3 obstruction=3
+AUDIT k=7 nodes=38275 supports=1 unresolved=0

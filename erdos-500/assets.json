@@ -1,0 +1,107 @@
+[
+  {
+    "file": "500-18-extremal-codegree11-certificate.zip",
+    "sha256": "7df4a8a098aab4a20bc9404f080bea1f6b93a565db66b5dae43c412ef7828038",
+    "bytes": 61851647,
+    "install": "erdos500-19/triangle15/18-extremal-codegree11-certificate.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-complete-color-size-four-69-69.zip",
+    "sha256": "b67299baf1ee6e45b9d8478eaf795bfc9a4609980af6eebcf2ea5c7afeea9355",
+    "bytes": 6069204,
+    "install": "erdos500-19/high16-triangle/complete-color-size-four-69-69.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-complete-core405-c13.zip",
+    "sha256": "e3dbaef4ffeed385d42f1ab0de2695c599221f41dc771681c37f98e12a2709d5",
+    "bytes": 41021445,
+    "install": "erdos500-19/direct19/complete-core405-c13.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-cores-3-916-complete-addendum.zip",
+    "sha256": "9a6e2e4e64a4371e3a264537ae1a83f2b61d4888567143bcbb8e38ba98e0fd8a",
+    "bytes": 8338397,
+    "install": "erdos500-19/high16-triangle/cores-3-916-complete-addendum.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-erdos500-n14-complete-drat.zip",
+    "sha256": "666665270f9f76e3aa2d670684b3753368e3534add8082a9815f649a4112bd54",
+    "bytes": 371523716,
+    "install": "erdos500-14/erdos500-n14-complete-drat.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-finite-catalogues.zip",
+    "sha256": "3cd217cb68e1d8affd88062e0edc9a01cac66efb5dc68b1cec81fc6345f63a7e",
+    "bytes": 405071428,
+    "mode": "extract"
+  },
+  {
+    "file": "500-independent-16-17.zip",
+    "sha256": "2b010a6216312cde0159d711d3e0e99ea112498e002a5f864203530448fd5574",
+    "bytes": 11230388,
+    "install": "erdos500-17/independent-16-17.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-order-14-tables.zip",
+    "sha256": "cebb230e93d9d8a9b13f44858bcecdc329f16c63c5326ffa01dc702e731438a9",
+    "bytes": 24803889,
+    "mode": "extract"
+  },
+  {
+    "file": "500-order-17-tables.zip",
+    "sha256": "a503c4736e66c0e9943230e93576ccaacf1e34c176ac01922bdb1c2d9de5f358",
+    "bytes": 16440592,
+    "mode": "extract"
+  },
+  {
+    "file": "500-order-18-tables.zip",
+    "sha256": "ed479860acaf127aa249892a859eb079143452d646a286a5a5c0110a0021df78",
+    "bytes": 15439,
+    "mode": "extract"
+  },
+  {
+    "file": "500-order-19-evidence.zip",
+    "sha256": "9afbe33488c0c44317fe876a8fc770b40f13422140b6feffbfda7659be01f471",
+    "bytes": 275100013,
+    "mode": "extract"
+  },
+  {
+    "file": "500-order-19-tables.zip",
+    "sha256": "2f90f22096e2e2e2cd64b30af460b4c959dc59a36409480ed06a0b44143bdbb3",
+    "bytes": 3962264,
+    "mode": "extract"
+  },
+  {
+    "file": "500-standard-16-outside-edge.zip",
+    "sha256": "90ed28bf2a2a5272f3b65065ff91d22fbcde59318416adfc5e3fcf1bb490f796",
+    "bytes": 152852930,
+    "install": "erdos500-19/high16-triangle/standard-16-outside-edge.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-terminal17.zip",
+    "sha256": "94e2033354b96f485312eb9d10555a17a8b496aaa18db5c061d331bd79f55d1a",
+    "bytes": 421050230,
+    "mode": "extract"
+  },
+  {
+    "file": "500-tetrahedron-14-18.zip",
+    "sha256": "1134c3f82ed31ec864be62ef83c735ea78162e135fe725cbb57ed8c46af11c27",
+    "bytes": 15235140,
+    "install": "erdos500-17/tetrahedron-14-18.zip",
+    "mode": "copy"
+  },
+  {
+    "file": "500-total-deficit-certificate.zip",
+    "sha256": "49caadd7e308e1d0835085580548e6312205eb3f7c1fbc3c56b5da600dfd879c",
+    "bytes": 40809761,
+    "install": "erdos500-19/bipartite18/total-deficit-certificate.zip",
+    "mode": "copy"
+  }
+]

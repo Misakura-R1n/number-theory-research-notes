@@ -1,0 +1,122 @@
+{
+  "GPU-2": {
+    "wheel": [
+      23,
+      29
+    ],
+    "lanes": 7216,
+    "tile": 1024,
+    "runs": 3,
+    "seconds_median": 8.858,
+    "seconds_min": 8.761,
+    "seconds_max": 9.356,
+    "setup_median": 0.286,
+    "table_median": 0.004,
+    "whole_subprocess_including_reference": [
+      10.252
+    ],
+    "files": [
+      "bench-2-wall.json",
+      "bench-two-device-a.json",
+      "bench-two-device-b.json"
+    ]
+  },
+  "GPU-3": {
+    "wheel": [
+      23,
+      29,
+      31
+    ],
+    "lanes": 129888,
+    "tile": 1024,
+    "runs": 4,
+    "seconds_median": 6.42,
+    "seconds_min": 6.285,
+    "seconds_max": 10.015,
+    "setup_median": 0.272,
+    "table_median": 0.06,
+    "whole_subprocess_including_reference": [
+      7.292
+    ],
+    "files": [
+      "bench-3-wall.json",
+      "bench-three-a.json",
+      "bench-three-b.json",
+      "bench-three-device.json"
+    ]
+  },
+  "GPU-4": {
+    "wheel": [
+      23,
+      29,
+      31,
+      37
+    ],
+    "lanes": 3117312,
+    "tile": 4096,
+    "runs": 4,
+    "seconds_median": 5.896,
+    "seconds_min": 5.778,
+    "seconds_max": 10.294,
+    "setup_median": 0.371,
+    "table_median": 0.403,
+    "whole_subprocess_including_reference": [
+      7.732
+    ],
+    "files": [
+      "bench-4-wall.json",
+      "bench-four-a.json",
+      "bench-four-b.json",
+      "bench-four-device.json"
+    ]
+  },
+  "host-2": {
+    "wheel": [
+      23,
+      29
+    ],
+    "lanes": 7216,
+    "tile": 128,
+    "runs": 1,
+    "seconds_median": 9.806,
+    "seconds_min": 9.806,
+    "seconds_max": 9.806,
+    "setup_median": 0.225,
+    "table_median": 0.336,
+    "whole_subprocess_including_reference": [],
+    "files": [
+      "bench-two.json"
+    ]
+  },
+  "host-3": {
+    "wheel": [
+      23,
+      29,
+      31
+    ],
+    "lanes": 129888,
+    "tile": 128,
+    "runs": 1,
+    "seconds_median": 18.466,
+    "seconds_min": 18.466,
+    "seconds_max": 18.466,
+    "setup_median": 0.372,
+    "table_median": 7.629,
+    "whole_subprocess_including_reference": [],
+    "files": [
+      "bench-three.json"
+    ]
+  },
+  "window": [
+    10000000000000000000000,
+    10010000000000000000000
+  ],
+  "exact_candidate_count": 175720,
+  "candidate_sha256": "9ca73af10b7fc1fcf7ccdce020070a5070ea6a800e6cd195afa52dd9d4b95097",
+  "four_wheel_virtual_table_bytes": 81424189440,
+  "four_wheel_fine_table_peak_bytes": 105545728,
+  "source_sha256": {
+    "continuous_fast.py": "4ab49ad5ac230581ba3d25fb231cdae653817830461b49f8dc3a8ff33c220683",
+    "batch.cl": "fcaf216f940a6ffc4808bf8c440e944c0554fbccd6b025b598e6d487eef4b080"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "windows": 9,
+  "lower_exclusive": 10010000000000000000000,
+  "upper_inclusive": 10100000000000000000000,
+  "parameter_count": 31702044085946,
+  "j13": 1578462,
+  "independent_cpu": 102044,
+  "explicit_extra_exclusions": 1476418
+}

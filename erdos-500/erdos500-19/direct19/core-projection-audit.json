@@ -1,0 +1,46 @@
+{
+  "seeds17.txt": {
+    "bytes": 324847,
+    "sha256": "5eafcf09cbf3d37f0fbafb83f2a8097f1fa4141e5d768008ef4b0bce7efd41eb"
+  },
+  "generators.txt": {
+    "bytes": 416454,
+    "sha256": "8501e61fdc100d40039fb8508c65d42835df82d70ea89534a1b0d6abb2cae8e3"
+  },
+  "exact14.txt": {
+    "bytes": 98,
+    "sha256": "f98e72aea86b30b7480a4e87177ca8f9fa0ab6e3eb74530c1de129fb91581f12"
+  },
+  "exact15.txt": {
+    "bytes": 91,
+    "sha256": "22c50b86d17dcaec3158b7af615e6f1a1ddcb4da5630eb5d1b1ac88b09d97474"
+  },
+  "cover15.txt": {
+    "bytes": 59,
+    "sha256": "8401a4106cdc3ee7163153587ab4f821afb32ecfaf22c846a4ec16e0e659b9d4"
+  },
+  "independent14.txt": {
+    "bytes": 869,
+    "sha256": "0cb38bcc04d311d43dac7f8fecbf461018fed96fd60e16cb184e44a975207e67"
+  },
+  "csp-14-0-1909-rows.bin": {
+    "bytes": 1298120,
+    "sha256": "c02f77e1d16c7315f5e4da55873b74fea6a53c38945a2570dfd79814358fabbb"
+  },
+  "csp-15-0-1909-rows.bin": {
+    "bytes": 259624,
+    "sha256": "5c8d452a0ddd9ee1812b2ce4f0bbb2c05c23b19309609f54bcea62ee389285ad"
+  },
+  "cover-15-0-1909-proof.bin": {
+    "bytes": 259624,
+    "sha256": "5c8d452a0ddd9ee1812b2ce4f0bbb2c05c23b19309609f54bcea62ee389285ad"
+  },
+  "independent14-verdicts.bin": {
+    "bytes": 515401,
+    "sha256": "7c82cb6651030a7a25fc681ae2f167e53c53b499079a1d70891bda042be3db17"
+  },
+  "color-standard-verdicts.bin": {
+    "bytes": 15,
+    "sha256": "5322fecfc92a5e3248a297a3df3eddfb9bd9049504272e4f572b87fa36d4b3bd"
+  }
+}

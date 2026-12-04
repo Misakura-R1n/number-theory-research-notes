@@ -1,0 +1,24 @@
+{
+  "bound": 10000000,
+  "counts": {
+    "support_D_tests": 2345495,
+    "smooth_fundamentals": 524672,
+    "index_tests": 8180402,
+    "max_last_index": 30,
+    "twins_with_multiplicity": 669057,
+    "triples_with_multiplicity": 286578,
+    "unique_twins": 2455,
+    "unique_triples": 118,
+    "max_twin": 136025568,
+    "max_triple": 11662,
+    "supports": 112937,
+    "gaps": 245012,
+    "fundamentals": 468955
+  },
+  "witnesses": [],
+  "files": {
+    "supports.jsonl": "d473064131ec77e26f1dd813b7213df27ddde95400e4193f77884a663cac50b1",
+    "index.jsonl": "01461abbe8cfa920bcf19f3760be48c2c467f8ffcb9ca297608d5f953b849920",
+    "fundamentals.tsv": "ab84a0db08c8ed9ae7c78d2c8a3e705df71c2edb04aefec50d15a3c690676358"
+  }
+}

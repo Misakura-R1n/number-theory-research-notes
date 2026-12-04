@@ -1,0 +1,90 @@
+{
+  "bands": [
+    {
+      "k": 0,
+      "number": 31,
+      "first": 65713,
+      "last": 66239,
+      "stats": {
+        "bins": 7794,
+        "primes": 5062087,
+        "leaves": 2456648,
+        "deferred": 8598,
+        "direct": 50257399,
+        "trace": 9901545,
+        "hits": 0
+      },
+      "initial": {
+        "order": 85098,
+        "simple": 1162287,
+        "open": 8061,
+        "correlated": 24010
+      },
+      "refined": {
+        "weight": 38412,
+        "keep": 23578
+      }
+    },
+    {
+      "k": 1,
+      "number": 138,
+      "first": 66293,
+      "last": 68507,
+      "stats": {
+        "bins": 17240,
+        "primes": 2587749,
+        "leaves": 523238,
+        "deferred": 11099,
+        "direct": 8475027,
+        "trace": 2594836,
+        "hits": 0
+      },
+      "initial": {
+        "order": 389189,
+        "simple": 4471246,
+        "correlated": 71034,
+        "open": 23648
+      },
+      "refined": {
+        "weight": 113154,
+        "keep": 44326
+      }
+    },
+    {
+      "k": 2,
+      "number": 438,
+      "first": 68539,
+      "last": 75407,
+      "stats": {
+        "bins": 23280,
+        "primes": 1883545,
+        "leaves": 485602,
+        "deferred": 610,
+        "direct": 817422,
+        "trace": 471121,
+        "hits": 0
+      },
+      "initial": {
+        "order": 1242442,
+        "simple": 12462493,
+        "correlated": 117223,
+        "open": 38333
+      },
+      "refined": {
+        "weight": 177916,
+        "keep": 58582
+      }
+    }
+  ],
+  "totals": {
+    "bins": 48314,
+    "primes": 9533381,
+    "leaves": 3465488,
+    "deferred": 20307,
+    "direct": 59549848,
+    "trace": 12967502,
+    "hits": 0
+  },
+  "prime_factors": 42622,
+  "integer_hits": 1
+}

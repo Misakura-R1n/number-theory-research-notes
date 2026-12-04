@@ -1,0 +1,19 @@
+{
+  "start": 1,
+  "end": 40,
+  "k": 6,
+  "target": 25,
+  "solver": "cadical195",
+  "seed": 51,
+  "sat": false,
+  "rounds": 8,
+  "edges": 11549,
+  "solver_stats": {
+    "restarts": 1843,
+    "conflicts": 114048,
+    "decisions": 131748,
+    "propagations": 4329031
+  },
+  "edge_sha256": "4c7a8a5d20c7c644aae3e767f62e87b0da1be57cbc4760f0cad1573fcb2a6401",
+  "elapsed": 2.078638699837029
+}

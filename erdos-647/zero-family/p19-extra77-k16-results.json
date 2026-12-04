@@ -1,0 +1,21 @@
+{
+  "label": "p19-extra77-k16",
+  "B": 537750813600,
+  "first_t": 18595973725,
+  "count": 20000000000,
+  "mandatory_prime_shifts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16
+  ],
+  "sieve": "B=537750813600 first=18595973725 count=20000000000 jmax=16 prime_limit=100000 dense_survivors=7236581 survivors=9886 sec=13.5395",
+  "hits": []
+}

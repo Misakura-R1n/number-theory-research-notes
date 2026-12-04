@@ -1,0 +1,11 @@
+BEGIN 1000000000000000000000000 9 125992106
+RANK 9 prefixes 62773422 leaf 55285756 p_tests 230866929 product_prefixes 48132984 suffix_calls 2125979 suffix_residues 7612944 suffix_factortests 2552644153 suffix_completed 111 product_states 1619192 lattice_excluded 47353737 D_tests 0 integral 0 supports 0 seconds 16.7112
+RANK 10 prefixes 20460978 leaf 8401702 p_tests 61785114 product_prefixes 6392281 suffix_calls 10241732 suffix_residues 7723191 suffix_factortests 3615197214 suffix_completed 1303 product_states 47135 lattice_excluded 14981291 D_tests 0 integral 0 supports 0 seconds 9.58876
+RANK 11 prefixes 4319197 leaf 59130 p_tests 500046 product_prefixes 42416 suffix_calls 3705373 suffix_residues 4424025 suffix_factortests 384921413 suffix_completed 254 product_states 187 lattice_excluded 2890742 D_tests 0 integral 0 supports 0 seconds 1.55835
+RANK 12 prefixes 793799 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 665498 suffix_residues 812328 suffix_factortests 18243389 suffix_completed 2 product_states 0 lattice_excluded 513935 D_tests 0 integral 0 supports 0 seconds 0.207654
+RANK 13 prefixes 85762 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 65033 suffix_residues 108039 suffix_factortests 1078899 suffix_completed 0 product_states 0 lattice_excluded 31303 D_tests 0 integral 0 supports 0 seconds 0.0211346
+RANK 14 prefixes 9700 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 5543 suffix_residues 10119 suffix_factortests 40042 suffix_completed 0 product_states 0 lattice_excluded 2339 D_tests 0 integral 0 supports 0 seconds 0.0019712
+RANK 15 prefixes 408 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 104 suffix_residues 1502 suffix_factortests 2463 suffix_completed 0 product_states 0 lattice_excluded 39 D_tests 0 integral 0 supports 0 seconds 0.0001629
+RANK 16 prefixes 20 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 3.4e-06
+RANK 17 prefixes 4 leaf 0 p_tests 0 product_prefixes 0 suffix_calls 0 suffix_residues 0 suffix_factortests 0 suffix_completed 0 product_states 0 lattice_excluded 0 D_tests 0 integral 0 supports 0 seconds 1.4e-06
+COMPLETE 1000000000000000000000000

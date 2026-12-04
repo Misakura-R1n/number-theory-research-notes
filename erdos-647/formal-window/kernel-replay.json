@@ -1,0 +1,53 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "theorem": "P647FormalWindow.excluded_interval",
+  "low_inclusive": 10000000000000000000000,
+  "high_inclusive": 10000000001000000000000,
+  "interval_integers": 1000000000001,
+  "in_interval_wheel_entries": 352245,
+  "certificate_entries": 352272,
+  "certificate_blocks": 3690,
+  "axioms": "'P647FormalWindow.excluded_interval' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "modules": {
+    "P647Reduction": {
+      "source_sha256": "ce2852b96d5e7395bc06797ad333be734e4e8be837941a66896443d7649d68a5",
+      "olean_sha256": "46efd587f9faa1602f4c6cae92b11ce1447e347c9114f7370639224e1eb3054b",
+      "replay": "passed against imports"
+    },
+    "P647Wheel": {
+      "source_sha256": "0022125858c266cb5e42295db6cdb380616e01f0309912d6aef9b22fc7d9320f",
+      "olean_sha256": "0e64b2064e204b971a21bf523071e98736b07d1a4cdbddbd639cb720417f62ba",
+      "replay": "passed against imports"
+    },
+    "P647ContinuousWheel": {
+      "source_sha256": "d7db7138587c898d0068bf54a63fe73b27fce2da0a104509882465704b9d710d",
+      "olean_sha256": "3b824068fb28779c0c577a6f360ab92297493e29e902c5823623e37e541f9fa1",
+      "replay": "passed against imports"
+    },
+    "FormalCommon": {
+      "source_sha256": "9186057d8c7ac41d03687cfd636350b2be32eeb67b10d59206c3c1e97be4f86c",
+      "olean_sha256": "b4fca9c42287ec329e7ac7c14201cc097fa2dfa7adb0ed08a9f68b13bda32f6a",
+      "replay": "passed against imports"
+    },
+    "FormalGroup0": {
+      "source_sha256": "99277978f2ea97c3c238d3df45fabf3039d75868b58d61b969896f6d8a7debc2",
+      "olean_sha256": "1c5c5c2741437355d73e74a8d91e530b3ee668665df1f04de66df3a3a2c326ae",
+      "replay": "passed against imports"
+    },
+    "FormalGroup1": {
+      "source_sha256": "9a0945d0a8097112a70946e13430d14e9faf4a9e72375616a8005304008e2ab5",
+      "olean_sha256": "41a8b16745cc476521cf39777c10cfbae210ed14a3b23705e13c343854c3ef56",
+      "replay": "passed against imports"
+    },
+    "FormalGroup2": {
+      "source_sha256": "731adacd42b937336e054b1be7ad4c039164f49339e14fe67418c2859191b6f9",
+      "olean_sha256": "c696bd1e13f0d6262a10ff5946b834696e5a611f95e7da9ec8bf60f38526252c",
+      "replay": "passed against imports"
+    },
+    "FormalWindow": {
+      "source_sha256": "4a6ad9b01ba10eef36e752ceb940cf854079a0c2fba1cd34819896a62aa6de4b",
+      "olean_sha256": "b659c9f30e1c899b2a420aee40b75080fc16ca869f1a10b06ee059676f3ba69b",
+      "replay": "passed against imports"
+    }
+  }
+}

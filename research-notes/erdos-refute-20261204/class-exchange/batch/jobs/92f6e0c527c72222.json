@@ -1,0 +1,17 @@
+{
+  "left": "class-exchange/batch/selfridge-half.txt",
+  "right": "checked-walk-no3-5-15120.txt",
+  "drop": [
+    15,
+    18,
+    20,
+    30,
+    36,
+    90
+  ],
+  "holes": 2287,
+  "initial": 30240,
+  "closed": false,
+  "key": "92f6e0c527c72222",
+  "best_inverse_density": 16.477768090671315
+}

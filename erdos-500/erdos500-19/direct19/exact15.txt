@@ -1,0 +1,1 @@
+searched 259624 UNSAT 259624 relaxed feasible 0 unknown 0 nodes 436466 TT patterns 366273

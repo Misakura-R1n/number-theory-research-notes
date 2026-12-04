@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    "coord-seed-34-1.txt",
+    "contracted-all.txt",
+    "private-fold-a.txt"
+  ],
+  "seed": 273462,
+  "ban": [],
+  "other": "coord-seed-34-0.txt",
+  "budget": 3,
+  "iterations": 180,
+  "conflicts": 4000,
+  "trials": 1200,
+  "status": {
+    "capacity": 163,
+    "unsat": 186
+  },
+  "total": {
+    "clauses": 14144,
+    "iterations": 42
+  },
+  "best": null,
+  "inflate": true
+}

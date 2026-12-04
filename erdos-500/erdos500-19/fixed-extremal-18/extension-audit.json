@@ -1,0 +1,137 @@
+{
+  "parents": 16,
+  "verified_controls": 16,
+  "quadruples_per_control": 3876,
+  "total_pivot_classes": 290723,
+  "total_nodes": 11895360,
+  "records": [
+    {
+      "parent": 0,
+      "colors": "RRRRRR",
+      "pivot_classes": 114,
+      "nodes": 53348,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 1,
+      "colors": "RRRRBR",
+      "pivot_classes": 5150,
+      "nodes": 299402,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 2,
+      "colors": "RRRBRR",
+      "pivot_classes": 9149,
+      "nodes": 438328,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 3,
+      "colors": "RRRBBR",
+      "pivot_classes": 9149,
+      "nodes": 584361,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 4,
+      "colors": "RRBRRR",
+      "pivot_classes": 9149,
+      "nodes": 460019,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 5,
+      "colors": "RRBRBR",
+      "pivot_classes": 95536,
+      "nodes": 3241077,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 6,
+      "colors": "RRBBRR",
+      "pivot_classes": 13314,
+      "nodes": 645393,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 7,
+      "colors": "RRBBBR",
+      "pivot_classes": 9149,
+      "nodes": 406329,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 8,
+      "colors": "RBRRRR",
+      "pivot_classes": 1786,
+      "nodes": 135378,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 9,
+      "colors": "RBRRBR",
+      "pivot_classes": 36112,
+      "nodes": 1311566,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 10,
+      "colors": "RBRBRR",
+      "pivot_classes": 36112,
+      "nodes": 1447962,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 11,
+      "colors": "RBRBBR",
+      "pivot_classes": 36112,
+      "nodes": 1397125,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 12,
+      "colors": "RBBRRR",
+      "pivot_classes": 2182,
+      "nodes": 252445,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 13,
+      "colors": "RBBRBR",
+      "pivot_classes": 25061,
+      "nodes": 969273,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 14,
+      "colors": "RBBBRR",
+      "pivot_classes": 1786,
+      "nodes": 154896,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    },
+    {
+      "parent": 15,
+      "colors": "RBBBBR",
+      "pivot_classes": 862,
+      "nodes": 98458,
+      "control_edges": 573,
+      "control_tetrahedra": 0
+    }
+  ]
+}

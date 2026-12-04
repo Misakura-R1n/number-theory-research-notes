@@ -1,0 +1,9 @@
+{
+  "id": "L-no-three-in-line-cut-d06196430315b1f77d57ebcf",
+  "statement": "have x1 : ℕ → ℕ × ℕ → ℕ × ℕ := fun (x1 : ℕ) (x2 : ℕ × ℕ) => (x1 - (1 : ℕ) - x2.1, x1 - (1 : ℕ) - x2.2); have x2 : ℕ × ℕ → ℕ × ℕ → ℕ × ℕ → Prop := fun (x2 x3 x4 : ℕ × ℕ) => ((↑x3.1 : ℤ) - (↑x2.1 : ℤ)) * ((↑x4.2 : ℤ) - (↑x2.2 : ℤ)) ≠ ((↑x3.2 : ℤ) - (↑x2.2 : ℤ)) * ((↑x4.1 : ℤ) - (↑x2.1 : ℤ)); have x3 : Finset (ℕ × ℕ) → Prop := fun (x3 : Finset (ℕ × ℕ)) => ∀ x4 ∈ x3, ∀ x6 ∈ x3, ∀ x8 ∈ x3, x4 ≠ x6 → x4 ≠ x8 → x6 ≠ x8 → x2 x4 x6 x8; ∀ (x4 : ℕ),   (4 : ℕ) ≤ x4 →     Even x4 →       have x7 : ℕ := x4 * x4;       ∃ (x8 : Finset (ℕ × ℕ)), (∀ x9 ∈ x8, x9.1 < x7 / (2 : ℕ) ∧ x9.2 < x7) ∧ x3 x8 ∧ (∀ x9 ∈ x8, ∀ x11 ∈ x8, x9 ≠ x11 → ∀ x14 ∈ x8, x2 x9 x11 (x1 x7 x14)) ∧ (24 : ℕ) * x7 + (15 : ℕ) * x4 < (32 : ℕ) * x8.card",
+  "plain_statement": {
+    "en": "For each even k at least four, find a left-half arc in the grid of side k squared with strict size surplus and with every left secant avoiding its reflected image.",
+    "zh": "对每个至少为四的偶数参数，在边长为其平方的网格左半部，构造有严格点数余量且割线不经过反射点的无三点共线集。"
+  },
+  "route_id": "prove-a-uniform-net-gain"
+}

@@ -1,0 +1,16 @@
+{
+  "equations_by_gcd": {
+    "1": 72255,
+    "5": 1440,
+    "7": 699
+  },
+  "matching_pairs_by_gcd": {
+    "1": 13847,
+    "5": 574,
+    "7": 333
+  },
+  "solver_trials": {
+    "direct_trials": 528080,
+    "trace_trials": 133316
+  }
+}

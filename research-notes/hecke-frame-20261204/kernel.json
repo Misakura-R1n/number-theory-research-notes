@@ -1,0 +1,38 @@
+{
+  "task": "L-goldbach-red-team-a-hecke-moment-shadow",
+  "status": "conditional reduction checked locally",
+  "official_submission": false,
+  "decl": "HeckeDelta.frozen_from_twisted_prime_bound",
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "frozen_sha256": "614e7425e21dbfeea0eccc146b19d921bcd8083045209beefedfbcd243de8e4f",
+  "source_sha256": "51bd159ee2c17b54d87d169b01cff929b34aab005ca1fbeef3c73620da4943d5",
+  "source_files": {
+    "MomentRepair": "0cfbbb5eb2676aabce2c26a51dc021ab1a1e1999a8cf59bfed54675dd94e1dd3",
+    "SectorRepair": "5fd6777398a176386345244a27a95210008651bfd1b7699897d5fa61b52aca6a",
+    "GramEntries": "35ff7959af437202ccec4cf3dc85bed00a9b94bd58585ea9ab302abf75b7b1f1",
+    "ChebyshevFeatures": "0db79a994b57e3a1e078ea064b96ee44b0b1e2d0e2ebb1c6964cf983e608f71a",
+    "ProductMoments": "953b3a696625fb8c0f7a121df7375562cfd12695cb84f8c4ead2920ec82a4b06",
+    "FrozenHecke": "851ac5d88c306a6fc01ebe98e1ba8dd8f3164a8dce110ecbfa39d70e98998ecd",
+    "ArithmeticReduction": "9aa94f47699d1e7f141c16deb4825ec95fbdfbe14c6830546dd71f48f4a09495",
+    "DeltaLimits": "5f99288fb9f5f6edb5545b842d92ef1e1322f00ec0dbc8363330cb6e3f863b48",
+    "FiniteDelta": "803f0d0718ce313fb54302ad50319bc9671d18dc324d3ebef06578c2929a7cb5",
+    "APInput": "d7662ca37ffdb971fcfcde9e84d15b8ad0d5ea354a9bb8038fcb7674e70a06db",
+    "SieveInput": "538b46318bdbe6e010a08bd2508c5ada9f12cddf31448ff86a7f7a5957c3ef02",
+    "TwistInput": "51578e4984aaebe1dbc664439ed189b50f7eabd8d3c155a8bf645e7bfa87355f",
+    "FourthMoment": "4e9cb8cefac3543be070b6de550a71115155211f6c2ce9d514308f3aad20a222",
+    "ClipRepair": "00cb0b5966360e2929b9b9e0b81a8ce4a927450b96b19a7cbeced6d7899b4573",
+    "HighMomentReduction": "c79f8d32f6fef4c08ebe00d14fdc68e959e61766508dd4242df9d3bff1f2b0cc",
+    "ThornerRange": "3957a1351fa084cde3e07b1f6e7362e914c470b677036532560873d030a5b9e8",
+    "ThornerBridge": "54f588e0c0a3dd010f2d5cf4808d195ce8ffcb42b2e6ea7a6eb880481362bbd1"
+  },
+  "community_source_sha256": {
+    "CentralSieveUpper": "7487dad329408522551ae4636d32541bd303fd9a9173f28946ac58ffd3c28f06",
+    "CosetLograngeAp": "a0efe8847130293916c2f38669ccb5885421cf8c2aac1a19e52072e369130f2d"
+  },
+  "static_guard_passed": true,
+  "kernel_mode": "Replayed all constants in the combined module against locked imports",
+  "axioms": "'HeckeDelta.frozen_from_twisted_prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "compiler_output": "",
+  "kernel_output": "replaying RedTeamAHeckeMomentShadow",
+  "exit_code": 0
+}

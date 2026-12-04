@@ -1,0 +1,45 @@
+{
+  "N": 15013273154426889617638044900640499966477107500587244707238717500209808349609375,
+  "closed": [
+    {
+      "k": 8,
+      "radical_max": 204609151877,
+      "visited": [
+        1,
+        4,
+        12,
+        38,
+        110,
+        256,
+        635,
+        1364,
+        0
+      ],
+      "integer_last_candidates": 0,
+      "supports": []
+    },
+    {
+      "k": 9,
+      "radical_max": 7889680625,
+      "visited": [
+        1,
+        4,
+        9,
+        8,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "integer_last_candidates": 0,
+      "supports": []
+    }
+  ],
+  "all_higher_ranks_impossible_from": {
+    "k": 10,
+    "least_radical": 100280245065,
+    "greatest_possible_radical": 627171267
+  }
+}

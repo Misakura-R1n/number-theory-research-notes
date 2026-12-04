@@ -1,0 +1,1 @@
+[{"tests": 31, "before": 7, "folds_in_scope": 31, "side": 0}, {"prime": 3, "layer": 3, "target": 0, "source": 1, "deleted": [9, 18, 36, 48, 96, 288], "added": [[3, 0]], "before": 7, "after": [2, 3, 5, 6, 30], "tests": 13, "side": 1}, {"tests": 23, "before": 5, "folds_in_scope": 23, "side": 0}, {"tests": 13, "before": 5, "folds_in_scope": 13, "side": 1}]

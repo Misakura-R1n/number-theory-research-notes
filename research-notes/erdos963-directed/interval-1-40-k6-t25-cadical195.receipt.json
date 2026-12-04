@@ -1,0 +1,19 @@
+{
+  "cnf_sha256": "073e14e0951bb5f8ddb7b3aa449184c9a2ad4b9c9aac18f53a5f002ef2374dc2",
+  "drat_sha256": "7a62f9f1f3c4b0159f4dff0a4f035439883b6b2a12dc51922a575a8617d06ebd",
+  "proof_bytes": 11247681,
+  "solver": "cadical195",
+  "checker": "drat-trim",
+  "result": "VERIFIED",
+  "checker_summary": [
+    "c 9190 of 12309 clauses in core                            ",
+    "",
+    "c 103621 of 139591 lemmas in core using 2496426 resolution steps",
+    "",
+    "c 0 RAT lemmas in core; 21446 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 3.118 seconds"
+  ]
+}

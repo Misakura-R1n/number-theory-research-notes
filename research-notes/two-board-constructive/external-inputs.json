@@ -1,0 +1,14 @@
+{
+  "R071-certificate.json": {
+    "url": "https://raw.githubusercontent.com/Guzhou0806/n17-square-packing/8c11f6962506940c5de67a9fa73b3d1e2e151196/certificates/R071-C029/bounds/c027/certificate.json",
+    "sha256": "15b6bf6a936eba71338c9ea3e3b9966ae21db8116a6f5a92a8b5da5ccabed469"
+  },
+  "R071-frontier_witnesses.json": {
+    "url": "https://raw.githubusercontent.com/Guzhou0806/n17-square-packing/8c11f6962506940c5de67a9fa73b3d1e2e151196/certificates/R071-C029/project/followup_c028/data/frontier_witnesses.json",
+    "sha256": "539cbbc05f2a2b4fc8bafdcac852b0bf268529d3b1a4554805c607e64adb64f2"
+  },
+  "square-17.json": {
+    "url": "https://raw.githubusercontent.com/evand/square-packing/77047ca5522ad8e895b76c508f9f76f5a96949b2/site/www/data/p/square-17.json",
+    "sha256": "1daf12ade7b94a7b7482feab1d4e6bb9a7f76213f87eba87729a116755c02bc7"
+  }
+}

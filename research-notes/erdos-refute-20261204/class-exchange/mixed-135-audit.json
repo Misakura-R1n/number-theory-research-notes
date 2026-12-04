@@ -1,0 +1,14 @@
+{
+  "tag": "mixed-135",
+  "period": 143640,
+  "base": 7560,
+  "base_holes": 1,
+  "positions_checked": 19,
+  "added": 19,
+  "right": 48,
+  "old_collisions": 29,
+  "new_collisions": 28,
+  "dropped": [
+    135
+  ]
+}

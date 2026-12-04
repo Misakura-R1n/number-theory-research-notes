@@ -1,0 +1,67 @@
+{
+  "seeds": 1736,
+  "seed_sha256": "0183a5579ea8195fe5cbd78ce541edaff52ccc41c0bbd2f8f490b6a6da915ba8",
+  "classes": 10156,
+  "output_sha256": "c1f75dadf9fd276b716813421b7399bc0151e9dde1b3733118aeb155aa234bf9",
+  "models": 40167,
+  "sum_parent_child_incidences": 15604,
+  "seeds_with_extension": 1622,
+  "nodes": 1002932899,
+  "unlisted_405_deletions": 470,
+  "unlisted_405_classes": 173,
+  "labelled_sample_comparisons": [
+    3,
+    5,
+    6
+  ],
+  "previous_class_comparisons": [
+    {
+      "seed": 0,
+      "complete": false,
+      "retained": 5,
+      "new": 8
+    },
+    {
+      "seed": 1,
+      "complete": false,
+      "retained": 32,
+      "new": 32
+    },
+    {
+      "seed": 2,
+      "complete": true,
+      "retained": 30,
+      "new": 30
+    },
+    {
+      "seed": 3,
+      "complete": true,
+      "retained": 4,
+      "new": 4
+    },
+    {
+      "seed": 4,
+      "complete": true,
+      "retained": 8,
+      "new": 8
+    },
+    {
+      "seed": 5,
+      "complete": true,
+      "retained": 16,
+      "new": 16
+    },
+    {
+      "seed": 6,
+      "complete": true,
+      "retained": 18,
+      "new": 18
+    },
+    {
+      "seed": 7,
+      "complete": true,
+      "retained": 42,
+      "new": 42
+    }
+  ]
+}

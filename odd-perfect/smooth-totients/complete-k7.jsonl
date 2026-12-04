@@ -1,0 +1,2 @@
+{"primes": [3, 5, 17, 353, 929, 104499937, 418600093], "b": 3, "status": "blocked", "divisor": 3}
+{"counts": {"blocked": 1, "prefixes": 31027}, "first": null, "k": 7, "prefix": []}

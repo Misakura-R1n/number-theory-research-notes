@@ -1,0 +1,10 @@
+BEGIN 10000000000000000000000 9 45408386
+RANK 9 prefixes 42020951 leaf 36604802 p_tests 390585361 product_prefixes 23538885 product_states 107669 D_tests 0 integral 0 supports 0 seconds 16.1997
+RANK 10 prefixes 71100874 leaf 61378830 p_tests 1027961425 product_prefixes 27041656 product_states 1145 D_tests 0 integral 0 supports 0 seconds 25.0449
+RANK 11 prefixes 40546597 leaf 33499327 p_tests 739856392 product_prefixes 3693300 product_states 5 D_tests 0 integral 0 supports 0 seconds 9.26465
+RANK 12 prefixes 6990936 leaf 5482573 p_tests 95642197 product_prefixes 41255 product_states 0 D_tests 0 integral 0 supports 0 seconds 1.23385
+RANK 13 prefixes 304448 leaf 199348 p_tests 1880442 product_prefixes 1 product_states 0 D_tests 0 integral 0 supports 0 seconds 0.0411226
+RANK 14 prefixes 1055 leaf 347 p_tests 2030 product_prefixes 0 product_states 0 D_tests 0 integral 0 supports 0 seconds 0.0001258
+RANK 15 prefixes 19 leaf 0 p_tests 0 product_prefixes 0 product_states 0 D_tests 0 integral 0 supports 0 seconds 2.8e-06
+RANK 16 prefixes 3 leaf 0 p_tests 0 product_prefixes 0 product_states 0 D_tests 0 integral 0 supports 0 seconds 9e-07
+COMPLETE 10000000000000000000000

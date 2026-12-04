@@ -1,0 +1,132 @@
+{
+  "seed": 50017,
+  "parents_per_stratum": 3,
+  "orders": {
+    "13": {},
+    "14": {
+      "jobs": 6,
+      "models": 5,
+      "positive": 2,
+      "row_twin17.dll": 0.0,
+      "row_links17.dll": 0.171875,
+      "links17.dll": 0.75,
+      "row_twin17.dll_wall": 0.003903899807482958,
+      "row_links17.dll_wall": 0.17494339984841645,
+      "links17.dll_wall": 0.7862046000082046
+    }
+  },
+  "cpu_timing": "process_time, native enumeration and identical tuple callback",
+  "parents": [
+    {
+      "order": 14,
+      "parent": "3b0c034881fdc7f377bf387ffbe3b84fffbe3b87847f7381f3c3d1ef377cfc58f8dc64ef",
+      "edges": 174,
+      "targets": [
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0625,
+            "links17.dll": 0.25
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.0017055999487638474,
+            "row_links17.dll": 0.05964190000668168,
+            "links17.dll": 0.2885268998797983
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "target_edges": 221,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 6.949994713068008e-05,
+            "row_links17.dll": 7.919990457594395e-05,
+            "links17.dll": 0.00015119998715817928
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "f801ffb4fffdf3ffffdf1c3ffffdf1c01fffffef8e00f07bfff79e03c3e1f07c",
+      "edges": 174,
+      "targets": [
+        {
+          "target_edges": 220,
+          "models": 4,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0625,
+            "links17.dll": 0.28125
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.001038899878039956,
+            "row_links17.dll": 0.06176329986192286,
+            "links17.dll": 0.276738400105387
+          },
+          "labelled_sha256": "0c3916892752b407923766cb8e823dd4afec751172387544be507c40379106b0"
+        },
+        {
+          "target_edges": 221,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 2.159993164241314e-05,
+            "row_links17.dll": 2.0399922505021095e-05,
+            "links17.dll": 2.7999980375170708e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "c17bdef0c39ef61cf7a15ef31be3c7e3ce47cfb3ff1e723e7d9f341ef09bebd4d197e5f",
+      "edges": 174,
+      "targets": [
+        {
+          "target_edges": 220,
+          "models": 1,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.046875,
+            "links17.dll": 0.21875
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.0010234001092612743,
+            "row_links17.dll": 0.0533869001083076,
+            "links17.dll": 0.22066459991037846
+          },
+          "labelled_sha256": "04bc6867337271c34235e1ca97c3fb5cfce2d10212099ea5da44eec798071ae9"
+        },
+        {
+          "target_edges": 221,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 4.4899992644786835e-05,
+            "row_links17.dll": 5.170004442334175e-05,
+            "links17.dll": 9.55001451075077e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ]
+}

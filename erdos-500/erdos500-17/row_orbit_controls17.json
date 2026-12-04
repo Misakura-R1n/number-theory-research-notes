@@ -1,0 +1,3053 @@
+{
+  "seed": 50017006,
+  "dll_sha256": "7b3903dd1558e5ac4e737f36e7baa70000636856167ee3ee11fb84cdf95d4a19",
+  "cases": 38,
+  "labelled": 40494,
+  "representatives": 20466,
+  "maximum_multiplicity": 8,
+  "records": [
+    {
+      "case": "empty_parent_empty_link",
+      "n": 6,
+      "forbidden": [],
+      "lower": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 0,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 1,
+      "representatives": 1,
+      "max_multiplicity": 1,
+      "labelled_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+      "reconstructed_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "case": "empty_parent_complete_link",
+      "n": 6,
+      "forbidden": [],
+      "lower": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 15,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 1,
+      "representatives": 1,
+      "max_multiplicity": 1,
+      "labelled_sha256": "d62f6e6f4e175a9bbc122e421f2cfeaf0808a20afee57e8d774d7db0cd2f4553",
+      "reconstructed_sha256": "d62f6e6f4e175a9bbc122e421f2cfeaf0808a20afee57e8d774d7db0cd2f4553"
+    },
+    {
+      "case": "six_interchangeable",
+      "n": 6,
+      "forbidden": [],
+      "lower": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 7,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 6435,
+      "representatives": 2063,
+      "max_multiplicity": 4,
+      "labelled_sha256": "09fc59470768dd4d5bb0f30146c5d8c90dfa647f377da64d6ce7dedce5a974f3",
+      "reconstructed_sha256": "09fc59470768dd4d5bb0f30146c5d8c90dfa647f377da64d6ce7dedce5a974f3"
+    },
+    {
+      "case": "six_interchangeable_complete_parent",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target": 8,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 105,
+      "representatives": 44,
+      "max_multiplicity": 4,
+      "labelled_sha256": "8429231c5c3a6ff04ce02bf9544c95c3bda2a3a8f12fae25c970a7dc30435bcb",
+      "reconstructed_sha256": "8429231c5c3a6ff04ce02bf9544c95c3bda2a3a8f12fae25c970a7dc30435bcb"
+    },
+    {
+      "case": "five_twins_and_fixed_point",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": 7,
+      "twin_transpositions": 10,
+      "disjoint_twins": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "labelled": 2750,
+      "representatives": 1140,
+      "max_multiplicity": 4,
+      "labelled_sha256": "95642a615da3c292ee2f461a7c8c6aafecdc54a85d35fdfc112ea985b9d333bd",
+      "reconstructed_sha256": "95642a615da3c292ee2f461a7c8c6aafecdc54a85d35fdfc112ea985b9d333bd"
+    },
+    {
+      "case": "two_and_four_twins",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": 7,
+      "twin_transpositions": 7,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 1273,
+      "representatives": 459,
+      "max_multiplicity": 4,
+      "labelled_sha256": "d152c2495ab33f21cd6d476a26d183b3478d3f031e96637eddbe2241e592b0b8",
+      "reconstructed_sha256": "d152c2495ab33f21cd6d476a26d183b3478d3f031e96637eddbe2241e592b0b8"
+    },
+    {
+      "case": "fixed_by_degree_bounds",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target": 8,
+      "twin_transpositions": 6,
+      "disjoint_twins": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 113,
+      "representatives": 44,
+      "max_multiplicity": 4,
+      "labelled_sha256": "e2b5c79bb0357ad7709e05249d28266338a965731d5960c69d24f1627c408fc3",
+      "reconstructed_sha256": "e2b5c79bb0357ad7709e05249d28266338a965731d5960c69d24f1627c408fc3"
+    },
+    {
+      "case": "seven_vertices_four_twins",
+      "n": 7,
+      "forbidden": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "lower": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "target": 6,
+      "twin_transpositions": 7,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 7222,
+      "representatives": 2696,
+      "max_multiplicity": 4,
+      "labelled_sha256": "6fa399896a7a44bc7e82fd96473f5ab0e032dd317dc52722479ec79b03f8313e",
+      "reconstructed_sha256": "6fa399896a7a44bc7e82fd96473f5ab0e032dd317dc52722479ec79b03f8313e"
+    },
+    {
+      "case": "six_twins_fixed_center_three_splits",
+      "n": 7,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "lower": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 6,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "labelled": 4971,
+      "representatives": 1213,
+      "max_multiplicity": 8,
+      "labelled_sha256": "d0f3b7410dac646e0e28b0486b5fbaefea11b1551b57a5729b05492d939e3132",
+      "reconstructed_sha256": "d0f3b7410dac646e0e28b0486b5fbaefea11b1551b57a5729b05492d939e3132"
+    },
+    {
+      "case": "impossible_minimum",
+      "n": 6,
+      "forbidden": [],
+      "lower": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 7,
+      "twin_transpositions": 10,
+      "disjoint_twins": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "labelled": 0,
+      "representatives": 0,
+      "max_multiplicity": 0,
+      "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reconstructed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "random_0",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        0,
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "target": 4,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 55,
+      "representatives": 55,
+      "max_multiplicity": 1,
+      "labelled_sha256": "88944b382b38a1c26f2de36c4b5e053d94f01ae655c521bbb48818be4c0a49c9",
+      "reconstructed_sha256": "88944b382b38a1c26f2de36c4b5e053d94f01ae655c521bbb48818be4c0a49c9"
+    },
+    {
+      "case": "random_1",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "target": 5,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 436,
+      "representatives": 436,
+      "max_multiplicity": 1,
+      "labelled_sha256": "ad44fa2c8515999447ba42b5cf85d190d2d53c17e2fa9dd01a643886b6f3e1d8",
+      "reconstructed_sha256": "ad44fa2c8515999447ba42b5cf85d190d2d53c17e2fa9dd01a643886b6f3e1d8"
+    },
+    {
+      "case": "random_2",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        -1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "target": 6,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 184,
+      "representatives": 184,
+      "max_multiplicity": 1,
+      "labelled_sha256": "a7d937a4eb658383ad854b80c08120455477fa44ff2c5a052bf90891a2077d4b",
+      "reconstructed_sha256": "a7d937a4eb658383ad854b80c08120455477fa44ff2c5a052bf90891a2077d4b"
+    },
+    {
+      "case": "random_3",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        2,
+        0,
+        1,
+        3,
+        3
+      ],
+      "target": 7,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 123,
+      "representatives": 123,
+      "max_multiplicity": 1,
+      "labelled_sha256": "1701f1c283b26de681f984cd31c68c862730c54d5f552446247b77711012ac56",
+      "reconstructed_sha256": "1701f1c283b26de681f984cd31c68c862730c54d5f552446247b77711012ac56"
+    },
+    {
+      "case": "random_4",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        3,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "target": 8,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 1158,
+      "representatives": 1158,
+      "max_multiplicity": 1,
+      "labelled_sha256": "74bd28cb1ecbe248a738be44016f1a66470b800dc047e21fcf1651a8058446bf",
+      "reconstructed_sha256": "74bd28cb1ecbe248a738be44016f1a66470b800dc047e21fcf1651a8058446bf"
+    },
+    {
+      "case": "random_5",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "target": 9,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 50,
+      "representatives": 50,
+      "max_multiplicity": 1,
+      "labelled_sha256": "5b604ff7bbf89dbb38e3d2150ce80c8b913c72186cf27308f181f945983c38e9",
+      "reconstructed_sha256": "5b604ff7bbf89dbb38e3d2150ce80c8b913c72186cf27308f181f945983c38e9"
+    },
+    {
+      "case": "random_6",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        -1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "target": 10,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 62,
+      "representatives": 62,
+      "max_multiplicity": 1,
+      "labelled_sha256": "72e0527812f164a166001200c7b245093767ec094df4b91bff7bf37298208b12",
+      "reconstructed_sha256": "72e0527812f164a166001200c7b245093767ec094df4b91bff7bf37298208b12"
+    },
+    {
+      "case": "random_7",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "target": 11,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 12,
+      "representatives": 12,
+      "max_multiplicity": 1,
+      "labelled_sha256": "048cebabb540c65f108578ddca17dbe47b4dcca1a7c4d33f36639d3ce148fc41",
+      "reconstructed_sha256": "048cebabb540c65f108578ddca17dbe47b4dcca1a7c4d33f36639d3ce148fc41"
+    },
+    {
+      "case": "random_8",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        3,
+        1,
+        1,
+        1,
+        -1,
+        0
+      ],
+      "target": 4,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 37,
+      "representatives": 37,
+      "max_multiplicity": 1,
+      "labelled_sha256": "8b6359430eb23542309894501fc5203679f4e75290477959ba435d19f06d2086",
+      "reconstructed_sha256": "8b6359430eb23542309894501fc5203679f4e75290477959ba435d19f06d2086"
+    },
+    {
+      "case": "random_9",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        1,
+        3,
+        0,
+        1,
+        0
+      ],
+      "target": 5,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 253,
+      "representatives": 253,
+      "max_multiplicity": 1,
+      "labelled_sha256": "f2f3a7007506965ebe94878b14e655ee47034acc23010587413976ed438d2f26",
+      "reconstructed_sha256": "f2f3a7007506965ebe94878b14e655ee47034acc23010587413976ed438d2f26"
+    },
+    {
+      "case": "random_10",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        0,
+        -1,
+        1,
+        2,
+        0
+      ],
+      "target": 6,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 1621,
+      "representatives": 1621,
+      "max_multiplicity": 1,
+      "labelled_sha256": "c0e98766dd2fd5abe74642877d7107745675869e08e42ff3453eda489ae8c8bf",
+      "reconstructed_sha256": "c0e98766dd2fd5abe74642877d7107745675869e08e42ff3453eda489ae8c8bf"
+    },
+    {
+      "case": "random_11",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        3,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "target": 7,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 1179,
+      "representatives": 1179,
+      "max_multiplicity": 1,
+      "labelled_sha256": "ef909306f0a6202927f8871a23c21e44f4352b31de8ef847b5e6359df2d4fad7",
+      "reconstructed_sha256": "ef909306f0a6202927f8871a23c21e44f4352b31de8ef847b5e6359df2d4fad7"
+    },
+    {
+      "case": "random_12",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        -1,
+        0,
+        1,
+        -1,
+        2,
+        2
+      ],
+      "target": 8,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 651,
+      "representatives": 651,
+      "max_multiplicity": 1,
+      "labelled_sha256": "50f93f7687e34174a2a65e7247c113c3fd6b7b6277f467e05bd6af7e37472926",
+      "reconstructed_sha256": "50f93f7687e34174a2a65e7247c113c3fd6b7b6277f467e05bd6af7e37472926"
+    },
+    {
+      "case": "random_13",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        -1
+      ],
+      "target": 9,
+      "twin_transpositions": 0,
+      "disjoint_twins": [],
+      "labelled": 746,
+      "representatives": 746,
+      "max_multiplicity": 1,
+      "labelled_sha256": "85520eb953760ed4344bf6b9bc5b6b85b8454600787bba809db8779c7a3fc2cb",
+      "reconstructed_sha256": "85520eb953760ed4344bf6b9bc5b6b85b8454600787bba809db8779c7a3fc2cb"
+    },
+    {
+      "case": "planted_0",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "lower": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "target": 5,
+      "twin_transpositions": 4,
+      "disjoint_twins": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "labelled": 344,
+      "representatives": 238,
+      "max_multiplicity": 2,
+      "labelled_sha256": "6caa58a85047496ddbd37aab34a3c77e8c4d5c544c149f5161459e712bbfc45e",
+      "reconstructed_sha256": "6caa58a85047496ddbd37aab34a3c77e8c4d5c544c149f5161459e712bbfc45e"
+    },
+    {
+      "case": "planted_1",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "target": 6,
+      "twin_transpositions": 7,
+      "disjoint_twins": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 426,
+      "representatives": 160,
+      "max_multiplicity": 4,
+      "labelled_sha256": "51b5eedd154933cdb030e7b562e74db599933655bf3731a3a8495ab75fee25de",
+      "reconstructed_sha256": "51b5eedd154933cdb030e7b562e74db599933655bf3731a3a8495ab75fee25de"
+    },
+    {
+      "case": "planted_2",
+      "n": 6,
+      "forbidden": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "lower": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "target": 7,
+      "twin_transpositions": 6,
+      "disjoint_twins": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "labelled": 2880,
+      "representatives": 2033,
+      "max_multiplicity": 2,
+      "labelled_sha256": "02fdcad38102fafd5d0781e65b014114ce139655e1935517d343425470d66431",
+      "reconstructed_sha256": "02fdcad38102fafd5d0781e65b014114ce139655e1935517d343425470d66431"
+    },
+    {
+      "case": "planted_3",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target": 8,
+      "twin_transpositions": 3,
+      "disjoint_twins": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "labelled": 913,
+      "representatives": 352,
+      "max_multiplicity": 4,
+      "labelled_sha256": "6f14efd4f55fb1f57ab977be3da808e11bdceecc19df8b6f481f608982be8f85",
+      "reconstructed_sha256": "6f14efd4f55fb1f57ab977be3da808e11bdceecc19df8b6f481f608982be8f85"
+    },
+    {
+      "case": "planted_4",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target": 9,
+      "twin_transpositions": 10,
+      "disjoint_twins": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "labelled": 10,
+      "representatives": 5,
+      "max_multiplicity": 4,
+      "labelled_sha256": "edda860214bd561b2b68d5b0212302147e0557e9ab7cb542984b6565fa8eaaf7",
+      "reconstructed_sha256": "edda860214bd561b2b68d5b0212302147e0557e9ab7cb542984b6565fa8eaaf7"
+    },
+    {
+      "case": "planted_5",
+      "n": 6,
+      "forbidden": [],
+      "lower": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "target": 5,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 0,
+      "representatives": 0,
+      "max_multiplicity": 0,
+      "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reconstructed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "planted_6",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      "target": 6,
+      "twin_transpositions": 2,
+      "disjoint_twins": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "labelled": 465,
+      "representatives": 248,
+      "max_multiplicity": 2,
+      "labelled_sha256": "8b733aa9a4eb70d038c637247027980ed430b92e8df6b154be44c78108b7bad6",
+      "reconstructed_sha256": "8b733aa9a4eb70d038c637247027980ed430b92e8df6b154be44c78108b7bad6"
+    },
+    {
+      "case": "planted_7",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "target": 7,
+      "twin_transpositions": 4,
+      "disjoint_twins": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "labelled": 1067,
+      "representatives": 705,
+      "max_multiplicity": 2,
+      "labelled_sha256": "6d5a0aa07297154019d2c10c3dd17edc0aaf3f66b650b4c657357b8b508fa242",
+      "reconstructed_sha256": "6d5a0aa07297154019d2c10c3dd17edc0aaf3f66b650b4c657357b8b508fa242"
+    },
+    {
+      "case": "planted_8",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "target": 8,
+      "twin_transpositions": 6,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "labelled": 677,
+      "representatives": 423,
+      "max_multiplicity": 2,
+      "labelled_sha256": "dd3efdcd8e81af7f5c6cb2a7f08c2dfa9ee1ab8c63b38a5d09690796b317711f",
+      "reconstructed_sha256": "dd3efdcd8e81af7f5c6cb2a7f08c2dfa9ee1ab8c63b38a5d09690796b317711f"
+    },
+    {
+      "case": "planted_9",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "target": 9,
+      "twin_transpositions": 6,
+      "disjoint_twins": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "labelled": 10,
+      "representatives": 7,
+      "max_multiplicity": 2,
+      "labelled_sha256": "edda860214bd561b2b68d5b0212302147e0557e9ab7cb542984b6565fa8eaaf7",
+      "reconstructed_sha256": "edda860214bd561b2b68d5b0212302147e0557e9ab7cb542984b6565fa8eaaf7"
+    },
+    {
+      "case": "planted_10",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "target": 5,
+      "twin_transpositions": 3,
+      "disjoint_twins": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 2235,
+      "representatives": 932,
+      "max_multiplicity": 4,
+      "labelled_sha256": "866fbe6dfa842adca5a065c0f963c574bed21884c796ad9b040f1d10504622df",
+      "reconstructed_sha256": "866fbe6dfa842adca5a065c0f963c574bed21884c796ad9b040f1d10504622df"
+    },
+    {
+      "case": "planted_11",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        2,
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "target": 6,
+      "twin_transpositions": 10,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "labelled": 325,
+      "representatives": 183,
+      "max_multiplicity": 2,
+      "labelled_sha256": "67dc0b10da400506190d7b25ca21e8cd2dc4d0855d967e4316886b267cb9c676",
+      "reconstructed_sha256": "67dc0b10da400506190d7b25ca21e8cd2dc4d0855d967e4316886b267cb9c676"
+    },
+    {
+      "case": "planted_12",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target": 7,
+      "twin_transpositions": 15,
+      "disjoint_twins": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "labelled": 660,
+      "representatives": 257,
+      "max_multiplicity": 4,
+      "labelled_sha256": "542f2312a9727af621f4b2a6d3d97f6020e121ddb4708f605d28a17977425577",
+      "reconstructed_sha256": "542f2312a9727af621f4b2a6d3d97f6020e121ddb4708f605d28a17977425577"
+    },
+    {
+      "case": "planted_13",
+      "n": 6,
+      "forbidden": [
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "lower": [
+        1,
+        2,
+        1,
+        2,
+        2,
+        2
+      ],
+      "target": 8,
+      "twin_transpositions": 1,
+      "disjoint_twins": [
+        [
+          1,
+          5
+        ]
+      ],
+      "labelled": 1044,
+      "representatives": 695,
+      "max_multiplicity": 2,
+      "labelled_sha256": "b0cb4466d14624ba0ab546668406e8b5cd15206086daaf416bd23239466affcd",
+      "reconstructed_sha256": "b0cb4466d14624ba0ab546668406e8b5cd15206086daaf416bd23239466affcd"
+    }
+  ]
+}

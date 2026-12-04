@@ -1,0 +1,9 @@
+{
+  "nodes": 46506,
+  "leaves": 45798,
+  "factorizations": 37123,
+  "candidate_supports": 9,
+  "integer_candidates": 225,
+  "composite_candidates": 216,
+  "distinct_primes": 54470
+}

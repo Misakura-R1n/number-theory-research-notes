@@ -1,0 +1,12 @@
+{
+  "D": 5,
+  "first": 5,
+  "counts": {
+    "prefix": 26,
+    "two": 5
+  },
+  "capped": 0,
+  "support": [],
+  "large": [],
+  "maxF": 3649536
+}

@@ -1,0 +1,1 @@
+reps 1037 expanded 33320 UNSAT 1037 relaxed feasible 0 unknown 0 nodes 5937680 TT patterns 343888

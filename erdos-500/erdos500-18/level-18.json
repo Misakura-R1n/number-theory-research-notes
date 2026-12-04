@@ -1,0 +1,13 @@
+{
+  "n": 18,
+  "threshold": 486,
+  "parents": 2028,
+  "models": 48,
+  "classes": 16,
+  "counts": {
+    "486": 16
+  },
+  "input": "8610e45ccf5d68f226f7ca036d168fb2194938696c964ffb5dc49e455fa79c1b",
+  "sha256": "6c37e4f97df433bb0fc668083542250ba6ae74ba769a4eeb2037ea82876c6318",
+  "seconds": 0.74
+}

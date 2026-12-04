@@ -1,0 +1,16 @@
+{
+  "tag": "alt-triple",
+  "period": 29733480,
+  "base": 7560,
+  "base_holes": 3,
+  "positions_checked": 11799,
+  "added": 100,
+  "right": 127,
+  "old_collisions": 29,
+  "new_collisions": 26,
+  "dropped": [
+    135,
+    1260,
+    3780
+  ]
+}

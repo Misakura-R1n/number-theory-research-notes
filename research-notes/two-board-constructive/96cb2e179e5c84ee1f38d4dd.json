@@ -1,0 +1,9 @@
+{
+  "id": "L-no-three-in-line-cut-96cb2e179e5c84ee1f38d4dd",
+  "statement": "∃ (x1 : ℝ),   (0 : ℝ) < x1 ∧     ∃ (x2 : ℕ),       (1 : ℕ) ≤ x2 ∧         ∀ (x3 : ℕ),           ∃ (x4 : ℕ),             x3 < x4 ∧               Nat.Prime x4 ∧                 (3 : ℕ) < x4 ∧                   (∀ (x5 : ℤ), x5 ≠ (0 : ℤ) → |x5| ≤ (6 : ℤ) * ↑x2 → ∃ (x8 : ZMod x4), ↑x5 = x8 ^ (2 : ℕ)) ∧                     ∃ (x5 : ZMod x4),                       (¬∃ (x6 : ZMod x4), x5 = x6 ^ (2 : ℕ)) ∧                         have x6 : Fin x4 × Fin (4 : ℕ) → ℤ := fun (x6 : Fin x4 × Fin (4 : ℕ)) => ↑↑x6.1;                         have x7 : Fin x4 × Fin (4 : ℕ) → ℤ := fun (x7 : Fin x4 × Fin (4 : ℕ)) => ↑(↑↑x7.1 ^ (2 : ℕ) + ↑↑x7.2 * x5).val;                         ∃ (x8 : Finset (Fin x4 × Fin (4 : ℕ))) (x9 : Finset (Fin x4 × Fin (4 : ℕ))) (x10 : Fin x4 × Fin (4 : ℕ) → ℕ), Function.Injective x10 ∧ x8.card = (2 : ℕ) * x4 ∧ (∀ (x11 : Fin x4), {x12 ∈ x8 | x12.1 = x11}.card ≤ (2 : ℕ)) ∧ ↑x9.card ≤ ((1 / 2 : ℝ) - x1) * ↑x4 ∧ ∀ x11 ∈ x8 \\ x9, ∀ (x13 : ℕ) (x14 : ℤ), (1 : ℕ) ≤ x13 → x13 < x4 → |x14| < ↑x4 → x13.Coprime x14.natAbs → (x2 + (2 : ℕ)) * x13 < x4 → {x20 ∈ x8 | x10 x11 < x10 x20 ∧ ↑x13 * (x7 x20 - x7 x11) = x14 * (x6 x20 - x6 x11)}.card ≤ (1 : ℕ)",
+  "plain_statement": {
+    "en": "On unbounded primes with the small-square condition, rank two selected points per column on four arithmetic parabola shifts, controlling the exception budget for slopes with (K+2)a<p.",
+    "zh": "在满足小整数二次剩余条件的无界素数上，为四条等差平移抛物线选点排序，只对横向步长满足 (K+2)a<p 的斜率控制例外点数。"
+  },
+  "route_id": "prove-a-uniform-net-gain"
+}

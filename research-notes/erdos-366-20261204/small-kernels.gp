@@ -1,0 +1,23 @@
+print(version());
+default(parisizemax,256000000);
+print("ROW 0 ",thue(thueinit(7*x^3-72*x^2-21*x+24,1),1));
+print("ROW 4 ",thue(thueinit(161*x^3-720*x^2-483*x+240,1),1));
+print("ROW 5 ",thue(thueinit(1121*x^3-1212*x^2-3363*x+404,1),1));
+print("ROW 7 ",thue(thueinit(4282*x^3-4425*x^2-12846*x+1475,1),1));
+print("ROW 8 ",thue(thueinit(1081*x^3-2520*x^2-3243*x+840,1),1));
+print("ROW 11 ",thue(thueinit(2476*x^3-31425*x^2-7428*x+10475,1),1));
+print("ROW 12 ",thue(thueinit(1241*x^3-7560*x^2-3723*x+2520,1),1));
+print("ROW 13 ",thue(thueinit(20122*x^3-10941*x^2-60366*x+3647,1),1));
+print("ROW 15 ",thue(thueinit(9475*x^3-82422*x^2-28425*x+27474,1),1));
+print("ROW 16 ",thue(thueinit(3713*x^3-6048*x^2-11139*x+2016,1),1));
+print("ROW 21 ",thue(thueinit(9439*x^3-1194*x^2-28317*x+398,1),1));
+print("ROW 24 ",thue(thueinit(721*x^3-15840*x^2-2163*x+5280,1),1));
+print("ROW 25 ",thue(thueinit(44403*x^3-30216*x^2-133209*x+10072,1),1));
+print("ROW 27 ",thue(thueinit(6887*x^3-6552*x^2-20661*x+2184,1),1));
+print("ROW 28 ",thue(thueinit(17543*x^3-72228*x^2-52629*x+24076,1),1));
+print("ROW 31 ",thue(thueinit(2519*x^3-47874*x^2-7557*x+15958,1),1));
+print("ROW 32 ",thue(thueinit(30609*x^3-177486*x^2-91827*x+59162,1),1));
+print("ROW 34 ",thue(thueinit(4879*x^3-18720*x^2-14637*x+6240,1),1));
+print("ROW 35 ",thue(thueinit(25525*x^3-210696*x^2-76575*x+70232,1),1));
+print("ROW 36 ",thue(thueinit(959*x^3-28080*x^2-2877*x+9360,1),1));
+quit()

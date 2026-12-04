@@ -1,0 +1,11 @@
+{
+  "L": 393120,
+  "divisors": 192,
+  "allowed": 72,
+  "mass": 1.0473799348799357,
+  "root_templates": 33,
+  "reachable": 92,
+  "variables": 189,
+  "status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "seconds": 0.001
+}

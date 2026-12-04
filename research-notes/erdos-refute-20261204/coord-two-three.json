@@ -1,0 +1,23 @@
+{
+  "inputs": [
+    "private-no2-nine.txt",
+    "private-swaps-reroute.txt",
+    "contracted-all.txt",
+    "checked-half-no3-10080.txt"
+  ],
+  "ban": [
+    2,
+    3
+  ],
+  "other": "None",
+  "budget": 0,
+  "trials": 40000,
+  "seed": 273462,
+  "counters": {
+    "maps": 38626,
+    "nonconstant": 31501,
+    "rowwise": 3,
+    "submitted": 3
+  },
+  "best": null
+}

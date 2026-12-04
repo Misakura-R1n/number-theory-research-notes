@@ -1,0 +1,1 @@
+{"base_size": 13, "base_edges": 174, "target": 221, "free": 78, "answer": false, "stats": {"restarts": 1, "conflicts": 69, "decisions": 268, "propagations": 18413}, "wall": 0.015, "sha": "498376e6eb57f0f28e2b49a15eafdffab49ace2d4af9b64379f0eeb2452fb524", "witness": null}

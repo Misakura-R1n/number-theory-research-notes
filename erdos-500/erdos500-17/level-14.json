@@ -1,0 +1,14 @@
+{
+  "n": 14,
+  "threshold": 219,
+  "parents": 13715,
+  "input_sha256": "835868781cad854e90d66b5fabf8f40cf3877192f072a1905efc9a48f766eafc",
+  "classes": 34744,
+  "counts": {
+    "219": 34458,
+    "220": 286
+  },
+  "models": 220841,
+  "sha256": "488860d4af27c3249dc250fcd761dfc81d8637dc2ec1deee9a845cbeb3007956",
+  "seconds": 25.39
+}

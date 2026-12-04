@@ -1,0 +1,100 @@
+{
+  "cutoff": 1000000,
+  "small_primes": 73,
+  "unit": 1000000000000000,
+  "source": "private-no2-nine.txt",
+  "results": [
+    {
+      "k": 0,
+      "numerator": 170588534501563,
+      "denominator": 1000000000000000,
+      "maximizing_small": []
+    },
+    {
+      "k": 1,
+      "numerator": 156505744923683,
+      "denominator": 500000000000000,
+      "maximizing_small": [
+        23
+      ]
+    },
+    {
+      "k": 2,
+      "numerator": 425913519332499,
+      "denominator": 1000000000000000,
+      "maximizing_small": [
+        23,
+        29
+      ]
+    },
+    {
+      "k": 3,
+      "numerator": 202972422044609,
+      "denominator": 375000000000000,
+      "maximizing_small": [
+        23,
+        29
+      ]
+    },
+    {
+      "k": 4,
+      "numerator": 7117459682274671,
+      "denominator": 10800000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    },
+    {
+      "k": 5,
+      "numerator": 687512547218007397,
+      "denominator": 885600000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    },
+    {
+      "k": 6,
+      "numerator": 69123214976717854061,
+      "denominator": 77932800000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    },
+    {
+      "k": 7,
+      "numerator": 7403196500881369067981,
+      "denominator": 7481548800000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    },
+    {
+      "k": 8,
+      "numerator": 32590173312417321975049,
+      "denominator": 29926195200000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    },
+    {
+      "k": 9,
+      "numerator": 213230223297920191615919,
+      "denominator": 179557171200000000000000,
+      "maximizing_small": [
+        19,
+        23,
+        29
+      ]
+    }
+  ]
+}

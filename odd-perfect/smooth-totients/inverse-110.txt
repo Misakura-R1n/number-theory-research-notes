@@ -1,0 +1,53 @@
+u=3 prime-candidates=885 {'surplus candidates': 171476, 'survive abundancy': 9307}
+u=5 prime-candidates=326 {'surplus candidates': 106777, 'survive abundancy': 2381}
+u=7 prime-candidates=300 {'surplus candidates': 88180, 'survive abundancy': 13}
+u=11 prime-candidates=243 {'surplus candidates': 71466}
+u=13 prime-candidates=157 {'surplus candidates': 66746, 'survive abundancy': 33}
+u=17 prime-candidates=138 {'surplus candidates': 60389}
+u=19 prime-candidates=115 {'surplus candidates': 58064}
+u=23 prime-candidates=130 {'surplus candidates': 54500, 'survive abundancy': 17}
+u=29 prime-candidates=197 {'surplus candidates': 50702, 'survive abundancy': 6}
+u=31 prime-candidates=102 {'surplus candidates': 49705}
+u=37 prime-candidates=188 {'surplus candidates': 47230, 'survive abundancy': 5}
+u=41 prime-candidates=133 {'surplus candidates': 45920, 'survive abundancy': 3}
+u=43 prime-candidates=115 {'surplus candidates': 45322}
+u=47 prime-candidates=79 {'surplus candidates': 44269}
+u=53 prime-candidates=78 {'surplus candidates': 42917}
+u=59 prime-candidates=106 {'surplus candidates': 41764}
+u=61 prime-candidates=79 {'surplus candidates': 41420}
+u=67 prime-candidates=116 {'surplus candidates': 40475, 'survive abundancy': 2}
+u=71 prime-candidates=146 {'surplus candidates': 39926}
+u=73 prime-candidates=131 {'surplus candidates': 39652}
+u=79 prime-candidates=83 {'surplus candidates': 38920}
+u=83 prime-candidates=59 {'surplus candidates': 38503}
+u=89 prime-candidates=74 {'surplus candidates': 37887}
+u=97 prime-candidates=129 {'surplus candidates': 37171}
+u=101 prime-candidates=103 {'surplus candidates': 36827}
+u=103 prime-candidates=82 {'surplus candidates': 36664, 'survive abundancy': 5}
+u=107 prime-candidates=98 {'surplus candidates': 36366}
+u=109 prime-candidates=79 {'surplus candidates': 36211, 'survive abundancy': 9}
+u=113 prime-candidates=78 {'surplus candidates': 35941}
+u=127 prime-candidates=110 {'surplus candidates': 35006}
+u=131 prime-candidates=135 {'surplus candidates': 34828}
+u=137 prime-candidates=84 {'surplus candidates': 34513}
+u=139 prime-candidates=72 {'surplus candidates': 34392}
+u=149 prime-candidates=126 {'surplus candidates': 33919}
+u=151 prime-candidates=76 {'surplus candidates': 33818}
+u=157 prime-candidates=78 {'surplus candidates': 33549}
+u=163 prime-candidates=151 {'surplus candidates': 33301}
+u=167 prime-candidates=68 {'surplus candidates': 33150, 'survive abundancy': 17}
+u=173 prime-candidates=69 {'surplus candidates': 32916}
+u=179 prime-candidates=105 {'surplus candidates': 32702}
+u=181 prime-candidates=76 {'surplus candidates': 32587, 'survive abundancy': 17}
+u=191 prime-candidates=99 {'surplus candidates': 32285}
+u=193 prime-candidates=126 {'surplus candidates': 32211}
+u=197 prime-candidates=94 {'surplus candidates': 32089}
+u=199 prime-candidates=74 {'surplus candidates': 32021}
+u=211 prime-candidates=68 {'surplus candidates': 31664}
+u=223 prime-candidates=83 {'surplus candidates': 31331}
+u=227 prime-candidates=74 {'surplus candidates': 31239}
+u=229 prime-candidates=66 {'surplus candidates': 31178}
+u=233 prime-candidates=75 {'surplus candidates': 31082}
+u=239 prime-candidates=96 {'surplus candidates': 30935}
+u=241 prime-candidates=52 {'surplus candidates': 30881}
+u=251 prime-candidates=75 {'surplus candidates': 30657}

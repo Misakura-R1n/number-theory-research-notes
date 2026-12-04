@@ -1,0 +1,11 @@
+{
+  "n": 17,
+  "threshold": 406,
+  "parents": 958,
+  "input_sha256": "2091415867201b218dedf0c5ec41a9b062a29cc2506811bd98a1e915f4c5c787",
+  "classes": 0,
+  "counts": {},
+  "models": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seconds": 0.48
+}

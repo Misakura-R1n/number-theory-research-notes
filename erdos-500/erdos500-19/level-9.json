@@ -1,0 +1,16 @@
+{
+  "n": 9,
+  "threshold": 51,
+  "parents": 14650,
+  "models": 362058,
+  "counts": {
+    "51": 93681,
+    "52": 1337,
+    "53": 26,
+    "54": 2
+  },
+  "classes": 95046,
+  "input": "ded0bb788c1031d310575119f8abd9524c4db4840266ebb56be98805f077c5eb",
+  "sha256": "f84b63ee339fc66e1a18db5a7a871bea5580f720a8e6bc1f7e902d0ededf7bf8",
+  "seconds": 5.85
+}

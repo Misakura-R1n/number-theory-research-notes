@@ -1,0 +1,10 @@
+n=11 r=3 ex_lower=102 patterns=3792 dense=749 after_fractional=0 after_greedy_pack=0 survivors=0
+n=12 r=3 ex_lower=136 patterns=5328 dense=1113 after_fractional=0 after_greedy_pack=0 survivors=0
+n=13 r=3 ex_lower=174 patterns=6480 dense=1627 after_fractional=0 after_greedy_pack=0 survivors=0
+n=14 r=3 ex_lower=220 patterns=8016 dense=2182 after_fractional=0 after_greedy_pack=0 survivors=0
+n=15 r=3 ex_lower=275 patterns=10192 dense=2855 after_fractional=0 after_greedy_pack=0 survivors=0
+n=16 r=3 ex_lower=335 patterns=11728 dense=3550 after_fractional=0 after_greedy_pack=0 survivors=0
+n=17 r=3 ex_lower=405 patterns=13904 dense=4305 after_fractional=0 after_greedy_pack=0 survivors=0
+n=12 r=4 ex_lower=369 patterns=69456 dense=5161 after_fractional=0 after_greedy_pack=0 survivors=0
+n=13 r=4 ex_lower=494 patterns=86352 dense=11798 after_fractional=0 after_greedy_pack=0 survivors=0
+n=14 r=4 ex_lower=728 patterns=123216 dense=12501 after_fractional=0 after_greedy_pack=0 survivors=0

@@ -1,0 +1,25 @@
+{
+  "base_limit": 30,
+  "denominator_limit": 10000000000000000000000000000000000000000,
+  "forms": 728,
+  "local_obstructions": {
+    "9": 269,
+    "13": 43,
+    "19": 30,
+    "7": 143
+  },
+  "analyzed_forms": 243,
+  "rational_roots": 0,
+  "exact_cubic_values": 116552,
+  "positive_hits": [],
+  "least_absolute_real_part_among_tested_n_above_cut": [
+    91986,
+    1,
+    7,
+    24,
+    5193,
+    11353,
+    2366279968516908926084020804
+  ],
+  "seconds": 0.306
+}

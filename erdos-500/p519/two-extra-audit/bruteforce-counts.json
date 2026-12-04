@@ -1,0 +1,15 @@
+{
+  "tested_pairs": 4980,
+  "pairs_admitting_parent": 633,
+  "legal": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 150,
+    "4": 85416
+  },
+  "inclusion_minimal": {
+    "4": 12999,
+    "3": 150
+  }
+}

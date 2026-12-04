@@ -1,0 +1,763 @@
+[
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 700,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 18,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 1575,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 18,
+    "constant": "capacity",
+    "results": [
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 1400,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "coord-seed-34-1.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 4725,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 140,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 12,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 315,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 12,
+    "constant": "capacity",
+    "results": [
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 1120,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "checked-half-no3-10080.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 8505,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 24,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 2,
+    "small": 3,
+    "r": 2,
+    "tail": 47647600,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 360,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ],
+      [
+        13,
+        "capacity",
+        {}
+      ],
+      [
+        17,
+        "capacity",
+        {}
+      ],
+      [
+        19,
+        "capacity",
+        {}
+      ],
+      [
+        23,
+        "capacity",
+        {}
+      ],
+      [
+        29,
+        "capacity",
+        {}
+      ],
+      [
+        31,
+        "capacity",
+        {}
+      ],
+      [
+        37,
+        "capacity",
+        {}
+      ],
+      [
+        41,
+        "capacity",
+        {}
+      ],
+      [
+        43,
+        "capacity",
+        {}
+      ],
+      [
+        47,
+        "capacity",
+        {}
+      ],
+      [
+        53,
+        "capacity",
+        {}
+      ],
+      [
+        59,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 2,
+    "small": 3,
+    "r": 3,
+    "tail": 241215975,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 360,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ],
+      [
+        13,
+        "capacity",
+        {}
+      ],
+      [
+        17,
+        "capacity",
+        {}
+      ],
+      [
+        19,
+        "capacity",
+        {}
+      ],
+      [
+        23,
+        "capacity",
+        {}
+      ],
+      [
+        29,
+        "capacity",
+        {}
+      ],
+      [
+        31,
+        "capacity",
+        {}
+      ],
+      [
+        37,
+        "capacity",
+        {}
+      ],
+      [
+        41,
+        "capacity",
+        {}
+      ],
+      [
+        43,
+        "capacity",
+        {}
+      ],
+      [
+        47,
+        "capacity",
+        {}
+      ],
+      [
+        53,
+        "capacity",
+        {}
+      ],
+      [
+        59,
+        "capacity",
+        {}
+      ],
+      [
+        61,
+        "capacity",
+        {}
+      ],
+      [
+        67,
+        "capacity",
+        {}
+      ],
+      [
+        71,
+        "capacity",
+        {}
+      ],
+      [
+        73,
+        "capacity",
+        {}
+      ],
+      [
+        79,
+        "capacity",
+        {}
+      ],
+      [
+        83,
+        "capacity",
+        {}
+      ],
+      [
+        89,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 3,
+    "small": 2,
+    "r": 2,
+    "tail": 381180800,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 576,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ],
+      [
+        13,
+        "capacity",
+        {}
+      ],
+      [
+        17,
+        "capacity",
+        {}
+      ],
+      [
+        19,
+        "capacity",
+        {}
+      ],
+      [
+        23,
+        "capacity",
+        {}
+      ],
+      [
+        29,
+        "capacity",
+        {}
+      ],
+      [
+        31,
+        "capacity",
+        {}
+      ],
+      [
+        37,
+        "capacity",
+        {}
+      ],
+      [
+        41,
+        "capacity",
+        {}
+      ],
+      [
+        43,
+        "capacity",
+        {}
+      ],
+      [
+        47,
+        "capacity",
+        {}
+      ],
+      [
+        53,
+        "capacity",
+        {}
+      ],
+      [
+        59,
+        "capacity",
+        {}
+      ],
+      [
+        61,
+        "capacity",
+        {}
+      ],
+      [
+        67,
+        "capacity",
+        {}
+      ],
+      [
+        71,
+        "capacity",
+        {}
+      ],
+      [
+        73,
+        "capacity",
+        {}
+      ],
+      [
+        79,
+        "capacity",
+        {}
+      ]
+    ]
+  },
+  {
+    "source": "private-no2-nine.txt",
+    "large": 3,
+    "small": 2,
+    "r": 3,
+    "tail": 6512831325,
+    "fixed": "private-no2-nine.txt",
+    "budget": 0,
+    "divisors": 576,
+    "constant": "capacity",
+    "results": [
+      [
+        2,
+        "capacity",
+        {}
+      ],
+      [
+        3,
+        "capacity",
+        {}
+      ],
+      [
+        5,
+        "capacity",
+        {}
+      ],
+      [
+        7,
+        "capacity",
+        {}
+      ],
+      [
+        11,
+        "capacity",
+        {}
+      ],
+      [
+        13,
+        "capacity",
+        {}
+      ],
+      [
+        17,
+        "capacity",
+        {}
+      ],
+      [
+        19,
+        "capacity",
+        {}
+      ],
+      [
+        23,
+        "capacity",
+        {}
+      ],
+      [
+        29,
+        "capacity",
+        {}
+      ],
+      [
+        31,
+        "capacity",
+        {}
+      ],
+      [
+        37,
+        "capacity",
+        {}
+      ],
+      [
+        41,
+        "capacity",
+        {}
+      ],
+      [
+        43,
+        "capacity",
+        {}
+      ],
+      [
+        47,
+        "capacity",
+        {}
+      ],
+      [
+        53,
+        "capacity",
+        {}
+      ],
+      [
+        59,
+        "capacity",
+        {}
+      ],
+      [
+        61,
+        "capacity",
+        {}
+      ],
+      [
+        67,
+        "capacity",
+        {}
+      ],
+      [
+        71,
+        "capacity",
+        {}
+      ],
+      [
+        73,
+        "capacity",
+        {}
+      ],
+      [
+        79,
+        "capacity",
+        {}
+      ],
+      [
+        83,
+        "capacity",
+        {}
+      ],
+      [
+        89,
+        "capacity",
+        {}
+      ],
+      [
+        97,
+        "capacity",
+        {}
+      ],
+      [
+        101,
+        "capacity",
+        {}
+      ],
+      [
+        103,
+        "capacity",
+        {}
+      ],
+      [
+        107,
+        "capacity",
+        {}
+      ],
+      [
+        109,
+        "capacity",
+        {}
+      ],
+      [
+        113,
+        "capacity",
+        {}
+      ],
+      [
+        127,
+        "capacity",
+        {}
+      ],
+      [
+        131,
+        "capacity",
+        {}
+      ],
+      [
+        149,
+        "capacity",
+        {}
+      ]
+    ]
+  }
+]

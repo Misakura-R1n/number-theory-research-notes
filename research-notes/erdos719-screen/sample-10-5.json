@@ -1,0 +1,15 @@
+{
+  "n": 10,
+  "t": 5,
+  "sampled": 150000,
+  "source_classes": 1174,
+  "seed": 71905,
+  "ex": 75,
+  "known_packing": 30,
+  "min_observed_cliques": null,
+  "stats": {
+    "cores": 150000,
+    "eligible_cores": 719
+  },
+  "seconds": 9.377
+}

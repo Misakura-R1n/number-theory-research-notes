@@ -1,0 +1,3 @@
+BEGIN 100000000000000000000000000 12 31578558
+RANK 12 prefixes 11992730 leaf 15989 p_tests 171700 product_prefixes 9711 suffix_calls 10523726 suffix_residues 11286043 suffix_factortests 607237683 suffix_completed 36 product_states 15 lattice_excluded 9090980 D_tests 0 integral 0 supports 0 seconds 3.20534
+COMPLETE 100000000000000000000000000

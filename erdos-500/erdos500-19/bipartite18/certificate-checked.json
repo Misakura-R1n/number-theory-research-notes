@@ -1,0 +1,15 @@
+{
+  "catalogue": "level-14.txt",
+  "sha256": "d0f6e13cad8af3026a6f24c3a9964309f0404d0a881453b124b1a83d990c7f2f",
+  "counts": {
+    "pair": 2881724,
+    "triple": 40982
+  },
+  "by_edges": {
+    "218": 2887962,
+    "219": 34458,
+    "220": 286
+  },
+  "witnesses_sha256": "7ab09feac5c29f8fbcf717770b5e4496f70b30a0e46d28e5d08310c9fd47bdf6",
+  "seconds": 3.22
+}

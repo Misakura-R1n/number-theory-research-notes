@@ -1,0 +1,8 @@
+{
+  "comparisons": 850,
+  "positive_cases": 728,
+  "matched_pairs": 941,
+  "direct_tests": 5846,
+  "trace_tests": 636,
+  "factorizations": 41
+}

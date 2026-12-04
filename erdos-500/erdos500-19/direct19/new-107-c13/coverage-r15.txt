@@ -1,0 +1,1 @@
+searched 14552 UNSAT 14552 relaxed feasible 0 unknown 0 nodes 59052 TT patterns 29203

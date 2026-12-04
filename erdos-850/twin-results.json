@@ -1,0 +1,20 @@
+{
+  "twins": 348865,
+  "max_start": 22529735146513345759959448575,
+  "matched_pairs": 13,
+  "matched_threes": [],
+  "thresholds": {
+    "41": {
+      "twins": 869,
+      "matched_pairs": 6
+    },
+    "97": {
+      "twins": 13374,
+      "matched_pairs": 10
+    },
+    "199": {
+      "twins": 348865,
+      "matched_pairs": 13
+    }
+  }
+}

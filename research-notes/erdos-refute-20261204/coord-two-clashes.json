@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    "coord-seed-34-1.txt",
+    "private-fold-a.txt",
+    "contracted-all.txt",
+    "checked-half-no3-10080.txt",
+    "private-no2-nine.txt"
+  ],
+  "ban": [],
+  "other": "coord-seed-34-0.txt",
+  "budget": 2,
+  "trials": 150000,
+  "seed": 273462,
+  "counters": {
+    "maps": 137623,
+    "nonconstant": 107745,
+    "rowwise": 94018,
+    "submitted": 80951
+  },
+  "best": null
+}

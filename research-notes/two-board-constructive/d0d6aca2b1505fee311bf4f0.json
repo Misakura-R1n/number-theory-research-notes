@@ -1,0 +1,9 @@
+{
+  "id": "L-square-packing-cut-d0d6aca2b1505fee311bf4f0",
+  "statement": "have x1 : ℕ → (Fin (4 : ℕ) → ℤ) → Fin (4 : ℕ) → ℝ := fun (x1 : ℕ) (x2 : Fin (4 : ℕ) → ℤ) (x3 : Fin (4 : ℕ)) => ↑(x2 x3) / ↑x1; have x2 : ℝ → ℕ → (Fin (4 : ℕ) → ℤ) → Prop := fun (x2 : ℝ) (x3 : ℕ) (x4 : Fin (4 : ℕ) → ℤ) =>   have x5 : ℝ := x1 x3 x4 (0 : Fin (4 : ℕ));   have x6 : ℝ := x1 x3 x4 (1 : Fin (4 : ℕ));   have x7 : ℝ := x1 x3 x4 (2 : Fin (4 : ℕ));   have x8 : ℝ := x1 x3 x4 (3 : Fin (4 : ℕ));   |x7 ^ (2 : ℕ) + x8 ^ (2 : ℕ) - (1 : ℝ)| ≤ (6 : ℝ) / ↑x3 ∧ |x7| + |x8| ≤ (2 : ℝ) * x5 + (4 : ℝ) / ↑x3 ∧ |x7| + |x8| ≤ (2 : ℝ) * (x2 - x5) + (4 : ℝ) / ↑x3 ∧ |x7| + |x8| ≤ (2 : ℝ) * x6 + (4 : ℝ) / ↑x3 ∧ |x7| + |x8| ≤ (2 : ℝ) * (x2 - x6) + (4 : ℝ) / ↑x3; have x3 : ℕ → (Fin (4 : ℕ) → ℤ) → ℝ → ℝ → Prop := fun (x3 : ℕ) (x4 : Fin (4 : ℕ) → ℤ) (x5 x6 : ℝ) =>   have x7 : ℝ := x1 x3 x4 (0 : Fin (4 : ℕ));   have x8 : ℝ := x1 x3 x4 (1 : Fin (4 : ℕ));   have x9 : ℝ := x1 x3 x4 (2 : Fin (4 : ℕ));   have x10 : ℝ := x1 x3 x4 (3 : Fin (4 : ℕ));   |x9 * (x5 - x7) + x10 * (x6 - x8)| < (1 / 2 : ℝ) - (16 : ℝ) / ↑x3 ∧ |-x10 * (x5 - x7) + x9 * (x6 - x8)| < (1 / 2 : ℝ) - (16 : ℝ) / ↑x3; ∃ (x4 : ℕ),   (64 : ℕ) ≤ x4 ∧     ∀ (x5 : Fin (17 : ℕ) → Fin (4 : ℕ) → ℤ),       (∀ (x6 : Fin (17 : ℕ)), x2 (4661 / 1000 : ℝ) x4 (x5 x6)) →         ∃ (x7 : Fin (17 : ℕ)) (x8 : Fin (17 : ℕ)),           x7 ≠ x8 ∧             ∃ (x9 : ℤ) (x10 : ℤ),               have x11 : ℝ := ↑x9 / ↑x4;               have x12 : ℝ := ↑x10 / ↑x4;               (0 : ℝ) ≤ x11 ∧ x11 ≤ (5 : ℝ) ∧ (0 : ℝ) ≤ x12 ∧ x12 ≤ (5 : ℝ) ∧ x3 x4 (x5 x7) x11 x12 ∧ x3 x4 (x5 x8) x11 x12",
+  "plain_statement": {
+    "en": "Find a finite grid denominator at side 4.661 such that every seventeen-tuple of integer candidates has two squares sharing a grid probe with strict interior margin 16/N.",
+    "zh": "找到一个分母 N，使边长 4.661 的所有十七元整数候选布局都含有一对方形，在同一个网格探针处通过带 16/N 余量的严格内部测试。"
+  },
+  "route_id": "seventeen-square-frontier"
+}

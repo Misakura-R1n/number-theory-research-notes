@@ -1,0 +1,1 @@
+{"representatives":1475131,"expanded":4543420,"stages":[{"stage":"initial","rows":1475131,"unsat":1474781,"unresolved":350,"expanded":4543420,"nodes":4176979083,"seeds":1909},{"stage":"retry-3m","rows":350,"unsat":347,"unresolved":3,"expanded":740,"nodes":104347038,"seeds":171},{"stage":"retry-100m","rows":3,"unsat":3,"unresolved":0,"expanded":7,"nodes":10828423,"seeds":3}]}

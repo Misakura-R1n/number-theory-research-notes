@@ -1,0 +1,7 @@
+{
+  "lower_exclusive": 10000000000000000000000,
+  "upper_inclusive": 10010000000000000000000,
+  "point_count": 175720,
+  "point_sha256": "d85fa3407be83d4ecb3be8706169579e5c261c00289ceecb8d2a19b6856b57a0",
+  "maximum_witness_shift": 72
+}

@@ -1,0 +1,12 @@
+import Construction
+#check Nat.sum_divisors_prime_pow
+#check Nat.Coprime.sum_divisors_mul
+#check Nat.primeFactors_mul
+#check Nat.factorization_prod_apply
+#check Nat.Prime.primeFactors
+#check Nat.Prime.factorization_pow
+#check Nat.factorization_prime_pow
+#check Nat.primeFactors_prime
+#check Nat.primeFactors_pow
+#check Nat.geomSum_mul
+#check geom_sum_mul_of_one_le

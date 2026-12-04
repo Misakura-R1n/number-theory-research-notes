@@ -1,0 +1,12 @@
+{
+  "blocks": 95,
+  "parameter_instances": 9500000000000,
+  "hits": 43,
+  "exact_prefix_among_prime_tuple_hits": {
+    "6": 22,
+    "10": 10,
+    "12": 7,
+    "13": 3,
+    "14": 1
+  }
+}

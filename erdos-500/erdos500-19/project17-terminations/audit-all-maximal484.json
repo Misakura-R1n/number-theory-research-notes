@@ -1,0 +1,12 @@
+{
+  "target": 574,
+  "parent_edges": 484,
+  "answers": {
+    "UNSAT": 10182
+  },
+  "nodes": 5851874477,
+  "inputs": {
+    "level-18-maximal484-high16.txt": "c1f75dadf9fd276b716813421b7399bc0151e9dde1b3733118aeb155aa234bf9",
+    "all-new-parents-484.txt": "2ed3ec104f2f5aec71098fc0be6c87bb44dc560bdc8de5c46318c521e796f265"
+  }
+}

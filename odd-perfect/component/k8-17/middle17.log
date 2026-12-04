@@ -1,0 +1,15 @@
+DONE [3, 5, 17, 277] nodes=1072374 pairs=1071587 direct=2620814 trace=9106109 factored=49269 solutions=0
+DONE [3, 5, 17, 283] nodes=996353 pairs=995707 direct=3084253 trace=10945039 factored=116304 solutions=0
+DONE [3, 5, 17, 293] nodes=486369 pairs=485865 direct=1291715 trace=4440331 factored=19069 solutions=0
+DONE [3, 5, 17, 313] nodes=232604 pairs=232235 direct=422884 trace=1360359 factored=4845 solutions=0
+DONE [3, 5, 17, 317] nodes=155232 pairs=154882 direct=106542 trace=312774 factored=988 solutions=0
+DONE [3, 5, 17, 337] nodes=229868 pairs=229580 direct=954956 trace=3410966 factored=31622 solutions=0
+DONE [3, 5, 17, 347] nodes=131935 pairs=131670 direct=275239 trace=903847 factored=3431 solutions=0
+DONE [3, 5, 17, 349] nodes=105458 pairs=105195 direct=132713 trace=407159 factored=1321 solutions=0
+DONE [3, 5, 17, 359] nodes=75970 pairs=75727 direct=53496 trace=155752 factored=488 solutions=0
+DONE [3, 5, 17, 367] nodes=90984 pairs=90751 direct=128279 trace=392895 factored=1306 solutions=0
+DONE [3, 5, 17, 373] nodes=85250 pairs=85025 direct=112908 trace=343563 factored=1088 solutions=0
+DONE [3, 5, 17, 379] nodes=281949 pairs=281727 direct=69595 trace=241481 factored=108012 solutions=0
+DONE [3, 5, 17, 383] nodes=84272 pairs=84055 direct=160377 trace=522379 factored=1949 solutions=0
+DONE [3, 5, 17, 389] nodes=63943 pairs=63730 direct=57473 trace=170917 factored=561 solutions=0
+DONE [3, 5, 17, 397] nodes=1991954 pairs=1991749 direct=77878 trace=2468254 factored=979009 solutions=0

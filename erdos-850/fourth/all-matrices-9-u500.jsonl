@@ -1,0 +1,55 @@
+{"a": 1, "b": 2, "c": 2, "d": 1, "u_max": 500, "counts": {"smooth half-products": 34236, "smooth y+1 congruence": 3}, "hits": []}
+{"a": 1, "b": 3, "c": 2, "d": 1, "u_max": 500, "counts": {"smooth half-products": 22184, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 4, "c": 2, "d": 1, "u_max": 500, "counts": {"smooth half-products": 16190, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 5, "c": 2, "d": 1, "u_max": 500, "counts": {"smooth half-products": 27226}, "hits": []}
+{"a": 1, "b": 3, "c": 2, "d": 2, "u_max": 500, "counts": {"smooth half-products": 13036, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 4, "c": 2, "d": 2, "u_max": 500, "counts": {"smooth half-products": 140574, "smooth y+1 congruence": 16}, "hits": []}
+{"a": 1, "b": 5, "c": 2, "d": 2, "u_max": 500, "counts": {"smooth half-products": 8147, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 4, "c": 2, "d": 3, "u_max": 500, "counts": {"smooth half-products": 92943, "smooth y+1 congruence": 61}, "hits": []}
+{"a": 1, "b": 5, "c": 2, "d": 3, "u_max": 500, "counts": {"smooth half-products": 33324, "smooth y+1 congruence": 12}, "hits": []}
+{"a": 1, "b": 6, "c": 2, "d": 3, "u_max": 500, "counts": {"smooth half-products": 51626, "smooth y+1 congruence": 5}, "hits": []}
+{"a": 1, "b": 5, "c": 2, "d": 4, "u_max": 500, "counts": {"smooth half-products": 102354, "smooth y+1 congruence": 1560}, "hits": []}
+{"a": 1, "b": 6, "c": 2, "d": 4, "u_max": 500, "counts": {"smooth half-products": 294105, "smooth y+1 congruence": 606}, "hits": []}
+{"a": 1, "b": 6, "c": 2, "d": 5, "u_max": 500, "counts": {"smooth half-products": 159702, "smooth y+1 congruence": 201}, "hits": []}
+{"a": 1, "b": 7, "c": 2, "d": 5, "u_max": 500, "counts": {"smooth half-products": 151962, "smooth y+1 congruence": 67}, "hits": []}
+{"a": 1, "b": 7, "c": 2, "d": 6, "u_max": 500, "counts": {"smooth half-products": 40017, "smooth y+1 congruence": 76}, "hits": []}
+{"a": 1, "b": 8, "c": 2, "d": 7, "u_max": 500, "counts": {"smooth half-products": 1280490, "smooth y+1 congruence": 4826}, "hits": []}
+{"a": 1, "b": 2, "c": 3, "d": 1, "u_max": 500, "counts": {"smooth half-products": 93073, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 3, "c": 3, "d": 1, "u_max": 500, "counts": {"smooth half-products": 299623}, "hits": []}
+{"a": 1, "b": 3, "c": 3, "d": 2, "u_max": 500, "counts": {"smooth half-products": 159953, "smooth y+1 congruence": 5}, "hits": []}
+{"a": 1, "b": 4, "c": 3, "d": 3, "u_max": 500, "counts": {"smooth half-products": 1283209, "smooth y+1 congruence": 1545}, "hits": []}
+{"a": 1, "b": 2, "c": 4, "d": 1, "u_max": 500, "counts": {"smooth half-products": 159958, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 1, "b": 2, "c": 5, "d": 1, "u_max": 500, "counts": {"smooth half-products": 1283228, "smooth y+1 congruence": 1}, "hits": [[3, 5, 75, 1215, false, false]]}
+{"a": 2, "b": 2, "c": 3, "d": 1, "u_max": 500, "counts": {"smooth half-products": 13042}, "hits": []}
+{"a": 2, "b": 3, "c": 3, "d": 1, "u_max": 500, "counts": {"smooth half-products": 33595}, "hits": []}
+{"a": 2, "b": 3, "c": 3, "d": 2, "u_max": 500, "counts": {"smooth half-products": 92992}, "hits": []}
+{"a": 2, "b": 4, "c": 3, "d": 2, "u_max": 500, "counts": {"smooth half-products": 296884}, "hits": []}
+{"a": 2, "b": 4, "c": 3, "d": 3, "u_max": 500, "counts": {"smooth half-products": 102385, "smooth y+1 congruence": 4}, "hits": []}
+{"a": 2, "b": 5, "c": 3, "d": 3, "u_max": 500, "counts": {"smooth half-products": 153257}, "hits": []}
+{"a": 2, "b": 5, "c": 3, "d": 4, "u_max": 500, "counts": {"smooth half-products": 159753, "smooth y+1 congruence": 3}, "hits": []}
+{"a": 2, "b": 6, "c": 3, "d": 5, "u_max": 500, "counts": {"smooth half-products": 40031, "smooth y+1 congruence": 3}, "hits": []}
+{"a": 2, "b": 7, "c": 3, "d": 6, "u_max": 500, "counts": {"smooth half-products": 1280861, "smooth y+1 congruence": 1536}, "hits": []}
+{"a": 2, "b": 2, "c": 4, "d": 1, "u_max": 500, "counts": {"smooth half-products": 102513}, "hits": []}
+{"a": 2, "b": 3, "c": 4, "d": 2, "u_max": 500, "counts": {"smooth half-products": 40098}, "hits": []}
+{"a": 2, "b": 2, "c": 5, "d": 1, "u_max": 500, "counts": {"smooth half-products": 40099}, "hits": []}
+{"a": 3, "b": 2, "c": 4, "d": 1, "u_max": 500, "counts": {"smooth half-products": 93030}, "hits": []}
+{"a": 3, "b": 3, "c": 4, "d": 1, "u_max": 500, "counts": {"smooth half-products": 154629}, "hits": []}
+{"a": 3, "b": 3, "c": 4, "d": 2, "u_max": 500, "counts": {"smooth half-products": 102428}, "hits": []}
+{"a": 3, "b": 4, "c": 4, "d": 3, "u_max": 500, "counts": {"smooth half-products": 159805}, "hits": []}
+{"a": 3, "b": 5, "c": 4, "d": 4, "u_max": 500, "counts": {"smooth half-products": 40048}, "hits": []}
+{"a": 3, "b": 6, "c": 4, "d": 5, "u_max": 500, "counts": {"smooth half-products": 1281246, "smooth y+1 congruence": 2}, "hits": []}
+{"a": 3, "b": 2, "c": 5, "d": 1, "u_max": 500, "counts": {"smooth half-products": 159956}, "hits": []}
+{"a": 3, "b": 3, "c": 5, "d": 2, "u_max": 500, "counts": {"smooth half-products": 1283215, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 3, "b": 2, "c": 6, "d": 1, "u_max": 500, "counts": {"smooth half-products": 1283227}, "hits": []}
+{"a": 4, "b": 2, "c": 5, "d": 1, "u_max": 500, "counts": {"smooth half-products": 102456}, "hits": []}
+{"a": 4, "b": 3, "c": 5, "d": 2, "u_max": 500, "counts": {"smooth half-products": 159848}, "hits": []}
+{"a": 4, "b": 4, "c": 5, "d": 3, "u_max": 500, "counts": {"smooth half-products": 40056}, "hits": []}
+{"a": 4, "b": 5, "c": 5, "d": 4, "u_max": 500, "counts": {"smooth half-products": 1281639, "smooth y+1 congruence": 1}, "hits": []}
+{"a": 4, "b": 2, "c": 6, "d": 1, "u_max": 500, "counts": {"smooth half-products": 40099}, "hits": []}
+{"a": 5, "b": 2, "c": 6, "d": 1, "u_max": 500, "counts": {"smooth half-products": 159896}, "hits": []}
+{"a": 5, "b": 3, "c": 6, "d": 2, "u_max": 500, "counts": {"smooth half-products": 40072}, "hits": []}
+{"a": 5, "b": 4, "c": 6, "d": 3, "u_max": 500, "counts": {"smooth half-products": 1282054}, "hits": []}
+{"a": 5, "b": 2, "c": 7, "d": 1, "u_max": 500, "counts": {"smooth half-products": 1283224}, "hits": []}
+{"a": 6, "b": 2, "c": 7, "d": 1, "u_max": 500, "counts": {"smooth half-products": 40084}, "hits": []}
+{"a": 6, "b": 3, "c": 7, "d": 2, "u_max": 500, "counts": {"smooth half-products": 1282444}, "hits": []}
+{"a": 7, "b": 2, "c": 8, "d": 1, "u_max": 500, "counts": {"smooth half-products": 1282820}, "hits": []}

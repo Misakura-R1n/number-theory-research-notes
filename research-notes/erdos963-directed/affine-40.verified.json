@@ -1,0 +1,8 @@
+{
+  "N": 40,
+  "target": 32,
+  "verified_edges": 409840,
+  "solver": "glucose4",
+  "cardinality_encoding": "totalizer",
+  "sha256": "dd40098df59b7b514291e5fa359985d5ac564077d01900f33fc0012efc8038d2"
+}

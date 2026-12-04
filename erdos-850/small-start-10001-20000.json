@@ -1,0 +1,15 @@
+{
+  "lo": 10001,
+  "hi": 20000,
+  "counts": {
+    "pell_examined": 5497,
+    "larger_partial_matches": 0,
+    "smooth": 900,
+    "power": 3000,
+    "pair_bound": 603
+  },
+  "witnesses": [],
+  "sha256": "b5e602e077a546f980d6f9301e0ad6a1032ba3535dbdbb22edc7f6391e7c9d74",
+  "supports": 5149,
+  "pell_calculations": 86473
+}

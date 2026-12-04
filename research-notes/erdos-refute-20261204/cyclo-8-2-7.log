@@ -1,0 +1,1 @@
+{'m': 8, 'layers': 2, 'minimum': 7, 'host_size': 41, 'distances': 28, 'globally_can_be_rich': 10, 'stats': Counter({'states': 157, 'diameter_orbits': 69}), 'hits': []}

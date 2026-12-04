@@ -1,0 +1,24 @@
+{
+  "fourth_primes": 106,
+  "ordinary_fourths": 102,
+  "ordinary_primality_leaves": 6931931,
+  "three_special_fourths": [
+    263,
+    269,
+    353
+  ],
+  "fifth_primes": 11538,
+  "generic_fifths": 10914,
+  "middle_fifths": 607,
+  "geometric_fifths": 15,
+  "unit_gap_65539": true,
+  "other_branch": [
+    3,
+    5,
+    17,
+    257,
+    65537
+  ],
+  "parent_factor_records": 480461,
+  "parent_distinct_factor_primes": 836513
+}

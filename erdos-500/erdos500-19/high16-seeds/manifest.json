@@ -1,0 +1,74 @@
+{
+  "input_parent_sha256": "2091415867201b218dedf0c5ec41a9b062a29cc2506811bd98a1e915f4c5c787",
+  "output_sha256": "0183a5579ea8195fe5cbd78ce541edaff52ccc41c0bbd2f8f490b6a6da915ba8",
+  "parent_classes": 958,
+  "child_classes": 1736,
+  "labelled_links": 9755,
+  "single": 1505,
+  "multiple": 8250,
+  "child_classes_by_extremal_deletions": {
+    "12": 1,
+    "11": 1,
+    "10": 3,
+    "1": 306,
+    "6": 94,
+    "9": 7,
+    "5": 151,
+    "2": 395,
+    "8": 20,
+    "3": 406,
+    "7": 66,
+    "4": 286
+  },
+  "child_classes_by_maximum_codegree": {
+    "11": 1736
+  },
+  "verified_pointed_parent_child_relations": 3581,
+  "cache_15_16": {
+    "deletions": 15328,
+    "types": 4948,
+    "pointed_views": 10659
+  },
+  "independent_18_vertex_positive_controls": {
+    "deletions": 288,
+    "classes": 48
+  },
+  "additional_direct_replays": [
+    {
+      "i": 0,
+      "single": 0,
+      "multiple": 924,
+      "raw": 924
+    },
+    {
+      "i": 497,
+      "single": 0,
+      "multiple": 1,
+      "raw": 1
+    },
+    {
+      "i": 957,
+      "single": 0,
+      "multiple": 6,
+      "raw": 6
+    },
+    {
+      "i": 11,
+      "single": 20,
+      "multiple": 32,
+      "raw": 52
+    },
+    {
+      "i": 24,
+      "single": 3,
+      "multiple": 15,
+      "raw": 18
+    },
+    {
+      "i": 37,
+      "single": 2,
+      "multiple": 10,
+      "raw": 12
+    }
+  ]
+}

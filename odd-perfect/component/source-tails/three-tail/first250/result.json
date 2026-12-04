@@ -1,0 +1,24 @@
+{
+  "plan": {
+    "frontier_sha256": "64d44fee2346544e6274359d2a080687c0fd2af6b698c2404b0f002cddd8fa36",
+    "lower": 0,
+    "upper": 250,
+    "cap": 10000,
+    "total_prefixes": 58375,
+    "total_first_primes": 75532007,
+    "selected_prefixes": 43693,
+    "selected_prime_rows": 2484520
+  },
+  "counts": {
+    "first_rows": 2484520,
+    "previous_two_tail_rows": 22055,
+    "gcd_excluded_pairs": 2149053,
+    "solved_equations": 2775870,
+    "direct_trials": 88,
+    "trace_trials": 355
+  },
+  "prefixes": {
+    "complete": 43693
+  },
+  "seconds": 16.06
+}

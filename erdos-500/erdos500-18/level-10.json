@@ -1,0 +1,12 @@
+{
+  "n": 10,
+  "threshold": 73,
+  "classes": 72660,
+  "counts": {
+    "73": 71486,
+    "74": 1154,
+    "75": 20
+  },
+  "sha256": "898fed2eedc0faf58bf35557a04847853e415af4f7b7c32d40aea22e45a965ba",
+  "input": "5f1a48a4fb633d321a7036f801fd8ca9457f4b378c9f80f398c3c8f016ba5e8c"
+}

@@ -1,0 +1,1 @@
+[{"n": 16, "radius": 12, "gain": 1, "anchor": [0, 1, 2], "pair": [0, 1], "answer": null, "conflicts": 4000, "seconds": 0.038}, {"n": 16, "radius": 12, "gain": 1, "anchor": [0, 1, 2], "pair": [0, 2], "answer": null, "conflicts": 402839, "seconds": 4.009}]

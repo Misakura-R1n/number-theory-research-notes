@@ -1,0 +1,1 @@
+known feasible: 160; feasible after optional deletions: 160; parity-obstructed: 40

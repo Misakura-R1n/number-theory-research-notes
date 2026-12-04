@@ -9,13 +9,13 @@
 | Erdős #647 · 约数函数 | 对所有整数完整筛查了区间 `10²² < n ≤ 10²² + 10²⁰`；其中闭区间 `[10²², 10²² + 10¹²]` 有单独的 Lean 内核证明。[区间、见证和复算](erdos-647/) |
 | Erdős #850 · 相邻三对整数的素因子集合 | 三对素因子集合分别相等要求 `x > 100000` 且 `y − x ≥ 2022005730`。两项下界有各自的论证及复算范围。[证明与 Pell 表](erdos-850/) |
 | Erdős #677 · 等长整数块的最小公倍数 | 两个不交的长度为 `k` 的整数块若有相同的最小公倍数，后块的左端点必须满足 `m > 50000k`。[推导和证书](erdos-677/) |
-| 奇完全数 | 根基、分歧素因数、分量和互素条件下的必要条件与有限排除。[分题索引及数据](odd-perfect/) |
+| 本原非亏数与奇完全数 | Zelinsky 唯一性附问的第二个例子满足 `m(N)/rad(N) ≈ 1.40837`，有 Lean 证明。另附根基界、分量分类和分歧素因数的排除证书。[分题索引及数据](odd-perfect/) |
 | 勒让德研究台 | 平方间隔相关命题的模型、条件归约与 Lean 文件。[研究记录](legendre/) |
 | Erdős #20 · 向日葵 | 从固定指数底数定理到冻结命题的桥接、谱条件与 Lean 移植材料。[源码和上游](erdos-20/) |
 | Erdős #174 · 欧氏 Ramsey 分类 | 五个兼容性移植文件、本账号的核验器诊断、研究台已验收的公开实现及各自署名。[移植与核验记录](erdos-174/) |
 | 其他题目与方法 | Erdős #9、#91、#366、#719、#963，三次和集、Farey 余项、Hecke 矩、二次型、双棋盘等。[主题索引](research-notes/) |
 | 哥德巴赫专题讨论 | 主弧素数幂权重、Rankin 尾部、Mertens 显式界，以及 GRH 下的例外集积分。[讨论稿与 Lean 附件](goldbach-notes/) |
 
-发行版附有大体积计算证书、Pell 表和逐项见证。下载后按照各题说明解压，并用 SHA-256 对照文件清单。论文、社区模块和移植代码的原作者在相应目录列出。[2026-12-05 发行版](https://github.com/Misakura-R1n/number-theory-research-notes/releases/tag/research-2026-12-05)
+发行版附有大体积计算证书、Pell 表和逐项见证。下载后按照各题说明解压，并用 SHA-256 对照文件清单。论文、社区模块和移植代码的原作者在相应目录列出。[附件 SHA-256](RELEASE-SHA256SUMS) · [2026-12-05 发行版](https://github.com/Misakura-R1n/number-theory-research-notes/releases/tag/research-2026-12-05)
 
 相关的独立公开项目还包括中心三元组的形式化与圆法工具库的研究分支。[中心三元组](https://github.com/Misakura-R1n/goldbach-central-triples) · [圆法工具库研究分支](https://github.com/Misakura-R1n/goldbach-grh-circle-toolkit/tree/audit/research-bounds)

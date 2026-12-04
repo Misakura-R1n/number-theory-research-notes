@@ -1,0 +1,21 @@
+progress 25000 / 68038, left 0 + 0
+progress 50000 / 135211, left 0 + 0
+progress 75000 / 204273, left 0 + 0
+progress 100000 / 263152, left 0 + 0
+progress 125000 / 321911, left 0 + 0
+progress 150000 / 384627, left 0 + 0
+progress 175000 / 447745, left 0 + 0
+progress 200000 / 507224, left 0 + 0
+progress 225000 / 575917, left 0 + 0
+progress 250000 / 645606, left 0 + 0
+progress 275000 / 705536, left 0 + 0
+progress 300000 / 772500, left 0 + 0
+progress 325000 / 832220, left 0 + 0
+progress 350000 / 888332, left 0 + 0
+progress 375000 / 952209, left 0 + 0
+progress 400000 / 1024452, left 0 + 0
+progress 425000 / 1083729, left 0 + 0
+progress 450000 / 1149471, left 0 + 0
+progress 475000 / 1209818, left 0 + 0
+progress 500000 / 1265534, left 0 + 0
+reps 515401 expanded 1298120 UNSAT 515401 relaxed feasible 0 unknown 0 nodes 135308632 TT patterns 7137155

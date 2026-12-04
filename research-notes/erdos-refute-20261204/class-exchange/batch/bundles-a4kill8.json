@@ -1,0 +1,1 @@
+{"source":"shortened-a4.txt","guard":"None","protect":"nine-transfer-half.txt","drop":[8],"base":2520,"start":16,"remaining":0,"used":6,"steps":[{"d":168,"a":17,"classes":[[168,17]],"exhaustive_period":1,"removed":5},{"d":120,"a":113,"classes":[[600,113],[300,233],[200,153],[75,23],[50,43]],"exhaustive_period":5,"removed":11}],"residues":[]}

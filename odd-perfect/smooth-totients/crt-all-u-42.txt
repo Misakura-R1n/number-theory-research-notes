@@ -1,0 +1,2 @@
+bounds 100000000000000000000000000 1000000000000000000000000000000000000000000 kmax 26 largest exponent for large bases 6
+{'exact candidates': 5514, 'survive abundancy': 433, 'CRT roots': 640} hits []

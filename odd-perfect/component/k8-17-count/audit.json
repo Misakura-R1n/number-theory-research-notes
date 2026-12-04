@@ -1,0 +1,43 @@
+{
+  "p263": {
+    "prefixes": 2014,
+    "leaves": 8407736,
+    "deferred": 49054,
+    "direct": 3878842759,
+    "traces": 1939615209,
+    "hits": 0
+  },
+  "p269": {
+    "prefixes": 1172,
+    "leaves": 3906784,
+    "deferred": 55040,
+    "direct": 4146098806,
+    "traces": 2073400576,
+    "hits": 0
+  },
+  "p353": {
+    "prefixes": 253,
+    "leaves": 96481,
+    "deferred": 57,
+    "direct": 3627662,
+    "traces": 1813460,
+    "hits": 0
+  },
+  "p353-special": {
+    "leaves": 6202420,
+    "surviving_bounded_intervals": 3997259,
+    "deferred": 61737,
+    "direct": 2833895570,
+    "traces": 1353882211,
+    "hits": 0
+  },
+  "total": {
+    "prefixes": 3439,
+    "leaves": 18613421,
+    "deferred": 165888,
+    "direct": 10862464797,
+    "traces": 5368711456,
+    "hits": 0,
+    "surviving_bounded_intervals": 3997259
+  }
+}

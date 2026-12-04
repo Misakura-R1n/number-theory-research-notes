@@ -1,0 +1,9 @@
+scale=1000000000000
+alpha_steps=1200 beta_steps=600 tail_beta_steps=320
+positive_alpha_cells=745
+tail_lower_integral=0.018733033106
+a3_lower_integral=0.044788243253
+saving_lower_units=33470105579
+saving_lower=0.033470105579
+target=0.032000000000
+CERTIFIED=YES

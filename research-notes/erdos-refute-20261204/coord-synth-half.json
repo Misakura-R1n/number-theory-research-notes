@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    "private-no2-nine.txt",
+    "private-swaps-reroute.txt"
+  ],
+  "seed": 273462,
+  "ban": [
+    2,
+    3
+  ],
+  "other": "None",
+  "budget": 0,
+  "iterations": 160,
+  "conflicts": 4000,
+  "trials": 250,
+  "status": {
+    "unsat": 138,
+    "capacity": 112
+  },
+  "total": {
+    "clauses": 27237
+  },
+  "best": null
+}

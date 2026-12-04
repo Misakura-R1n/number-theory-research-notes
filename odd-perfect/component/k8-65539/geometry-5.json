@@ -1,0 +1,65 @@
+{
+  "source_sha256": "079c6041b73d136c0a13c5d516991714d2df8eda4a30ea9c29e40b88f0d2c2b6",
+  "rounds": [
+    {
+      "level": 0,
+      "status": {
+        "open": 279,
+        "sharp": 144
+      },
+      "u_size": 973629739,
+      "v_size": 144048251002742945
+    },
+    {
+      "level": 1,
+      "status": {
+        "sharp": 512,
+        "open": 588,
+        "order": 6
+      },
+      "u_size": 909276501,
+      "v_size": 126598139056038223
+    },
+    {
+      "level": 2,
+      "status": {
+        "sharp": 899,
+        "open": 1423,
+        "order": 10
+      },
+      "u_size": 851713479,
+      "v_size": 105665878240758908
+    },
+    {
+      "level": 3,
+      "status": {
+        "sharp": 1908,
+        "open": 3764
+      },
+      "u_size": 839417809,
+      "v_size": 83727773805394801
+    },
+    {
+      "level": 4,
+      "status": {
+        "sharp": 3430,
+        "open": 11284,
+        "order": 18
+      },
+      "u_size": 808109746,
+      "v_size": 79165605879939811
+    },
+    {
+      "level": 5,
+      "status": {
+        "open": 36740,
+        "sharp": 5260,
+        "order": 32
+      },
+      "u_size": 792579106,
+      "v_size": 73904324546240119
+    }
+  ],
+  "merged": 1821,
+  "elapsed": 2.594208699883893
+}

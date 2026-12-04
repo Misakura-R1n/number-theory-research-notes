@@ -1,0 +1,465 @@
+{
+  "seed": 50017,
+  "parents_per_stratum": 12,
+  "orders": {
+    "13": {},
+    "14": {
+      "jobs": 24,
+      "models": 45,
+      "positive": 11,
+      "row_twin17.dll": 0.0,
+      "row_links17.dll": 0.25,
+      "links17.dll": 0.75,
+      "row_twin17.dll_wall": 0.01257999986410141,
+      "row_links17.dll_wall": 0.22720100008882582,
+      "links17.dll_wall": 0.7513290999922901
+    }
+  },
+  "cpu_timing": "process_time, native enumeration and identical tuple callback",
+  "parents": [
+    {
+      "order": 14,
+      "parent": "1f03dfc3bf87c7f0f679bf0f67980c0f0fbebf3f20787df5f9f9f43e3f1c74cccd9fe7e",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 1,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.03125,
+            "links17.dll": 0.078125
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.0005834999028593302,
+            "row_links17.dll": 0.024878700030967593,
+            "links17.dll": 0.08126059989444911
+          },
+          "labelled_sha256": "094b44a01e3e32bab6eed46c280abf30bd74df2184ac89a49516bde52c809caa"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 2.759997732937336e-05,
+            "row_links17.dll": 3.3300137147307396e-05,
+            "links17.dll": 8.060014806687832e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "1ffd3f0481f7f7f88c3e00ff7c1dfc0ff7c1dffc57d569f140bf5fbd552d5d7fc5e2577",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 1,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.03125,
+            "links17.dll": 0.0625
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.001863999990746379,
+            "row_links17.dll": 0.02356749982573092,
+            "links17.dll": 0.06783100008033216
+          },
+          "labelled_sha256": "159d90bbd321a70d71d53a130d5cae484aa0c387fcc04450113aaf4db2c75e52"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 4.269997589290142e-05,
+            "row_links17.dll": 3.210012800991535e-05,
+            "links17.dll": 0.00011179991997778416
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "2071f901fae3d168f1f3eafe1fccc6d7ee0e3bd39b7f73eea3e3ae3efee7dd47c75c7d06",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 2,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.015625,
+            "links17.dll": 0.015625
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.0003138999454677105,
+            "row_links17.dll": 0.005304100224748254,
+            "links17.dll": 0.017125400016084313
+          },
+          "labelled_sha256": "20b74a269e91c5e45804e35816c400a28923e755498c365084896a89ef274210"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 2.219993621110916e-05,
+            "row_links17.dll": 0.00012080022133886814,
+            "links17.dll": 5.059991963207722e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "1b4edcec409177c48bbe07b745ffbf3b645ffbf40e005fff9f3f8fc7b745ffbf40f38fe2",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 4,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.015625,
+            "links17.dll": 0.046875
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.001020299969241023,
+            "row_links17.dll": 0.014064099872484803,
+            "links17.dll": 0.05281180003657937
+          },
+          "labelled_sha256": "1e3a0fc764f2a60bc567a0182dd95884a33917eb5e4dd201386091066a2d4080"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.6700010746717453e-05,
+            "row_links17.dll": 2.9999995604157448e-05,
+            "links17.dll": 6.769993342459202e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "3c00081fefc7ff7fe3fee701c7ffff7fe3807ffffbff1c03f03bfff79e3807e1f07c",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 13,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.09375,
+            "links17.dll": 0.34375
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.003798200050368905,
+            "row_links17.dll": 0.0871478000190109,
+            "links17.dll": 0.3366344999521971
+          },
+          "labelled_sha256": "c8dbd2dccb287206b710d55ee4dd5fe8063c59a52aabe2dfb657e4162d9e061c"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 3.96000687032938e-05,
+            "row_links17.dll": 2.71000899374485e-05,
+            "links17.dll": 8.659996092319489e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "9e7b1133a26702ecc7ffeecc7ffd03b33a082feff5223fff7979bf2ecc7ffcf0f37e5e0",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 7,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.046875
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.000642899889498949,
+            "row_links17.dll": 0.008757600095123053,
+            "links17.dll": 0.03624760010279715
+          },
+          "labelled_sha256": "afdb3983ee29c16199a82bf69fabc8bfd857b065890f825d5487e4d1b6e86410"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.759990118443966e-05,
+            "row_links17.dll": 1.4199875295162201e-05,
+            "links17.dll": 3.9400067180395126e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "17db57d507aa001d5a820800fffffec00fffffefe0157fffff7f0f802afffffefe1f0027",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 4,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.015625
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.00026130001060664654,
+            "row_links17.dll": 0.0031580000650137663,
+            "links17.dll": 0.014358200132846832
+          },
+          "labelled_sha256": "4f482cccf1dc5ce4118d900a39e8060a15e851d37a504905853f49bf802f5959"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.4499993994832039e-05,
+            "row_links17.dll": 1.2499978765845299e-05,
+            "links17.dll": 0.00011719996109604836
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "e1852140157fffe73189fe73189e39ebfff633f3cf5fffb19f9e491ebfff633f3c61987",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 5,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.00031230016611516476,
+            "row_links17.dll": 0.0020031998865306377,
+            "links17.dll": 0.006575899897143245
+          },
+          "labelled_sha256": "d9c3134d525f41ee93e2b6649dc2b1b45f83fae2dadb202abe8f564b95d7d925"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.600012183189392e-05,
+            "row_links17.dll": 1.619989052414894e-05,
+            "links17.dll": 3.679981455206871e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "c003c0ff03e10c1ff781fe0ffdf1e3eff79efc43ff7fbcf7e21f307eff79efc43e1d075",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 5,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.015625,
+            "links17.dll": 0.03125
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.00047360011376440525,
+            "row_links17.dll": 0.008990600006654859,
+            "links17.dll": 0.029975299956277013
+          },
+          "labelled_sha256": "33a02a76f0132f25d8aad129a2d03a20c90a7dd0fb4457e0daa61854cf27d624"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.71000137925148e-05,
+            "row_links17.dll": 1.6999896615743637e-05,
+            "links17.dll": 3.7800054997205734e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "d9649921b25bd992dedb27ee724c9e6dffdf3e07f36ffef9f03f07beddedb360fe4f13c",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 2,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.015625,
+            "links17.dll": 0.015625
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.00031679985113441944,
+            "row_links17.dll": 0.011163299903273582,
+            "links17.dll": 0.022846000036224723
+          },
+          "labelled_sha256": "3c84ea0e46d2ff1d9cb55d3ddf7c0c295c86caa540b9d71d9c1e72c26e860c39"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.4299992471933365e-05,
+            "row_links17.dll": 1.209997572004795e-05,
+            "links17.dll": 3.360002301633358e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "1b0c034881fdf7cfffae30fee3e3873377cfc78e779b8e6e7cfc7664fffbe328c73c6f3a",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 1,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.015625
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.0003051001112908125,
+            "row_links17.dll": 0.0021597999148070812,
+            "links17.dll": 0.005044299876317382
+          },
+          "labelled_sha256": "0ddd9dffb86d4bbb7404b257f0e315a3ac53f4549e26ff51951a15bf4e29a612"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 1.2699980288743973e-05,
+            "row_links17.dll": 1.2500211596488953e-05,
+            "links17.dll": 7.609999738633633e-05
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "parent": "4d205dabefdf637efb0837efb08102a446f7efeff9b3379f3f3fbc2a546f7efeff785e0",
+      "edges": 173,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.03125,
+            "links17.dll": 0.078125
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.002391299931332469,
+            "row_links17.dll": 0.03563289996236563,
+            "links17.dll": 0.07975860009901226
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "target_edges": 220,
+          "models": 0,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0,
+            "row_links17.dll": 0.0,
+            "links17.dll": 0.0
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 5.579995922744274e-05,
+            "row_links17.dll": 4.559988155961037e-05,
+            "links17.dll": 0.00012170011177659035
+          },
+          "labelled_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    }
+  ]
+}

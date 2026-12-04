@@ -1,0 +1,27 @@
+{
+  "witness": {
+    "14": {
+      "classes": [
+        4,
+        5,
+        5
+      ],
+      "triples": 220,
+      "quadruples_checked": 1001,
+      "tetrahedra": 0
+    },
+    "15": {
+      "classes": [
+        5,
+        5,
+        5
+      ],
+      "triples": 275,
+      "quadruples_checked": 1365,
+      "tetrahedra": 0
+    }
+  },
+  "order13_classes": 138,
+  "order13_invariants": 138,
+  "order13_pairs_eliminated_by_invariant": 9453
+}

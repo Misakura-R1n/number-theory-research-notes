@@ -1,0 +1,43 @@
+{
+  "seed": 50017,
+  "parents_per_stratum": 1,
+  "orders": {
+    "13": {},
+    "14": {
+      "jobs": 1,
+      "models": 352,
+      "positive": 1,
+      "row_twin17.dll": 0.0625,
+      "row_links17.dll": 43.875,
+      "links17.dll": 275.6875,
+      "row_twin17.dll_wall": 0.06385509995743632,
+      "row_links17.dll_wall": 44.29342160001397,
+      "links17.dll_wall": 278.31187020009384
+    }
+  },
+  "cpu_timing": "process_time, native enumeration and identical tuple callback",
+  "parents": [
+    {
+      "order": 14,
+      "parent": "7004010001fff48ffff3feffff1e3feffff1e061ff7fef8f00f07ffeffdf1e01e0f83c",
+      "edges": 174,
+      "targets": [
+        {
+          "target_edges": 219,
+          "models": 352,
+          "cpu_seconds": {
+            "row_twin17.dll": 0.0625,
+            "row_links17.dll": 43.875,
+            "links17.dll": 275.6875
+          },
+          "wall_seconds": {
+            "row_twin17.dll": 0.06385509995743632,
+            "row_links17.dll": 44.29342160001397,
+            "links17.dll": 278.31187020009384
+          },
+          "labelled_sha256": "61ae459cc9422e2557d04dc586798a5ba62b73c3e7cbb34f3dc56c5da7cfd831"
+        }
+      ]
+    }
+  ]
+}

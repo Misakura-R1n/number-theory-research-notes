@@ -1,0 +1,53 @@
+{
+  "levels": [
+    {
+      "n": 13,
+      "checked": 13715,
+      "counts": {
+        "173": 13577,
+        "174": 138
+      },
+      "distinct_extremal_signatures": 138
+    },
+    {
+      "n": 14,
+      "checked": 34744,
+      "counts": {
+        "219": 34458,
+        "220": 286
+      },
+      "distinct_extremal_signatures": 286
+    },
+    {
+      "n": 15,
+      "checked": 24000,
+      "counts": {
+        "273": 23712,
+        "274": 280,
+        "275": 8
+      },
+      "distinct_extremal_signatures": 8
+    },
+    {
+      "n": 16,
+      "checked": 958,
+      "counts": {
+        "335": 958
+      },
+      "distinct_extremal_signatures": 958
+    },
+    {
+      "n": 17,
+      "checked": 0,
+      "counts": {},
+      "distinct_extremal_signatures": 0
+    }
+  ],
+  "constructions": {
+    "14": 220,
+    "15": 275,
+    "16": 335,
+    "17": 405,
+    "18": 486
+  }
+}

@@ -1,0 +1,6 @@
+templates 658
+{'L': 393120, 'divisors': 192, 'allowed': 72, 'mass': 1.0473799348799357, 'root_templates': 33, 'reachable': 92, 'variables': 189, 'status': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'seconds': 0.001}
+{'L': 831600, 'divisors': 240, 'allowed': 83, 'mass': 1.0932804232804225, 'root_templates': 34, 'reachable': 104, 'variables': 218, 'status': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'seconds': 0.001}
+{'L': 54486432000, 'divisors': 2592, 'allowed': 694, 'mass': 1.2326786177153235, 'root_templates': 72, 'reachable': 942, 'variables': 4597, 'status': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'seconds': 0.02}
+{'L': 251727315840000, 'divisors': 9240, 'allowed': 2069, 'mass': 1.241187877153934, 'root_templates': 72, 'reachable': 2757, 'variables': 11527, 'status': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'seconds': 0.044}
+{'L': 4123293433459200000, 'divisors': 31590, 'allowed': 5930, 'mass': 1.2456994637326744, 'root_templates': 72, 'reachable': 7538, 'variables': 25930, 'status': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'seconds': 0.123}

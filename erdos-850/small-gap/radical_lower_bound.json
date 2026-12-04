@@ -1,0 +1,46 @@
+[
+  {
+    "pair_bound": 100000,
+    "required_large_roots": 0,
+    "sorted_root_triple": [
+      313,
+      321,
+      323
+    ],
+    "root_product": 32452779,
+    "gap_lower_bound": 64905558
+  },
+  {
+    "pair_bound": 100000,
+    "required_large_roots": 2,
+    "sorted_root_triple": [
+      313,
+      321,
+      323
+    ],
+    "root_product": 32452779,
+    "gap_lower_bound": 64905558
+  },
+  {
+    "pair_bound": 1000000,
+    "required_large_roots": 0,
+    "sorted_root_triple": [
+      997,
+      1005,
+      1007
+    ],
+    "root_product": 1008998895,
+    "gap_lower_bound": 2017997790
+  },
+  {
+    "pair_bound": 1000000,
+    "required_large_roots": 2,
+    "sorted_root_triple": [
+      997,
+      1005,
+      1009
+    ],
+    "root_product": 1011002865,
+    "gap_lower_bound": 2022005730
+  }
+]

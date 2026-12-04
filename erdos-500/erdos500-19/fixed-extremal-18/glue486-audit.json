@@ -1,0 +1,12 @@
+{
+  "cores": 958,
+  "labeled_links": 9755,
+  "compatible_unordered_pairs": 176,
+  "positive_cores": 96,
+  "classes": 16,
+  "colored_pair_flags_of_known_children": 1248,
+  "twin_pair_flags": 0,
+  "per_core_mass_and_children_match": true,
+  "input_sha256": "2091415867201b218dedf0c5ec41a9b062a29cc2506811bd98a1e915f4c5c787",
+  "output_sha256": "c7f7e751444f4f4b1384fed0ca646bc3e533fb36e7c39a99c772ba3df6917e33"
+}

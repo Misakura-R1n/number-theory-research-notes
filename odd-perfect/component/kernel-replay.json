@@ -1,0 +1,54 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "target": "L-odd-perfect-blue-primitive-component-radical",
+  "statement_sha256": "99a7538f679e6288cf5c887d3d05183750b83f525765bed9da820e6f225c3e54",
+  "lemma": "PrimitiveComponent.frozen_iff_squarefree_test",
+  "modules": {
+    "Even": {
+      "sha256": "898de2c426eca6a779e2bff05f10e90e6b2be0d5469127e59be92155fb572ca1",
+      "compiler_output": ""
+    },
+    "PrimeDeletions": {
+      "sha256": "0d12ca465218b0932ddef763b84862840f2315b2ee9846e859bcdb1462bba8b0",
+      "compiler_output": ""
+    },
+    "FactorBounds": {
+      "sha256": "a8d773bdb528c539f889cb398209207a5eb89860df73142a858d2fcfda488beb",
+      "compiler_output": ""
+    },
+    "Minimum": {
+      "sha256": "10cfd6393704c76b26bca5a2a5ccbbf47d7a7d21779dc16f1bf7126b89c3700d",
+      "compiler_output": ""
+    },
+    "Pivot": {
+      "sha256": "354cef1ae44b7ff9b2b235f26c0756995773fb948b38a6ec37965396ce5eca15",
+      "compiler_output": ""
+    },
+    "Gain": {
+      "sha256": "741680abb344d3ee5a1cf34aad145c907bc5c41c7d208ff9e7bcb44690ce9960",
+      "compiler_output": ""
+    },
+    "Bridge": {
+      "sha256": "0cf42c3478fdf0e537baae5017a9e32a98e7cf561ee2998fb62576191c2bcf69",
+      "compiler_output": ""
+    },
+    "LimitBridge": {
+      "sha256": "d9104b42f5d1b92606a3c908bf1bc9bdb2a55a66d317fcd3af6feae36e5cfdc6",
+      "compiler_output": ""
+    },
+    "Threshold": {
+      "sha256": "1d031c6244d4fbcfb12d89289fee77c5db2462c5b2c3930bb87c0b78c5b69770",
+      "compiler_output": ""
+    },
+    "Construction": {
+      "sha256": "b2bb953d7a620338a35ea384cb925a050ececc2adcab33edc3a2d5ca8995db9d",
+      "compiler_output": ""
+    },
+    "FrozenReduction": {
+      "sha256": "6d79b7b55e81e8923ff99e2c62f6a83156d5be26ae0ff3d0b2faee920370c974",
+      "compiler_output": ""
+    }
+  },
+  "axioms": "'PrimitiveComponent.frozen_iff_squarefree_test' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "kernel_output": "replaying FrozenReduction with --fresh"
+}

@@ -1,0 +1,25 @@
+{
+  "inputs": [
+    "coord-seed-34-1.txt",
+    "private-no2-nine.txt",
+    "private-swaps-reroute.txt",
+    "contracted-all.txt",
+    "checked-half-no3-10080.txt"
+  ],
+  "seed": 273462,
+  "ban": [],
+  "other": "coord-seed-34-0.txt",
+  "budget": 2,
+  "iterations": 96,
+  "conflicts": 2500,
+  "trials": 1700,
+  "status": {
+    "unsat": 997,
+    "capacity": 420
+  },
+  "total": {
+    "clauses": 184004,
+    "iterations": 82
+  },
+  "best": null
+}

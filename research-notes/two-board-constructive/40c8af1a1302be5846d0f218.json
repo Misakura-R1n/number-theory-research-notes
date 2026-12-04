@@ -1,0 +1,9 @@
+{
+  "id": "L-no-three-in-line-cut-40c8af1a1302be5846d0f218",
+  "statement": "have x1 : ℕ × ℕ → ℕ × ℕ → ℕ × ℕ → ℤ := fun (x1 x2 x3 : ℕ × ℕ) => (↑x2.1 - ↑x1.1) * (↑x3.2 - ↑x1.2) - (↑x2.2 - ↑x1.2) * (↑x3.1 - ↑x1.1); have x2 : ℕ → ℕ × ℕ → ℕ × ℕ → ℕ × ℕ → ℕ := fun (x2 : ℕ) (x3 x4 x5 : ℕ × ℕ) => ((if x1 x3 x4 x5 = (0 : ℤ) then x2 - (x5.1 - x3.1) else (0 : ℕ)) + if x1 x3 x4 x5 = -↑x2 * (↑x4.2 - ↑x3.2) then x5.1 - x4.1 else (0 : ℕ)) + if x1 x3 x4 x5 = ↑x2 * (↑x5.2 - ↑x4.2) then x4.1 - x3.1 else (0 : ℕ); let x3 : ℕ × ℕ → ℕ × ℕ → Prop := fun (x3 x4 : ℕ × ℕ) => x3.1 < x4.1 ∨ x3.1 = x4.1 ∧ x3.2 < x4.2; have x4 : Finset (ℕ × ℕ) → Finset (((ℕ × ℕ) × ℕ × ℕ) × ℕ × ℕ) := fun (x4 : Finset (ℕ × ℕ)) => {x5 ∈ (x4 ×ˢ x4) ×ˢ x4 | x3 x5.1.1 x5.1.2 ∧ x3 x5.1.2 x5.2}; ∃ (x5 : ℝ), (0 : ℝ) < x5 ∧ ∀ (x6 : ℕ), ∃ (x7 : ℕ), x6 < x7 ∧ ∃ (x8 : Finset (ℕ × ℕ)), (∀ x9 ∈ x8, x9.1 < x7 ∧ x9.2 < x7) ∧ (∀ x9 < x7, {x11 ∈ x8 | x11.1 = x9}.card = (3 : ℕ)) ∧ ↑(∑ x9 ∈ x4 x8 with ¬(x9.1.1.1 = x9.1.2.1 ∧ x9.1.2.1 = x9.2.1), x2 x7 x9.1.1 x9.1.2 x9.2) ≤ ((27 / 16 : ℝ) - x5) * ↑x7 * ↑x7",
+  "plain_statement": {
+    "en": "Construct unbounded three-per-column grids whose total three-region horizontal wrap weight for triples outside a single column is at most (27/16−ε)n² for a fixed positive ε.",
+    "zh": "构造无界的每列三点方格模板，使不全在同列的三元组的三段横移总权重至多为 (27/16−ε)n²，其中 ε 为固定正常数。"
+  },
+  "route_id": "prove-a-uniform-net-gain"
+}
