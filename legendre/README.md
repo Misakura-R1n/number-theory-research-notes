@@ -11,6 +11,8 @@ python check.py -o DivisorModel.olean DivisorModel.lean
 python check.py -o ResidueMass.olean ResidueMass.lean
 python check.py -o SquareWindowWeights.olean SquareWindowWeights.lean
 python check.py -o MajorArcObstruction.olean MajorArcObstruction.lean
-python check.py --kernel --fresh -v SquareWindowWeights
-python check.py --kernel --fresh -v MajorArcObstruction
+python check.py --kernel -v DivisorModel
+python check.py --kernel -v ResidueMass
+python check.py --kernel -v SquareWindowWeights
+python check.py --kernel -v MajorArcObstruction
 ```
